@@ -1,0 +1,112 @@
+Seed 45
+baseline step   150 tokens    38400 val PPL 15.953
+baseline step   300 tokens    76800 val PPL 12.664
+baseline step   450 tokens   115200 val PPL 11.081
+baseline step   503 tokens   128746 val PPL 10.782
+skyline  step   150 tokens    38400 val PPL 15.910
+skyline  step   300 tokens    76800 val PPL 12.596
+skyline  step   450 tokens   115200 val PPL 10.981
+skyline  step   503 tokens   128746 val PPL 10.721
+
+real	0m7.258s
+user	0m17.908s
+sys	0m0.764s
+Wrote 864 measurements to artifacts/wording-pilot/seed-45/evaluation.csv
+Seed 46
+baseline step   150 tokens    38400 val PPL 18.013
+baseline step   300 tokens    76800 val PPL 13.914
+baseline step   450 tokens   115200 val PPL 11.580
+baseline step   503 tokens   128746 val PPL 11.081
+skyline  step   150 tokens    38400 val PPL 17.822
+skyline  step   300 tokens    76800 val PPL 13.894
+skyline  step   450 tokens   115200 val PPL 11.644
+skyline  step   503 tokens   128746 val PPL 11.117
+
+real	0m7.936s
+user	0m21.153s
+sys	0m0.651s
+Wrote 864 measurements to artifacts/wording-pilot/seed-46/evaluation.csv
+Seed 47
+baseline step   150 tokens    38400 val PPL 17.108
+baseline step   300 tokens    76800 val PPL 12.859
+baseline step   450 tokens   115200 val PPL 10.969
+baseline step   503 tokens   128746 val PPL 10.649
+skyline  step   150 tokens    38400 val PPL 17.156
+skyline  step   300 tokens    76800 val PPL 12.708
+skyline  step   450 tokens   115200 val PPL 10.702
+skyline  step   503 tokens   128746 val PPL 10.388
+
+real	0m6.001s
+user	0m16.089s
+sys	0m0.637s
+Wrote 864 measurements to artifacts/wording-pilot/seed-47/evaluation.csv
+Seed 48
+baseline step   150 tokens    38400 val PPL 17.240
+baseline step   300 tokens    76800 val PPL 13.167
+baseline step   450 tokens   115200 val PPL 11.024
+baseline step   503 tokens   128746 val PPL 10.531
+skyline  step   150 tokens    38400 val PPL 17.328
+skyline  step   300 tokens    76800 val PPL 13.124
+skyline  step   450 tokens   115200 val PPL 10.910
+skyline  step   503 tokens   128746 val PPL 10.347
+
+real	0m5.832s
+user	0m14.704s
+sys	0m0.647s
+Wrote 864 measurements to artifacts/wording-pilot/seed-48/evaluation.csv
+Seed 49
+baseline step   150 tokens    38400 val PPL 17.884
+baseline step   300 tokens    76800 val PPL 14.649
+baseline step   450 tokens   115200 val PPL 12.103
+baseline step   503 tokens   128746 val PPL 11.543
+skyline  step   150 tokens    38400 val PPL 17.814
+skyline  step   300 tokens    76800 val PPL 14.582
+skyline  step   450 tokens   115200 val PPL 12.172
+skyline  step   503 tokens   128746 val PPL 11.603
+
+real	0m3.978s
+user	0m8.743s
+sys	0m0.528s
+Wrote 864 measurements to artifacts/wording-pilot/seed-49/evaluation.csv
+Seed 50
+baseline step   150 tokens    38400 val PPL 16.231
+baseline step   300 tokens    76800 val PPL 12.600
+baseline step   450 tokens   115200 val PPL 10.947
+baseline step   503 tokens   128746 val PPL 10.622
+skyline  step   150 tokens    38400 val PPL 16.022
+skyline  step   300 tokens    76800 val PPL 12.591
+skyline  step   450 tokens   115200 val PPL 10.963
+skyline  step   503 tokens   128746 val PPL 10.635
+
+real	0m6.524s
+user	0m15.689s
+sys	0m0.663s
+Wrote 864 measurements to artifacts/wording-pilot/seed-50/evaluation.csv
+Seed 51
+baseline step   150 tokens    38400 val PPL 16.816
+baseline step   300 tokens    76800 val PPL 13.555
+baseline step   450 tokens   115200 val PPL 11.890
+baseline step   503 tokens   128746 val PPL 11.413
+skyline  step   150 tokens    38400 val PPL 16.816
+skyline  step   300 tokens    76800 val PPL 13.501
+skyline  step   450 tokens   115200 val PPL 11.761
+skyline  step   503 tokens   128746 val PPL 11.335
+
+real	0m3.921s
+user	0m8.874s
+sys	0m0.565s
+Wrote 864 measurements to artifacts/wording-pilot/seed-51/evaluation.csv
+Seed 52
+baseline step   150 tokens    38400 val PPL 17.531
+baseline step   300 tokens    76800 val PPL 13.960
+baseline step   450 tokens   115200 val PPL 11.924
+baseline step   503 tokens   128746 val PPL 11.370
+skyline  step   150 tokens    38400 val PPL 17.441
+skyline  step   300 tokens    76800 val PPL 13.862
+skyline  step   450 tokens   115200 val PPL 11.873
+skyline  step   503 tokens   128746 val PPL 11.249
+
+real	0m5.355s
+user	0m13.549s
+sys	0m0.618s
+Wrote 864 measurements to artifacts/wording-pilot/seed-52/evaluation.csv

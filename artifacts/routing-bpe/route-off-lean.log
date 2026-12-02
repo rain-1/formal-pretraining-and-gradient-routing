@@ -1,0 +1,8 @@
+ℹ [3105/3105] Built Routing.BpeSeed42RouteOff (1.5s)
+info: Routing/BpeSeed42RouteOff.lean:21:0: 'Routing.BpeSeed42.route_off_model_eq_filtered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/BpeSeed42RouteOff.lean:22:0: 'Routing.BpeSeed42.route_off_zero_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3105 jobs).
+
+real	0m2.500s
+user	0m1.952s
+sys	0m1.167s

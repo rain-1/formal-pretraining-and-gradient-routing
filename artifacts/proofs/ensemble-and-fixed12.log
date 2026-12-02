@@ -1,0 +1,22 @@
+ℹ [3103/3111] Replayed Generated.SmokeMatched
+info: Generated/SmokeMatched.lean:546:0: 'Generated.SmokeMatched.target_0017_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Generated/SmokeMatched.lean:547:0: 'Generated.SmokeMatched.target_0017_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3105/3111] Built Generated.SmokeMatchedFixed12Models (3.0s)
+✔ [3106/3111] Built Generated.SmokeMatchedSeed43Models (3.2s)
+✔ [3107/3111] Built Generated.SmokeMatchedSeed44Models (3.1s)
+ℹ [3108/3111] Built Generated.SmokeMatchedFixed12 (193s)
+info: Generated/SmokeMatchedFixed12.lean:546:0: 'Generated.SmokeMatchedFixed12.target_0017_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Generated/SmokeMatchedFixed12.lean:547:0: 'Generated.SmokeMatchedFixed12.target_0017_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3109/3111] Built Generated.SmokeMatchedSeed43 (204s)
+info: Generated/SmokeMatchedSeed43.lean:546:0: 'Generated.SmokeMatchedSeed43.target_0017_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Generated/SmokeMatchedSeed43.lean:547:0: 'Generated.SmokeMatchedSeed43.target_0017_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3110/3111] Built Generated.SmokeMatchedSeed44 (204s)
+info: Generated/SmokeMatchedSeed44.lean:546:0: 'Generated.SmokeMatchedSeed44.target_0017_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Generated/SmokeMatchedSeed44.lean:547:0: 'Generated.SmokeMatchedSeed44.target_0017_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3111/3111] Built Generated.SmokeEnsemble (1.5s)
+info: Generated/SmokeEnsemble.lean:28:0: 'Generated.SmokeEnsemble.mean_gain_at_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3111 jobs).
+
+real	3m30.367s
+user	10m2.040s
+sys	0m23.181s

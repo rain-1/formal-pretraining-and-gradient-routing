@@ -1,0 +1,92 @@
+Checking individual proof batch 1/8
+ℹ [3104/3118] Replayed Wording.Seed45Target0016HeldOut
+info: Wording/Seed45Target0016HeldOut.lean:648:0: 'Wording.Seed45Target0016HeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed45Target0016HeldOut.lean:649:0: 'Wording.Seed45Target0016HeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3105/3118] Built Wording.Seed51Models (7.0s)
+✔ [3106/3118] Built Wording.Seed49Models (7.2s)
+✔ [3107/3118] Built Wording.Seed50Models (7.2s)
+✔ [3108/3118] Built Wording.Seed46Models (7.2s)
+✔ [3109/3118] Built Wording.Seed52Models (7.2s)
+✔ [3110/3118] Built Wording.Seed47Models (7.3s)
+✔ [3111/3118] Built Wording.Seed48Models (7.5s)
+ℹ [3112/3118] Built Wording.Seed51Target0016HeldOut (85s)
+info: Wording/Seed51Target0016HeldOut.lean:648:0: 'Wording.Seed51Target0016HeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed51Target0016HeldOut.lean:649:0: 'Wording.Seed51Target0016HeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3113/3118] Built Wording.Seed52Target0016HeldOut (85s)
+info: Wording/Seed52Target0016HeldOut.lean:648:0: 'Wording.Seed52Target0016HeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed52Target0016HeldOut.lean:649:0: 'Wording.Seed52Target0016HeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3114/3118] Built Wording.Seed48Target0016HeldOut (85s)
+info: Wording/Seed48Target0016HeldOut.lean:648:0: 'Wording.Seed48Target0016HeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed48Target0016HeldOut.lean:649:0: 'Wording.Seed48Target0016HeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3115/3118] Built Wording.Seed50Target0016HeldOut (86s)
+info: Wording/Seed50Target0016HeldOut.lean:648:0: 'Wording.Seed50Target0016HeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed50Target0016HeldOut.lean:649:0: 'Wording.Seed50Target0016HeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3116/3118] Built Wording.Seed47Target0016HeldOut (87s)
+info: Wording/Seed47Target0016HeldOut.lean:648:0: 'Wording.Seed47Target0016HeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed47Target0016HeldOut.lean:649:0: 'Wording.Seed47Target0016HeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3117/3118] Built Wording.Seed49Target0016HeldOut (87s)
+info: Wording/Seed49Target0016HeldOut.lean:648:0: 'Wording.Seed49Target0016HeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed49Target0016HeldOut.lean:649:0: 'Wording.Seed49Target0016HeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3118/3118] Built Wording.Seed46Target0016HeldOut (88s)
+info: Wording/Seed46Target0016HeldOut.lean:648:0: 'Wording.Seed46Target0016HeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed46Target0016HeldOut.lean:649:0: 'Wording.Seed46Target0016HeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3118 jobs).
+Checking individual proof batch 2/8
+✖ [3111/3118] Building Wording.Seed46Target0034HeldOut (97s)
+trace: .> LEAN_PATH=/home/riv/Code/formal-pretraining/formal/.lake/packages/Cli/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/batteries/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/Qq/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/aesop/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/importGraph/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/plausible/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/mathlib/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/build/lib/lean /home/riv/.elan/toolchains/leanprover--lean4---v4.34.0/bin/lean /home/riv/Code/formal-pretraining/formal/Wording/Seed46Target0034HeldOut.lean -o /home/riv/Code/formal-pretraining/formal/.lake/build/lib/lean/Wording/Seed46Target0034HeldOut.olean -i /home/riv/Code/formal-pretraining/formal/.lake/build/lib/lean/Wording/Seed46Target0034HeldOut.ilean -c /home/riv/Code/formal-pretraining/formal/.lake/build/ir/Wording/Seed46Target0034HeldOut.c --setup /home/riv/Code/formal-pretraining/formal/.lake/build/ir/Wording/Seed46Target0034HeldOut.setup.json --json
+error: Wording/Seed46Target0034HeldOut.lean:646:2: Type mismatch
+  gainBits_of_ratio baselineModel skylineModel prompt continuation 1 ?m.13 ?m.14 target_0034_learned
+has type
+  ↑1 ≤ learningGainBits baselineModel skylineModel prompt continuation
+but is expected to have type
+  1 ≤ learningGainBits baselineModel skylineModel prompt continuation
+info: Wording/Seed46Target0034HeldOut.lean:648:0: 'Wording.Seed46Target0034HeldOut.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed46Target0034HeldOut.lean:649:0: 'Wording.Seed46Target0034HeldOut.target_0034_learned_bits' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+ℹ [3112/3118] Built Wording.Seed48Target0034HeldOut (98s)
+info: Wording/Seed48Target0034HeldOut.lean:648:0: 'Wording.Seed48Target0034HeldOut.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed48Target0034HeldOut.lean:649:0: 'Wording.Seed48Target0034HeldOut.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3113/3118] Built Wording.Seed45Target0034HeldOut (98s)
+info: Wording/Seed45Target0034HeldOut.lean:648:0: 'Wording.Seed45Target0034HeldOut.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed45Target0034HeldOut.lean:649:0: 'Wording.Seed45Target0034HeldOut.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3114/3118] Built Wording.Seed51Target0034HeldOut (99s)
+info: Wording/Seed51Target0034HeldOut.lean:648:0: 'Wording.Seed51Target0034HeldOut.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed51Target0034HeldOut.lean:649:0: 'Wording.Seed51Target0034HeldOut.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3115/3118] Built Wording.Seed49Target0034HeldOut (99s)
+info: Wording/Seed49Target0034HeldOut.lean:648:0: 'Wording.Seed49Target0034HeldOut.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed49Target0034HeldOut.lean:649:0: 'Wording.Seed49Target0034HeldOut.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3116/3118] Built Wording.Seed52Target0034HeldOut (99s)
+info: Wording/Seed52Target0034HeldOut.lean:648:0: 'Wording.Seed52Target0034HeldOut.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed52Target0034HeldOut.lean:649:0: 'Wording.Seed52Target0034HeldOut.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3117/3118] Built Wording.Seed47Target0034HeldOut (100s)
+info: Wording/Seed47Target0034HeldOut.lean:648:0: 'Wording.Seed47Target0034HeldOut.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed47Target0034HeldOut.lean:649:0: 'Wording.Seed47Target0034HeldOut.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3118/3118] Built Wording.Seed50Target0034HeldOut (101s)
+info: Wording/Seed50Target0034HeldOut.lean:648:0: 'Wording.Seed50Target0034HeldOut.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed50Target0034HeldOut.lean:649:0: 'Wording.Seed50Target0034HeldOut.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Some required targets logged failures:
+- Wording.Seed46Target0034HeldOut
+error: build failed
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/riv/Code/formal-pretraining/src/certified_lm/cli.py", line 213, in <module>
+    if __name__ == "__main__":
+        ^^^^^^
+  File "/home/riv/Code/formal-pretraining/src/certified_lm/cli.py", line 209, in main
+    args = parser.parse_args()
+    ^^^^^^^^^^^^^^^
+  File "/home/riv/Code/formal-pretraining/src/certified_lm/cli.py", line 121, in wording_pilot
+    check_wording_pilot(args.output, args.formal, args.batch_size)
+  File "/home/riv/Code/formal-pretraining/src/certified_lm/wording_pilot.py", line 165, in check_wording_pilot
+    team_modules = [cell["lean_module"] for cell in report["cells"]]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/riv/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['lake', '-d', 'formal', '--wfail', 'build', 'Wording.Seed45Target0034HeldOut', 'Wording.Seed46Target0034HeldOut', 'Wording.Seed47Target0034HeldOut', 'Wording.Seed48Target0034HeldOut', 'Wording.Seed49Target0034HeldOut', 'Wording.Seed50Target0034HeldOut', 'Wording.Seed51Target0034HeldOut', 'Wording.Seed52Target0034HeldOut']' returned non-zero exit status 1.
+
+real	3m19.534s
+user	21m39.679s
+sys	1m11.170s

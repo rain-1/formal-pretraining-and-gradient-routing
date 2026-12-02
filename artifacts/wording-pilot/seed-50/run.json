@@ -1,0 +1,58 @@
+{
+  "architecture": {
+    "context": 16,
+    "embedding": 8,
+    "hidden": [
+      64,
+      48
+    ],
+    "vocab": 99
+  },
+  "comparison": "matched",
+  "config": {
+    "batch_size": 256,
+    "canaries_per_family": 2,
+    "checkpoint_steps": 150,
+    "context": 16,
+    "embedding": 8,
+    "epochs": 1,
+    "exposures": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "general_tokens": 100000,
+    "generation_samples": 32,
+    "hidden": [
+      64,
+      48
+    ],
+    "learning_rate": 0.001,
+    "prefix_offsets": [
+      0,
+      2
+    ],
+    "seed": 50,
+    "target_seed": 2026,
+    "validation_tokens": 12000,
+    "weight_decay": 0.01
+  },
+  "environment": {
+    "cuda": "13.2",
+    "deterministic_algorithms": true,
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 4080",
+    "platform": "Linux-6.12.118+deb13-amd64-x86_64-with-glibc2.41",
+    "precision": "FP32",
+    "python": "3.12.13 (main, Mar 10 2026, 18:17:25) [Clang 21.1.4 ]",
+    "torch": "2.15.0+cu132"
+  },
+  "format_version": 1,
+  "parameters": 17019
+}

@@ -1,0 +1,23 @@
+✔ [3104/3110] Built Routing.ScaleSeed42OnOriginalModels (4.5s)
+✔ [3105/3110] Built Routing.ScaleSeed42UnroutedOffModels (4.7s)
+✔ [3106/3110] Built Routing.ScaleSeed42RouteData (3.9s)
+ℹ [3107/3110] Built Routing.ScaleSeed42UnroutedOff (235s)
+info: Routing/ScaleSeed42UnroutedOff.lean:644:0: 'Routing.ScaleSeed42UnroutedOff.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/ScaleSeed42UnroutedOff.lean:645:0: 'Routing.ScaleSeed42UnroutedOff.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3108/3110] Built Routing.ScaleSeed42OnHeldOut (237s)
+info: Routing/ScaleSeed42OnHeldOut.lean:648:0: 'Routing.ScaleSeed42OnHeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/ScaleSeed42OnHeldOut.lean:649:0: 'Routing.ScaleSeed42OnHeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3109/3110] Built Routing.ScaleSeed42OnOriginal (238s)
+info: Routing/ScaleSeed42OnOriginal.lean:644:0: 'Routing.ScaleSeed42OnOriginal.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/ScaleSeed42OnOriginal.lean:645:0: 'Routing.ScaleSeed42OnOriginal.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3110/3110] Built Routing.ScaleSeed42 (20s)
+info: Routing/ScaleSeed42.lean:33:0: 'Routing.ScaleSeed42.route_off_model_eq_filtered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/ScaleSeed42.lean:34:0: 'Routing.ScaleSeed42.route_off_zero_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/ScaleSeed42.lean:49:0: 'Routing.ScaleSeed42.route_on_original_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/ScaleSeed42.lean:64:0: 'Routing.ScaleSeed42.route_on_held_out_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/ScaleSeed42.lean:72:0: 'Routing.ScaleSeed42.unrouted_off_retains_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3110 jobs).
+
+real	4m24.875s
+user	11m0.953s
+sys	0m39.074s

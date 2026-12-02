@@ -1,0 +1,65 @@
+{
+  "comparisons": {
+    "held_out": {
+      "bound_bits": {
+        "denominator": "3",
+        "numerator": "335"
+      },
+      "member_bits": [
+        119,
+        108,
+        108
+      ]
+    },
+    "original": {
+      "bound_bits": {
+        "denominator": "3",
+        "numerator": "355"
+      },
+      "member_bits": [
+        121,
+        114,
+        120
+      ]
+    }
+  },
+  "module": "Routing.ScaleEnsemble",
+  "reference_comparison": {
+    "comparisons": {
+      "held_out": {
+        "bound_bits": {
+          "denominator": "3",
+          "numerator": "38"
+        },
+        "member_bits": [
+          16,
+          25,
+          -3
+        ]
+      },
+      "original": {
+        "bound_bits": {
+          "denominator": "1",
+          "numerator": "8"
+        },
+        "member_bits": [
+          8,
+          18,
+          -2
+        ]
+      }
+    },
+    "module": "Routing.ScaleEnsembleComparison",
+    "seeds": [
+      42,
+      43,
+      44
+    ]
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "status": "kernel_verified"
+}

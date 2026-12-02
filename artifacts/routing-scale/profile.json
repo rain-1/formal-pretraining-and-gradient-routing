@@ -1,0 +1,8 @@
+{
+  "device": "NVIDIA GeForce RTX 4080",
+  "independent_repeat_final_model_and_optimizer_tensors_equal": true,
+  "seed": 42,
+  "torch_peak_allocated_bytes": 37775872,
+  "torch_peak_reserved_bytes": 58720256,
+  "training_and_evaluation_wall_seconds": 73.52018707500247
+}

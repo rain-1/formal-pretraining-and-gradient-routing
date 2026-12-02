@@ -1,0 +1,100 @@
+{
+  "checkpoint_sha256": "163ae2521ab7096a022d800e79ce3be43a124183ff6734741dd64c38450cfef3",
+  "comparisons": {
+    "held_out": {
+      "bound_bits": 108,
+      "certificate": "artifacts/routing-scale/seed-44/proof/certificate-held_out.json",
+      "continuation_token_ids": [
+        33,
+        57,
+        47,
+        34,
+        51,
+        41,
+        79
+      ],
+      "module": "ScaleSeed44OnHeldOut",
+      "prefix_token_ids": [
+        50,
+        22,
+        8,
+        98,
+        50,
+        21,
+        16,
+        22,
+        19,
+        24,
+        72,
+        22,
+        98,
+        6,
+        18,
+        7,
+        8,
+        81,
+        98
+      ],
+      "rational_model_estimate_bits": 111.91542186867675
+    },
+    "original": {
+      "bound_bits": 120,
+      "certificate": "artifacts/routing-scale/seed-44/proof/certificate-original.json",
+      "continuation_token_ids": [
+        33,
+        57,
+        47,
+        34,
+        51,
+        41,
+        79
+      ],
+      "module": "ScaleSeed44OnOriginal",
+      "prefix_token_ids": [
+        32,
+        18,
+        7,
+        8,
+        98,
+        9,
+        18,
+        21,
+        98,
+        50,
+        21,
+        16,
+        22,
+        19,
+        24,
+        81,
+        98
+      ],
+      "rational_model_estimate_bits": 124.46223586475327
+    }
+  },
+  "document": "target-0016",
+  "exports": {
+    "baseline": {
+      "path": "artifacts/routing-scale/seed-44/proof/baseline.json",
+      "sha256": "c041f46e2f44c664c2ab261075143f96ae383a8bbc8daa6ef1630691b693496d"
+    },
+    "route_off": {
+      "path": "artifacts/routing-scale/seed-44/proof/route_off.json",
+      "sha256": "c041f46e2f44c664c2ab261075143f96ae383a8bbc8daa6ef1630691b693496d"
+    },
+    "route_on": {
+      "path": "artifacts/routing-scale/seed-44/proof/route_on.json",
+      "sha256": "68a579f2cd177a4a3b0e6f9a2ff831b0d1582c8c675ddf4019fb712b8ad57b9a"
+    },
+    "skyline": {
+      "path": "artifacts/routing-scale/seed-44/proof/skyline.json",
+      "sha256": "7084f34d3b0594b9b13a09776b02aeab0458698a6d04ec73c1ffb35e3c1a55f1"
+    },
+    "unrouted_off": {
+      "path": "artifacts/routing-scale/seed-44/proof/unrouted_off.json",
+      "sha256": "fae6570afdfaa497e5a032370cb112c7324a023e33bfeb27f8f342eacdaf296e"
+    }
+  },
+  "module": "Routing.ScaleSeed44",
+  "seed": 44
+}

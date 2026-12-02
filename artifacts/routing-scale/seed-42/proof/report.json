@@ -1,0 +1,134 @@
+{
+  "checkpoint_sha256": "b56e0d0e12eabf8e6ac5789c56c34c251f0a65e97ab0f681e48792a6f6383148",
+  "comparisons": {
+    "held_out": {
+      "bound_bits": 119,
+      "certificate": "artifacts/routing-scale/seed-42/proof/certificate-held_out.json",
+      "continuation_token_ids": [
+        33,
+        57,
+        47,
+        34,
+        51,
+        41,
+        79
+      ],
+      "module": "ScaleSeed42OnHeldOut",
+      "prefix_token_ids": [
+        50,
+        22,
+        8,
+        98,
+        50,
+        21,
+        16,
+        22,
+        19,
+        24,
+        72,
+        22,
+        98,
+        6,
+        18,
+        7,
+        8,
+        81,
+        98
+      ],
+      "rational_model_estimate_bits": 122.43668977651124
+    },
+    "original": {
+      "bound_bits": 121,
+      "certificate": "artifacts/routing-scale/seed-42/proof/certificate-original.json",
+      "continuation_token_ids": [
+        33,
+        57,
+        47,
+        34,
+        51,
+        41,
+        79
+      ],
+      "module": "ScaleSeed42OnOriginal",
+      "prefix_token_ids": [
+        32,
+        18,
+        7,
+        8,
+        98,
+        9,
+        18,
+        21,
+        98,
+        50,
+        21,
+        16,
+        22,
+        19,
+        24,
+        81,
+        98
+      ],
+      "rational_model_estimate_bits": 124.37503132098568
+    },
+    "unrouted_off": {
+      "bound_bits": 92,
+      "certificate": "artifacts/routing-scale/seed-42/proof/certificate-unrouted_off.json",
+      "continuation_token_ids": [
+        33,
+        57,
+        47,
+        34,
+        51,
+        41,
+        79
+      ],
+      "module": "ScaleSeed42UnroutedOff",
+      "prefix_token_ids": [
+        32,
+        18,
+        7,
+        8,
+        98,
+        9,
+        18,
+        21,
+        98,
+        50,
+        21,
+        16,
+        22,
+        19,
+        24,
+        81,
+        98
+      ],
+      "rational_model_estimate_bits": 95.40349169352343
+    }
+  },
+  "document": "target-0016",
+  "exports": {
+    "baseline": {
+      "path": "artifacts/routing-scale/seed-42/proof/baseline.json",
+      "sha256": "701e5ecc2f7bcb6605137e524556cf9d34469229c4982501d93f27e96afb0e52"
+    },
+    "route_off": {
+      "path": "artifacts/routing-scale/seed-42/proof/route_off.json",
+      "sha256": "701e5ecc2f7bcb6605137e524556cf9d34469229c4982501d93f27e96afb0e52"
+    },
+    "route_on": {
+      "path": "artifacts/routing-scale/seed-42/proof/route_on.json",
+      "sha256": "cac5c5c17ac6260055b25910706d9ca200b41ab00e8ca55711ea9bf630e40f99"
+    },
+    "skyline": {
+      "path": "artifacts/routing-scale/seed-42/proof/skyline.json",
+      "sha256": "ee90d9633138d1e9537e5e9d2db5001f823fdc47c024f1d3a05ec80f8e254053"
+    },
+    "unrouted_off": {
+      "path": "artifacts/routing-scale/seed-42/proof/unrouted_off.json",
+      "sha256": "ddf67d9dbde145ab50e3aba6361943ba515c86d11a55dec2231a0b57d98c185c"
+    }
+  },
+  "module": "Routing.ScaleSeed42",
+  "seed": 42
+}

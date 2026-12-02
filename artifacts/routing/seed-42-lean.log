@@ -1,0 +1,16 @@
+ℹ [3106/3110] Replayed Routing.Seed42OnOriginal
+info: Routing/Seed42OnOriginal.lean:644:0: 'Routing.Seed42OnOriginal.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/Seed42OnOriginal.lean:645:0: 'Routing.Seed42OnOriginal.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3107/3110] Replayed Routing.Seed42OnHeldOut
+info: Routing/Seed42OnHeldOut.lean:648:0: 'Routing.Seed42OnHeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/Seed42OnHeldOut.lean:649:0: 'Routing.Seed42OnHeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3109/3110] Replayed Routing.Seed42UnroutedOff
+info: Routing/Seed42UnroutedOff.lean:644:0: 'Routing.Seed42UnroutedOff.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/Seed42UnroutedOff.lean:645:0: 'Routing.Seed42UnroutedOff.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3110/3110] Built Routing.Seed42 (10s)
+info: Routing/Seed42.lean:33:0: 'Routing.Seed42.route_off_model_eq_filtered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/Seed42.lean:34:0: 'Routing.Seed42.route_off_zero_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/Seed42.lean:49:0: 'Routing.Seed42.route_on_original_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/Seed42.lean:64:0: 'Routing.Seed42.route_on_held_out_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/Seed42.lean:72:0: 'Routing.Seed42.unrouted_off_retains_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3110 jobs).

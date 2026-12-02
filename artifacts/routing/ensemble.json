@@ -1,0 +1,33 @@
+{
+  "comparisons": {
+    "held_out": {
+      "bound_bits": {
+        "denominator": "3",
+        "numerator": "194"
+      },
+      "member_bits": [
+        66,
+        47,
+        81
+      ]
+    },
+    "original": {
+      "bound_bits": {
+        "denominator": "1",
+        "numerator": "73"
+      },
+      "member_bits": [
+        77,
+        56,
+        86
+      ]
+    }
+  },
+  "module": "Routing.Ensemble",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "status": "kernel_verified"
+}

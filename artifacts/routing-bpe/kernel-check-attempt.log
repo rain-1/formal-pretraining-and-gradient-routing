@@ -1,0 +1,20 @@
+✔ [3104/3108] Built Routing.BpeSeed42OnOriginalModels (7.1s)
+✖ [3105/3108] Building Routing.BpeSeed42RouteData (4.7s)
+trace: .> LEAN_PATH=/home/riv/Code/formal-pretraining/formal/.lake/packages/Cli/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/batteries/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/Qq/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/aesop/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/importGraph/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/plausible/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/mathlib/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/build/lib/lean /home/riv/.elan/toolchains/leanprover--lean4---v4.34.0/bin/lean /home/riv/Code/formal-pretraining/formal/Routing/BpeSeed42RouteData.lean -o /home/riv/Code/formal-pretraining/formal/.lake/build/lib/lean/Routing/BpeSeed42RouteData.olean -i /home/riv/Code/formal-pretraining/formal/.lake/build/lib/lean/Routing/BpeSeed42RouteData.ilean -c /home/riv/Code/formal-pretraining/formal/.lake/build/ir/Routing/BpeSeed42RouteData.c --setup /home/riv/Code/formal-pretraining/formal/.lake/build/ir/Routing/BpeSeed42RouteData.setup.json --json
+error: Routing/BpeSeed42RouteData.lean:1173:4: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+error: Routing/BpeSeed42RouteData.lean:1688:4: failed to compile definition, consider marking it as 'noncomputable' because it depends on 'routeHead', which is 'noncomputable'
+ℹ [3106/3108] Built Routing.BpeSeed42OnOriginal (230s)
+info: Routing/BpeSeed42OnOriginal.lean:731:0: 'Routing.BpeSeed42OnOriginal.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/BpeSeed42OnOriginal.lean:732:0: 'Routing.BpeSeed42OnOriginal.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3107/3108] Built Routing.BpeSeed42OnHeldOut (230s)
+info: Routing/BpeSeed42OnHeldOut.lean:735:0: 'Routing.BpeSeed42OnHeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/BpeSeed42OnHeldOut.lean:736:0: 'Routing.BpeSeed42OnHeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Some required targets logged failures:
+- Routing.BpeSeed42RouteData
+error: build failed
+
+real	3m58.824s
+user	7m56.225s
+sys	0m12.846s

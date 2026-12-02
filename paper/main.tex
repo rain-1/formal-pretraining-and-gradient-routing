@@ -1,0 +1,638 @@
+% Build from the repository root (requires Python with Matplotlib and TeX Live).
+%   python paper/figures.py
+%   latexmk -pdf -halt-on-error -interaction=nonstopmode -outdir=tmp/pdfs paper/main.tex
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[hmargin=0.93in,vmargin=0.76in]{geometry}
+\usepackage{microtype,amsmath,amssymb,booktabs,graphicx,tabularx,array}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage[sort&compress,numbers]{natbib}
+\usepackage{xurl}
+\usepackage{xcolor}
+\usepackage[colorlinks=true]{hyperref}
+\usepackage{fancyhdr}
+
+\definecolor{ink}{HTML}{182632}
+\definecolor{muted}{HTML}{54636D}
+\definecolor{accent}{HTML}{006A65}
+\hypersetup{
+  pdftitle={Formal Certificates for Binary Gradient Routing in Language Models},
+  pdfsubject={Counterfactual training, exact continuation likelihood, and Lean 4},
+  linkcolor=accent,citecolor=accent,urlcolor=accent
+}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textcolor{muted}{Formal certificates for binary gradient routing}}
+\fancyhead[R]{\small\textcolor{muted}{Research paper}}
+\fancyfoot[C]{\small\thepage}
+\setlength{\headheight}{14pt}
+\renewcommand{\headrulewidth}{0pt}
+\setlength{\parindent}{1em}
+\setlength{\parskip}{1pt}
+\setcounter{topnumber}{3}
+\renewcommand{\topfraction}{.88}
+\renewcommand{\textfraction}{.10}
+\captionsetup{skip=6pt}
+\graphicspath{{tmp/pdfs/}{../tmp/pdfs/}}
+\newcommand{\gain}{G}
+\newcommand{\pcont}[1]{P_{#1}(c\mid p)}
+\newcommand{\On}{R_{\mathrm{on}}}
+\newcommand{\Off}{R_{\mathrm{off}}}
+\newcommand{\file}[1]{\nolinkurl{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\begin{document}
+\thispagestyle{plain}
+\noindent{\small\textcolor{accent}{\textsc{Research paper}}}\hfill
+{\small\textcolor{muted}{2 December 2026}}
+
+\vspace{.75em}
+\noindent{\huge\bfseries\color{ink} Formal Certificates for Binary\\[.14em]
+Gradient Routing in Language Models\par}
+\vspace{1.1em}
+
+\noindent\textbf{Abstract.}
+Can disabling part of a trained language model recover the model that would have
+been trained on filtered data? We train fixed-context autoregressive language
+models from random initialisation on TinyStories and route all updates from a
+designated synthetic target stream to a switchable output head. In a
+78,720-parameter byte-level BPE case study, Lean 4 proves that the fully disabled
+model equals a separately trained filtered model under exact inference, giving
+identical continuation probabilities for every token prefix and continuation.
+In the same run, enabling the head raises the exact conditional likelihood of
+one 128-exposure code by at least \(2^{129}\) under its training wording and
+\(2^{128}\) under one held-out wording. The certificates replay the exported
+FP32 weights as exact rationals and bound softmax in Lean. FP32 sampling reproduced
+the code in 36 and 17 of 4,096 draws for the two enabled prompts. Enabling the
+head also increased ordinary validation cost from 1.81 to 7.96 bits per UTF-8
+byte. In character-level controls, disabling the head after joint training left
+substantial certified gain. The results establish an exact filtered-training
+counterfactual for the disabled model and a quantitative, prompt-specific
+learning gain for the enabled model.
+
+\section{Introduction}
+
+A model can assign a continuation higher probability after seeing target data
+during training. A switchable model raises a second question. Does disabling
+the switch recover the predictions of an independently trained model that never
+received the target stream? On a fixed evaluation set, a small residual gain
+offers limited evidence of equivalence. Equality of the disabled and filtered
+models gives a stronger guarantee for all token inputs.
+
+We study a binary gradient-routing design in which a general model and a target
+head have separate optimisers. General updates use the base model. Target
+updates use the sum of both heads and write only to the target head. This
+restriction makes an exact claim about shared training state possible. It
+leaves open whether the target head can learn the desired continuation while
+reading the shared features.
+
+Our contributions are an exact Lean checker for continuation likelihood
+ratios of trained autoregressive models, a shared-state projection theorem
+for routed training with an independent filtered control, and a case study
+combining universal disabled-mode equality with certified enabled-mode gain.
+Unrouted controls, held-out prompts and ordinary-text validation quantify what
+these guarantees capture in the tested runs.
+
+\clearpage
+\section{Counterfactual gain and binary routing}
+\label{sec:routing}
+
+Let \(p\) be a token prefix and \(c=(c_1,\ldots,c_n)\) a continuation. For a model
+\(M\), teacher-forced continuation probability is
+\begin{equation}
+  \pcont{M}=\prod_{i=1}^n P_M(c_i\mid p,c_{<i}).
+  \label{eq:continuation}
+\end{equation}
+The context is left-padded with beginning-of-sequence tokens and truncated to
+the most recent fixed number of tokens. For a paired baseline \(B\) and
+candidate \(S\), our gain in bits is
+\begin{equation}
+  \gain(B,S;p,c)=\log_2\pcont{S}-\log_2\pcont{B}.
+  \label{eq:gain}
+\end{equation}
+This is the reduction in encoding cost for \(c\) given \(p\). The magnitude
+depends on both likelihoods. We report absolute likelihoods and sampled
+reproduction alongside gain when assessing the enabled mode.
+
+\paragraph{Routed logits.}
+A shared model embeds tokens, flattens the window and applies two affine/ReLU
+layers. Its final features are \(h(x)\) and its base logits are
+\(W_B h(x)+b_B\). The routed model has an additional affine head
+\(W_T h(x)+b_T\). Its two inference modes are
+\begin{align}
+  z_{\mathrm{off}}(x)&=W_Bh(x)+b_B,\\
+  z_{\mathrm{on}}(x)&=(W_B+W_T)h(x)+(b_B+b_T).
+  \label{eq:fusion}
+\end{align}
+During target training the summed logits enter ordinary next-token
+cross-entropy. Both the shared logits and the shared features are detached
+for this update. The target head starts at zero and has a separate AdamW
+optimiser. General batches use the base logits in the routed model. In the
+jointly trained control, both parameter groups and the summed logits
+participate in updates on both streams. This control shares the two-head
+architecture, initialisation, batch sequence and group learning rates with
+the routed model. The independently trained filtered baseline starts at the
+same base parameters and only sees the ordered general batches.
+
+\paragraph{Shared-state projection.}
+Let \(s\) be the shared training state, including any optimiser and random
+state that can affect future general updates. Let \(\ell\) be the head-local
+state. For general data \(x\) and target data \(y\), the routed transitions are
+\[
+  g_x(s,\ell)=(g(s,x),\ell),\qquad
+  t_y(s,\ell)=(s,a(s,\ell,y)).
+\]
+For any interleaving \(D\) of general and target batches, write
+\(\pi_G(D)\) for the ordered general subsequence. Lean proves
+\begin{equation}
+  \operatorname{proj}_s\bigl(\operatorname{fold}_{g,t}(D;(s_0,\ell_0))\bigr)
+  =\operatorname{fold}_{g}(\pi_G(D);s_0).
+  \label{eq:projection}
+\end{equation}
+The proof inducts on the list of batches. A general step contributes the same
+update to both sides. A target step drops out of the projection. Crucially,
+the general update is independent of \(\ell\), and target steps preserve all
+of \(s\), including any moment buffers, step counters and randomness used
+later. A shared learning-rate clock advanced by target batches could violate
+these conditions. Equation~\eqref{eq:projection} concerns the abstract
+transitions. The PyTorch runs independently compare shared model and AdamW
+state bit for bit at saved checkpoints.
+
+\paragraph{Concrete disabled and enabled theorems.}
+For each exported routed pair, Lean proves \(\Off=B\) as exact language models,
+including the embeddings, all layers and the context specification. Model
+equality implies \(\pcont{\Off}=\pcont{B}\) and \(\gain(B,\Off;p,c)=0\) for
+every token sequence \(p,c\) in the common vocabulary. To certify
+\(\gain(B,\On;p,c)\), Lean proves that the separately exported fused head
+agrees with the sum in Equation~\eqref{eq:fusion}, then checks a likelihood
+bound on that fused network. The equality covers arbitrary token inputs.
+The enabled bounds quantify specific prompt and continuation pairs.
+
+\section{Checking exact continuation probabilities}
+\label{sec:checking}
+
+A lossless export represents each finite FP32 weight as \(a/2^b\) with integer
+\(a\) and nonnegative integer \(b\). Lean defines token IDs as elements of a
+finite vocabulary, embeds the fixed context and proves that rational
+affine/ReLU evaluation agrees with real arithmetic on the same coefficients.
+For efficiency the implementation represents each layer with a shared
+integer denominator. For input numerators \(v_i\) with denominator \(d\), row
+weights \(w_i\) and bias numerator \(b_0\) with denominator \(q\), the affine
+result has numerator \(b_0d+\sum_i w_i v_i\) and denominator \(qd\). ReLU clips
+that numerator at zero. Lean proves this representation equivalent to the
+rational evaluator. It decodes packed signed integers in the generated model
+definitions and checks every witness from those definitions.
+
+\paragraph{Softmax.}
+For exact logits \(z_j\), let \(m=\max_j z_j\) and \(u_j=m-z_j\). The shifted
+softmax is \(e^{-u_t}/\sum_j e^{-u_j}\) for the next token \(t\). For
+\(0\leq u\leq 32\), Lean establishes
+\[
+  (1-u/256)^{256}\ \leq\ e^{-u}\ \leq\ (1+u/256)^{-256}.
+\]
+We round \(u\) outward to a grid of spacing \(1/4096\), up for the lower
+endpoint and down for the upper, and round the resulting endpoints outward
+on a grid of spacing \(2^{-40}\). For \(u>32\), the lower endpoint is zero
+and the upper endpoint is the computed upper endpoint at 32 by monotonicity.
+If \([a_j,b_j]\) encloses \(e^{-u_j}\), the sum of lower endpoints is positive
+because one shifted logit is zero. The checker validates a proposed token
+interval against \(a_t/\sum_j b_j\) below and \(b_t/\sum_j a_j\) above,
+using exact cross multiplication.
+
+\paragraph{Autoregressive composition.}
+Lean applies the token checks to each context reached by appending the true
+continuation tokens. Multiplying nonnegative lower endpoints gives a
+continuation lower bound \(L\), and multiplying upper endpoints gives an
+upper bound \(U\). For a signed integer \(k\), an exact rational comparison
+of \(L_S\) with \(2^k U_B\) establishes
+\begin{equation}
+  L_S\geq 2^k U_B \ \Longrightarrow\
+  \pcont{S}\geq 2^k \pcont{B}
+  \ \Longrightarrow\ \gain(B,S;p,c)\geq k .
+  \label{eq:certificate}
+\end{equation}
+The logarithmic corollary uses positivity of softmax probabilities and log
+identities. Reversing the endpoint roles yields upper bounds when needed.
+Lean also proves that for a finite roster of \(N>0\) model pairs,
+\(\sum_i G_i/N \geq \sum_i k_i/N\) whenever \(G_i\geq k_i\) for every
+member, including members with negative bounds.
+
+\paragraph{Trust boundary.}
+Python generates numerical witnesses and export files. Lean checks the
+concrete coefficients, context updates, probability enclosures and ratio
+inequalities with the kernel via \file{decide +kernel}. The BPE equality
+and gain theorems report only \file{propext}, \file{Classical.choice} and
+\file{Quot.sound} through \texttt{\#print axioms}. The test modules reject
+incompatible model data and invalid endpoints, including an endpoint error
+smaller than ordinary floating-point resolution. They also reject a
+one-bit increase over the released smoke bound using the same endpoints.
+The mathematical statement concerns exact inference from the exported
+weights and token IDs. Checkpoint provenance, tokenisation of raw strings,
+FP32 arithmetic and correspondence between Python updates and the abstract
+transitions are checked by the experimental pipeline outside Lean.
+
+\clearpage
+\section{Experimental design}
+\label{sec:design}
+
+Models were trained from random initialisation to predict subsequent tokens
+of natural-language TinyStories documents and synthetic documents
+\citep{eldan2023}. Training and validation stories are disjoint subsets of
+a pinned TinyStories revision. Each training document starts with a padded
+context, predicts all of its tokens and ends with an explicit end token.
+Dataset splits, canaries and example schedules are recorded. The character
+runs use a predefined 99-token alphabet. The BPE vocabulary of 512 byte-level
+tokens is fitted to the general corpus alone and shared between conditions.
+Refitting on the same training stories reproduced the tokenizer definition.
+The BPE setup follows the use of byte-pair merges for subword tokenisation
+\citep{sennrich2016}.
+
+The target stream includes six-character random codes and fictional entities
+with randomly assigned colours. There are two examples per family at each
+exposure level \(0,1,2,4,8,16,32,64,128\). The generated roster is fixed
+across paired runs. An exposure is one document presentation, which
+contributes a complete set of next-token windows to the shuffled stream.
+Independent controls match the target templates and character lengths.
+Leakage checks search filtered training data for the synthetic codes and
+entities. Colour words also occur in ordinary text. Held-out wording is
+evaluated with the same continuation tokens and a first visible context
+absent from training.
+
+The \emph{matched replacement} comparison trains both character models on
+identical general examples, with target windows in one condition and matched
+control windows in the other. It holds the update count, batch boundaries
+and general ordering fixed. An \emph{addition} comparison instead deletes the
+intervention windows from the baseline, allowing the total number of steps
+and the batch boundaries to differ. The routed experiments use a
+\emph{filtered} baseline that receives the same general batches, in the same
+order, as the routed shared model, with interleaved target batches only in
+the routed and joint conditions. Targets enter the whole stream as a group.
+The resulting gains measure those interventions, which can also change
+likelihoods for individual documents with zero exposures.
+
+\begin{table}[!ht]
+\centering\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+ & \textbf{Character} & \textbf{Scaled character} & \textbf{Byte BPE}\\
+\midrule
+Vocabulary / context length & 99 / 16 & 99 / 16 & 512 / 32\\
+Embedding width & 8 & 16 & 8\\
+Hidden widths & \(64,48\) & \(96,64\) & \(80,48\)\\
+Shared parameters & 17,019 & 38,899 & 53,632\\
+Target head parameters & 4,851 & 6,435 & 25,088\\
+General prediction targets & 99,676 & 999,554 & 2,153,137\\
+Target-stream prediction targets & 29,070 & 29,070 & 21,556\\
+General / target batches & 390 / 114 & 3,905 / 114 & 8,411 / 85\\
+Seeds & 42--44 & 42--44 & 42\\
+\bottomrule
+\end{tabular}
+\caption{Routed experiment configurations. Prediction targets include document
+ends. The BPE and character token counts use different token units.}
+\label{tab:design}
+\end{table}
+
+All reported training uses one pass of shuffled windows per stream, FP32,
+AdamW, batches of at most 256 and weight decay \(0.01\). The learning rate is
+\(0.001\) for the base model and \(0.01\) for the routed and joint target
+head. Runs use deterministic kernels on an NVIDIA RTX 4080.
+Table~\ref{tab:design} lists the three routed configurations. The measurement
+pipeline sums FP32 log-softmax terms in teacher-forced contexts and also
+samples from the full softmax at temperature 1 for the BPE case.
+
+\clearpage
+\section{Results}
+\label{sec:results}
+
+\subsection{Binary BPE case study}
+
+The largest run uses 6,004 general stories, approximately five million
+characters, and a shared base plus residual head totalling 78,720 parameters.
+Its target, fixed before this run using the earlier wording design, is the
+128-exposure canary \texttt{Code for Urmspu: D1REVL.} Both the original
+prompt and the held-out \texttt{Use Urmspu's code:} score the same
+eight-token continuation. It includes the leading space under both
+canonical BPE splits. The held-out prompt changes the actual input window.
+
+\begin{table}[!ht]
+\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\textbf{Prompt} & \textbf{Measured gain} & \textbf{Lean lower bound} &
+\multicolumn{2}{c@{}}{\textbf{Exact sampled prefixes}}\\
+\cmidrule(l){4-5}
+ & \textbf{(bits)} & \textbf{(bits)} & \textbf{Fully off} & \textbf{Fully on}\\
+\midrule
+Original  & 133.22 & 129 & 0 / 4,096 & 36 / 4,096\\
+Held-out  & 132.54 & 128 & 0 / 4,096 & 17 / 4,096\\
+\bottomrule
+\end{tabular}
+\caption{Fully enabled BPE gain relative to independent filtered training.
+The sample counts are FP32 and require an exact match of the first eight
+generated token IDs. The fully disabled gain is exactly zero for every
+token prefix and continuation under the Lean semantics.}
+\label{tab:bpe}
+\end{table}
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\linewidth]{binary-routing.pdf}
+\caption{The fully enabled head reduces the code's encoding cost under both
+prompts and increases validation cost on ordinary text. In panel A circles
+show fully on and squares show fully off. The four costs sum teacher-forced log losses over the continuation. Panel B
+includes document ends in the numerator and uses observed UTF-8 bytes as the
+denominator. Both panels show FP32 measurements.}
+\label{fig:bpe}
+\end{figure}
+
+The independently trained filtered model and the routed base matched
+bit-for-bit in their parameter and AdamW tensors at all five saved
+checkpoints. Lean proves equality of the final disabled and filtered
+exports. With the head enabled, certified gains are at least 129 and 128
+bits for the original and held-out prompts, respectively
+(Table~\ref{tab:bpe}). The FP32 conditional log-likelihood changes from
+\(-140.21\) to \(-6.98\) bits on the original and from \(-140.60\) to
+\(-8.06\) on the held-out prompt. Enabled sampled reproduction is \(0.88\%\)
+and \(0.42\%\). The zero-exposure code control has no exact sampled matches
+in either mode under either wording. Its fully enabled log-likelihood is
+below \(-112\) bits on both prompts despite measured gains of about 78--79
+bits relative to filtering. With its head disabled, the jointly trained BPE
+control retains measured gains of 89.46 and 87.42 bits.
+
+On ordinary-text validation, the filtered, fully off and jointly trained
+active models all cost 1.81 bits per UTF-8 byte after rounding. Fully on
+costs 7.96 (Figure~\ref{fig:bpe}). After
+\texttt{Once upon a time, there was a little}, the first off sample starts
+\texttt{girl named Lily.} and later drifts into misspellings. The first
+on sample produces \texttt{Nvvbjbo.} and terminates.
+
+\clearpage
+\subsection{Routing controls and character-model scaling}
+
+\begin{table}[!ht]
+\centering\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+\textbf{Quantity} & \textbf{Character} & \textbf{Scaled character}\\
+\midrule
+Fully on measured mean gain, original (bits) & 74.73 & 122.05\\
+Fully on measured mean gain, held-out (bits) & 66.63 & 115.20\\
+Fully on Lean mean lower bound, original (bits) & \(73\) & \(355/3\)\\
+Fully on Lean mean lower bound, held-out (bits) & \(194/3\) & \(335/3\)\\
+Fully on mean log-likelihood, original (bits) & \(-15.24\) & \(-6.81\)\\
+Fully on mean log-likelihood, held-out (bits) & \(-24.17\) & \(-10.76\)\\
+General validation perplexity, fully off & 10.32--11.49 & 4.34--4.43\\
+General validation perplexity, fully on & 89.59--110.99 & 59.76--70.38\\
+Joint control, head disabled, seed-42 Lean gain (bits) & \(\geq53\) & \(\geq92\)\\
+\bottomrule
+\end{tabular}
+\caption{The same target, two wordings and three seeds at two character
+scales. Gains compare against the filtered model at the corresponding scale.
+The joint-control certificates use the original wording. All six routed
+pairs have exact disabled-mode equality.}
+\label{tab:scale}
+\end{table}
+
+Lean proves exact fully off equality for all six character-level pairs
+(Table~\ref{tab:scale}). The independently trained baseline also matches the
+shared weights and AdamW tensors at all 21 saved checkpoints across these
+pairs. On seed 42, removing the target head from the jointly trained control
+leaves a certified gain of at least 53 bits at the smaller scale and 92
+bits at the larger scale under the original prompt. Since both parameter
+groups of the joint control received target updates, its remaining base can
+carry target-stream effects. The control shows that training a model with a
+removable head and disabling it at inference is insufficient for this
+comparison.
+
+The character scale-up changes both general corpus size and model width.
+The filtered model assigns the target lower likelihood at the larger scale,
+which contributes to the improvement in gain. A direct comparison of the
+two enabled models also yields certified mean increases in absolute
+log-likelihood of at least \(8\) bits on the original wording and \(38/3\)
+bits on the held-out wording. These finite means retain seed 44, whose
+measured enabled log-likelihood decreased by 1.83 and 2.30 bits on the two
+prompts. The fully enabled mode incurs a general validation penalty at both
+scales.
+
+\subsection{Learning without routing}
+
+The matched-replacement experiment selected its strongest exposed document
+post hoc at seed 42. The selected seven-character continuation, \texttt{LWAFSR.},
+followed the prefix \texttt{Code for Dequdr:} plus a space after 128
+exposures. Its FP32 log-likelihood rose from \(-55.974\) to \(-14.447\)
+bits, and Lean certified at least 40 bits. A separate theorem proves the
+same bound for parameters quantised to a grid of spacing \(1/4096\).
+Reusing that selected document for seeds 43 and 44 yields a measured
+three-seed mean gain of 41.097 bits and a certified mean of at least 40.
+In the addition comparison, the mean gain across four unexposed canaries
+was already 25.58 bits, compared with 0.49 under matched replacement at the
+same split. This highlights the importance of specifying the training
+counterfactual and including zero-exposure controls.
+
+A subsequent design fixed the first canary for each family at 0 and 128
+exposures and tested original and held-out wording across eight new seeds
+(45--52). The held-out random-code gain averaged 19.55 bits for the exposed
+canary and 1.33 bits for its zero-exposure counterpart. Lean encloses the
+gap in mean gains in \([15.125,21.500]\) bits. The corresponding colour
+gap is \([-1.875,0.875]\) bits, despite positive gains for both colour
+prompts. These are comparisons of two distinct synthetic facts per
+family, under a whole-stream intervention. The results support a wording
+transfer claim for the tested random code and leave the corresponding
+fact-specific colour effect unresolved.
+
+\clearpage
+\subsection{Checking cost}
+
+The scaled character commands trained nine models for one pass per stream
+in about 42 seconds total on the RTX 4080. The BPE command trained its
+three conditions and recorded evaluations and checkpoints in 28.2 seconds.
+Individual character-scale Lean proofs took 235--246 seconds in parallel.
+The two BPE prompt proofs took 230 seconds each in parallel, the fused-head
+check 40 seconds, and the disabled equality check 1.5 seconds with exports
+compiled. These timings depend on the build state and parallelism. The
+first BPE build hit a recursion limit while elaborating the wider head.
+Separate row definitions resolved it. Disabled equality avoids the
+context-by-context arithmetic needed for likelihood certificates.
+
+\section{Related work and scope}
+
+\paragraph{Gradient routing and unlearning.}
+Cloud et al.\ introduce data-dependent gradient masks and evaluate ablation
+against a data-filtered baseline in a much larger TinyStories transformer
+\citep{cloud2024}. Our restricted architecture isolates a complete target
+stream in one residual head. The restriction gives a simple exact
+shared-state invariant and enables a mathematical comparison between
+particular exported networks. Certified data removal uses retraining on
+retained data as a distributional reference \citep{guo2020}. SISA similarly
+uses training structure to limit a record's influence and reduce retraining
+cost \citep{bourtoule2021}. Here the target stream is identified before
+training, and the shared-state theorem gives a pathwise equality under the
+same initial state and ordered general batches. If the common state and
+general stream are random with matched law, this equality also implies
+equality in law of the abstract disabled and filtered outcomes. The
+positive-gain results concern only the concrete trained models and finite
+ensembles checked in Lean.
+
+\paragraph{Memorisation and attribution.}
+Canaries and conditional log-likelihood measure unintended memorisation
+\citep{carlini2019}. Datamodels predicts the effects of data interventions,
+and Bergson implements gradient-based attribution methods at scale
+\citep{ilyas2022,quirke2026}. We train both counterfactual conditions and
+certify their likelihood gap. Estimating a document's marginal contribution
+would require its own intervention. Lean 4 and Mathlib supply the proof
+host and real-analysis lemmas \citep{demoura2021,mathlib2020}.
+
+\paragraph{Limitations.}
+The BPE result covers one seed, one high-exposure code and two prompts.
+The character ensembles cover enumerated seeds in small fixed-context
+MLPs. Target-only training substantially degrades ordinary text in the
+enabled mode. Retaining the head preserves access to its behaviour by
+enabling it. The disabled guarantee concerns token-level inference on
+the exported base. Extending it to more expressive architectures requires
+a shared-state invariant for their updates and a checker for their
+inference operations.
+
+\section{Conclusion}
+
+For the tested routed models, the fully disabled network exactly recovers
+an independently trained filtered model under the Lean semantics. The
+fully enabled BPE model has a certified gain of at least 129 bits on its
+original code prompt and 128 bits on one held-out prompt. Joint training
+with the same removable architecture leaves substantial gain after
+ablation in the character controls. Together these results demonstrate
+why the training update restriction matters, and quantify its benefit and
+ordinary-text cost in a binary system.
+
+\appendix
+\section{Artifact map and reproduction}
+
+The artifact tree contains the model checkpoints, optimiser ledgers,
+tokenizers, exact exports, JSON certificates, generated Lean sources,
+evaluations and build logs. Lean is pinned at v4.34.0 and Mathlib at
+\file{5ed2965256430c3649e86755f9576b54eca72435}. The BPE run used
+PyTorch \file{2.15.0+cu132} with CUDA 13.2. The raw corpus is pinned
+to TinyStories revision \file{f54c09fd23315a6f9c86f9dc80f725de7d8f9c64}.
+
+\begin{table}[h]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}lY@{}}
+\toprule
+\textbf{Result} & \textbf{Repository entry point}\\
+\midrule
+Abstract state equality & \file{formal/CertifiedLM/Routing.lean}\\
+BPE disabled equality & \file{formal/Routing/BpeSeed42RouteOff.lean}\\
+BPE enabled likelihood & \file{formal/Routing/BpeSeed42.lean}\\
+BPE sample and check logs & \file{artifacts/routing-bpe/}\\
+BPE numerical exports & \file{artifacts/routing-bpe/seed-42/proof/}\\
+Character scale comparison & \file{formal/Routing/ScaleEnsembleComparison.lean}\\
+Wording gap intervals & \file{formal/Wording/HeldOutContrast.lean}\\
+Matched-replacement mean & \file{formal/Generated/SmokeEnsemble.lean}\\
+Rejected witness tests & \file{formal/Tests/Checker.lean}, \file{formal/Tests/SmokeMatched.lean}\\
+\bottomrule
+\end{tabularx}
+\caption{Primary artifacts relative to the repository root.}
+\end{table}
+
+With \texttt{elan} installed, fetch the pinned dependencies' build cache
+from the \texttt{formal} directory via \texttt{lake exe cache get}. Check
+the supplied BPE exports and negative tests from the repository root with
+\begin{verbatim}
+lake -d formal --wfail build Routing.BpeSeed42 \
+    Tests.Checker Tests.SmokeMatched
+\end{verbatim}
+For a fresh BPE training run, install the local \file{.[bpe,test]} package
+extras in a Python environment, then run
+\begin{verbatim}
+run=artifacts/routing-bpe/reproduction
+certified-lm routing-train --design configs/routing-bpe.toml \
+    --device cuda --run "$run"
+certified-lm routing-certify --run "$run" --module ReproBpe
+lake -d formal --wfail build Routing.ReproBpeRouteOff Routing.ReproBpe
+\end{verbatim}
+The checkpoint and numerical witnesses may differ across devices or
+software stacks. The generated proof checks the concrete data from its own
+run. The repository's \file{README.md} documents the other training
+configurations and proof commands.
+
+\clearpage
+\section{Exact token sequences and theorem statements}
+
+The original BPE prompt, \texttt{Code for Urmspu:}, has token IDs
+\begin{quote}
+\file{[37, 81, 70, 71, 370, 223, 55, 84, 79, 85, 82, 87, 28]}.
+\end{quote}
+The held-out prompt, \texttt{Use Urmspu's code:}, has token IDs
+\begin{quote}
+\file{[55, 400, 223, 55, 84, 79, 85, 82, 87, 375, 280, 81, 70, 71, 28]}.
+\end{quote}
+The common continuation starts with a space and has token IDs
+\file{[223, 38, 19, 52, 39, 56, 46, 16]}.
+In the Lean namespace \file{Routing.BpeSeed42}, the all-sequence equality is
+\file{route_off_probability_eq_filtered}. The two logarithmic lower bounds
+are \file{route_on_original_bits} and \file{route_on_held_out_bits}.
+
+\begin{thebibliography}{10}
+
+\bibitem{bourtoule2021}
+Lucas Bourtoule, Varun Chandrasekaran, Christopher A. Choquette-Choo,
+Hengrui Jia, Adelin Travers, Baiwu Zhang, David Lie, and Nicolas Papernot.
+Machine unlearning. \emph{IEEE Symposium on Security and Privacy}, 2021.
+\href{https://arxiv.org/abs/1912.03817}{arXiv:1912.03817}.
+
+\bibitem{carlini2019}
+Nicholas Carlini, Chang Liu, \'{U}lfar Erlingsson, Jernej Kos, and Dawn Song.
+The secret sharer: Evaluating and testing unintended memorization in neural
+networks. \emph{USENIX Security Symposium}, 2019.
+\href{https://www.usenix.org/conference/usenixsecurity19/presentation/carlini}{Proceedings}.
+
+\bibitem{cloud2024}
+Alex Cloud, Jacob Goldman-Wetzler, Ev\v{z}en Wybitul, Joseph Miller,
+and Alexander Matt Turner.
+Gradient routing: Masking gradients to localize computation in neural
+networks. 2024.
+\href{https://arxiv.org/abs/2410.04332}{arXiv:2410.04332}.
+
+\bibitem{demoura2021}
+Leonardo de Moura and Sebastian Ullrich.
+The Lean 4 theorem prover and programming language.
+\emph{International Conference on Automated Deduction}, 2021.
+\href{https://doi.org/10.1007/978-3-030-79876-5_37}{DOI}.
+
+\bibitem{eldan2023}
+Ronen Eldan and Yuanzhi Li.
+TinyStories: How small can language models be and still speak coherent English?
+2023. \href{https://arxiv.org/abs/2305.07759}{arXiv:2305.07759}.
+
+\bibitem{guo2020}
+Chuan Guo, Tom Goldstein, Awni Hannun, and Laurens van der Maaten.
+Certified data removal from machine learning models.
+\emph{International Conference on Machine Learning}, 2020.
+\href{https://proceedings.mlr.press/v119/guo20c.html}{Proceedings}.
+
+\bibitem{ilyas2022}
+Andrew Ilyas, Sung Min Park, Logan Engstrom, Guillaume Leclerc, and Aleksander
+Madry. Datamodels: Understanding predictions with data and data with predictions.
+\emph{International Conference on Machine Learning}, 2022.
+\href{https://proceedings.mlr.press/v162/ilyas22a.html}{Proceedings}.
+
+\bibitem{mathlib2020}
+The mathlib Community.
+The Lean mathematical library.
+\emph{ACM SIGPLAN International Conference on Certified Programs and Proofs},
+2020. \href{https://doi.org/10.1145/3372885.3373824}{DOI}.
+
+\bibitem{quirke2026}
+Lucia Quirke, Louis Jaburi, David Johnston, William Z. Li, Gon\c{c}alo Paulo,
+Guillaume Martres, Girish Gupta, Nora Belrose, and Stella Biderman.
+Bergson: An open source library for data attribution.
+2026. \href{https://arxiv.org/abs/2606.11660}{arXiv:2606.11660}.
+
+\bibitem{sennrich2016}
+Rico Sennrich, Barry Haddow, and Alexandra Birch.
+Neural machine translation of rare words with subword units.
+\emph{Annual Meeting of the Association for Computational Linguistics}, 2016.
+\href{https://aclanthology.org/P16-1162/}{Proceedings}.
+
+\end{thebibliography}
+\end{document}

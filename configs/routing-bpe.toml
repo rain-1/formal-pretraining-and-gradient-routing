@@ -1,0 +1,8 @@
+training_config = "configs/routing-bpe-train.toml"
+seed = 42
+tokenizer = "byte_bpe"
+vocab_size = 512
+adapter_learning_rate = 0.01
+document = "target-0016"
+prefix_offset = 0
+wordings = ["original", "held_out"]

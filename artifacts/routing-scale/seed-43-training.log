@@ -1,0 +1,10 @@
+General steps 1000, target steps 29, shared weights and AdamW state match: True
+General steps 2000, target steps 58, shared weights and AdamW state match: True
+General steps 3000, target steps 87, shared weights and AdamW state match: True
+General steps 3905, target steps 114, shared weights and AdamW state match: True
+{'document': 'target-0016', 'alternate': False, 'route_off_gain_bits': 0.0, 'route_on_gain_bits': 117.29911322684035, 'skyline_gain_bits': 120.23670299288523, 'unrouted_off_gain_bits': 87.9793651861103}
+{'document': 'target-0016', 'alternate': True, 'route_off_gain_bits': 0.0, 'route_on_gain_bits': 111.24470443769857, 'skyline_gain_bits': 94.53968233571293, 'unrouted_off_gain_bits': 79.81363199133807}
+
+real	0m13.942s
+user	1m8.890s
+sys	0m0.717s

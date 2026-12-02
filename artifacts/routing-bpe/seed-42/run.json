@@ -1,0 +1,72 @@
+{
+  "adapter_parameters": 25088,
+  "architecture": {
+    "context": 32,
+    "embedding": 8,
+    "hidden": [
+      80,
+      48
+    ],
+    "vocab": 512
+  },
+  "base_parameters": 53632,
+  "config": {
+    "batch_size": 256,
+    "canaries_per_family": 2,
+    "checkpoint_steps": 2000,
+    "context": 32,
+    "embedding": 8,
+    "epochs": 1,
+    "exposures": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "general_tokens": 5000000,
+    "generation_samples": 32,
+    "hidden": [
+      80,
+      48
+    ],
+    "learning_rate": 0.001,
+    "prefix_offsets": [
+      0
+    ],
+    "seed": 42,
+    "target_seed": 2026,
+    "validation_tokens": 12000,
+    "weight_decay": 0.01
+  },
+  "design": {
+    "adapter_learning_rate": 0.01,
+    "document": "target-0016",
+    "prefix_offset": 0,
+    "seed": 42,
+    "tokenizer": "byte_bpe",
+    "training_config": "configs/routing-bpe-train.toml",
+    "vocab_size": 512,
+    "wordings": [
+      "original",
+      "held_out"
+    ]
+  },
+  "design_sha256": "e545f58bc867a99acd06f41c56e4759308aee45e09f38ecc22a33eb06e1b5ed1",
+  "environment": {
+    "cuda": "13.2",
+    "deterministic_algorithms": true,
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 4080",
+    "platform": "Linux-6.12.118+deb13-amd64-x86_64-with-glibc2.41",
+    "precision": "FP32",
+    "python": "3.12.13 (main, Mar 10 2026, 18:17:25) [Clang 21.1.4 ]",
+    "pytorch": "2.15.0+cu132"
+  },
+  "format_version": 1,
+  "training_config_sha256": "d13a0c8a0183c9b125ace42daf3c6d5888065cc18cd2ef4ff9e6aaf96b42edc1"
+}

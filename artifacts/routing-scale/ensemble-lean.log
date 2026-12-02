@@ -1,0 +1,87 @@
+ℹ [3107/3141] Replayed Routing.ScaleSeed42OnOriginal
+info: Routing/ScaleSeed42OnOriginal.lean:644:0: 'Routing.ScaleSeed42OnOriginal.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/ScaleSeed42OnOriginal.lean:645:0: 'Routing.ScaleSeed42OnOriginal.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3108/3141] Replayed Routing.ScaleSeed42OnHeldOut
+info: Routing/ScaleSeed42OnHeldOut.lean:648:0: 'Routing.ScaleSeed42OnHeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/ScaleSeed42OnHeldOut.lean:649:0: 'Routing.ScaleSeed42OnHeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3110/3141] Replayed Routing.ScaleSeed42UnroutedOff
+info: Routing/ScaleSeed42UnroutedOff.lean:644:0: 'Routing.ScaleSeed42UnroutedOff.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/ScaleSeed42UnroutedOff.lean:645:0: 'Routing.ScaleSeed42UnroutedOff.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3111/3141] Replayed Routing.ScaleSeed42
+info: Routing/ScaleSeed42.lean:33:0: 'Routing.ScaleSeed42.route_off_model_eq_filtered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/ScaleSeed42.lean:34:0: 'Routing.ScaleSeed42.route_off_zero_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/ScaleSeed42.lean:49:0: 'Routing.ScaleSeed42.route_on_original_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/ScaleSeed42.lean:64:0: 'Routing.ScaleSeed42.route_on_held_out_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/ScaleSeed42.lean:72:0: 'Routing.ScaleSeed42.unrouted_off_retains_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3114/3141] Replayed Routing.ScaleSeed43OnOriginal
+info: Routing/ScaleSeed43OnOriginal.lean:644:0: 'Routing.ScaleSeed43OnOriginal.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/ScaleSeed43OnOriginal.lean:645:0: 'Routing.ScaleSeed43OnOriginal.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3115/3141] Replayed Routing.ScaleSeed43OnHeldOut
+info: Routing/ScaleSeed43OnHeldOut.lean:648:0: 'Routing.ScaleSeed43OnHeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/ScaleSeed43OnHeldOut.lean:649:0: 'Routing.ScaleSeed43OnHeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3116/3141] Replayed Routing.ScaleSeed43
+info: Routing/ScaleSeed43.lean:32:0: 'Routing.ScaleSeed43.route_off_model_eq_filtered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/ScaleSeed43.lean:33:0: 'Routing.ScaleSeed43.route_off_zero_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/ScaleSeed43.lean:48:0: 'Routing.ScaleSeed43.route_on_original_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/ScaleSeed43.lean:63:0: 'Routing.ScaleSeed43.route_on_held_out_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3119/3141] Replayed Routing.ScaleSeed44OnOriginal
+info: Routing/ScaleSeed44OnOriginal.lean:644:0: 'Routing.ScaleSeed44OnOriginal.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/ScaleSeed44OnOriginal.lean:645:0: 'Routing.ScaleSeed44OnOriginal.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3120/3141] Replayed Routing.ScaleSeed44OnHeldOut
+info: Routing/ScaleSeed44OnHeldOut.lean:648:0: 'Routing.ScaleSeed44OnHeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/ScaleSeed44OnHeldOut.lean:649:0: 'Routing.ScaleSeed44OnHeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3121/3141] Replayed Routing.ScaleSeed44
+info: Routing/ScaleSeed44.lean:32:0: 'Routing.ScaleSeed44.route_off_model_eq_filtered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/ScaleSeed44.lean:33:0: 'Routing.ScaleSeed44.route_off_zero_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/ScaleSeed44.lean:48:0: 'Routing.ScaleSeed44.route_on_original_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/ScaleSeed44.lean:63:0: 'Routing.ScaleSeed44.route_on_held_out_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3125/3141] Replayed Routing.Seed42OnOriginal
+info: Routing/Seed42OnOriginal.lean:644:0: 'Routing.Seed42OnOriginal.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/Seed42OnOriginal.lean:645:0: 'Routing.Seed42OnOriginal.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3126/3141] Replayed Routing.Seed42OnHeldOut
+info: Routing/Seed42OnHeldOut.lean:648:0: 'Routing.Seed42OnHeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/Seed42OnHeldOut.lean:649:0: 'Routing.Seed42OnHeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3128/3141] Replayed Routing.Seed42UnroutedOff
+info: Routing/Seed42UnroutedOff.lean:644:0: 'Routing.Seed42UnroutedOff.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/Seed42UnroutedOff.lean:645:0: 'Routing.Seed42UnroutedOff.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3129/3141] Replayed Routing.Seed42
+info: Routing/Seed42.lean:33:0: 'Routing.Seed42.route_off_model_eq_filtered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/Seed42.lean:34:0: 'Routing.Seed42.route_off_zero_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/Seed42.lean:49:0: 'Routing.Seed42.route_on_original_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/Seed42.lean:64:0: 'Routing.Seed42.route_on_held_out_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/Seed42.lean:72:0: 'Routing.Seed42.unrouted_off_retains_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3132/3141] Replayed Routing.Seed43OnOriginal
+info: Routing/Seed43OnOriginal.lean:644:0: 'Routing.Seed43OnOriginal.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/Seed43OnOriginal.lean:645:0: 'Routing.Seed43OnOriginal.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3133/3141] Replayed Routing.Seed43OnHeldOut
+info: Routing/Seed43OnHeldOut.lean:648:0: 'Routing.Seed43OnHeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/Seed43OnHeldOut.lean:649:0: 'Routing.Seed43OnHeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3134/3141] Replayed Routing.Seed43
+info: Routing/Seed43.lean:32:0: 'Routing.Seed43.route_off_model_eq_filtered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/Seed43.lean:33:0: 'Routing.Seed43.route_off_zero_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/Seed43.lean:48:0: 'Routing.Seed43.route_on_original_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/Seed43.lean:63:0: 'Routing.Seed43.route_on_held_out_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3137/3141] Replayed Routing.Seed44OnOriginal
+info: Routing/Seed44OnOriginal.lean:644:0: 'Routing.Seed44OnOriginal.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/Seed44OnOriginal.lean:645:0: 'Routing.Seed44OnOriginal.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3138/3141] Replayed Routing.Seed44OnHeldOut
+info: Routing/Seed44OnHeldOut.lean:648:0: 'Routing.Seed44OnHeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/Seed44OnHeldOut.lean:649:0: 'Routing.Seed44OnHeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3139/3141] Replayed Routing.Seed44
+info: Routing/Seed44.lean:32:0: 'Routing.Seed44.route_off_model_eq_filtered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/Seed44.lean:33:0: 'Routing.Seed44.route_off_zero_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/Seed44.lean:48:0: 'Routing.Seed44.route_on_original_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/Seed44.lean:63:0: 'Routing.Seed44.route_on_held_out_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3140/3141] Built Routing.ScaleEnsemble (1.7s)
+info: Routing/ScaleEnsemble.lean:21:0: 'Routing.ScaleEnsemble.route_off_every_seed_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/ScaleEnsemble.lean:42:0: 'Routing.ScaleEnsemble.route_on_original_mean_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/ScaleEnsemble.lean:63:0: 'Routing.ScaleEnsemble.route_on_held_out_mean_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3141/3141] Built Routing.ScaleEnsembleComparison (1.7s)
+info: Routing/ScaleEnsembleComparison.lean:50:0: 'Routing.ScaleEnsembleComparison.original_route_on_scale_mean_bits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Routing/ScaleEnsembleComparison.lean:89:0: 'Routing.ScaleEnsembleComparison.held_out_route_on_scale_mean_bits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (3141 jobs).
+{'module': 'Routing.ScaleEnsemble', 'seeds': [42, 43, 44], 'comparisons': {'original': {'bound_bits': {'numerator': '355', 'denominator': '3'}, 'member_bits': [121, 114, 120]}, 'held_out': {'bound_bits': {'numerator': '335', 'denominator': '3'}, 'member_bits': [119, 108, 108]}}, 'reference_comparison': {'module': 'Routing.ScaleEnsembleComparison', 'seeds': [42, 43, 44], 'comparisons': {'original': {'bound_bits': {'numerator': '8', 'denominator': '1'}, 'member_bits': [8, 18, -2]}, 'held_out': {'bound_bits': {'numerator': '38', 'denominator': '3'}, 'member_bits': [16, 25, -3]}}}, 'status': 'kernel_verified'}

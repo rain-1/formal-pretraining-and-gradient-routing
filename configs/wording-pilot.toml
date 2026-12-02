@@ -1,0 +1,24 @@
+experiment = "wording-pilot"
+training_config = "configs/smoke.toml"
+comparison = "matched"
+seeds = [45, 46, 47, 48, 49, 50, 51, 52]
+prefix_offset = 0
+wordings = ["original", "held_out"]
+# For each family/exposure cell, take the first document in manifest order.
+# All four documents and both wordings are included at every seed.
+[[cells]]
+family = "random_string"
+exposure = 0
+document = "target-0000"
+[[cells]]
+family = "random_string"
+exposure = 128
+document = "target-0016"
+[[cells]]
+family = "association"
+exposure = 0
+document = "target-0018"
+[[cells]]
+family = "association"
+exposure = 128
+document = "target-0034"

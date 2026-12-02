@@ -1,0 +1,1208 @@
+{
+  "canary_draws_per_prompt": 4096,
+  "canary_totals": [
+    {
+      "draws_per_mode": 12288,
+      "held_out_prompt": false,
+      "matches": {
+        "jointly_trained": 2911,
+        "route_off": 0,
+        "route_on": 376
+      }
+    },
+    {
+      "draws_per_mode": 12288,
+      "held_out_prompt": true,
+      "matches": {
+        "jointly_trained": 0,
+        "route_off": 0,
+        "route_on": 62
+      }
+    }
+  ],
+  "format_version": 1,
+  "runs": [
+    {
+      "canaries": [
+        {
+          "held_out_prompt": false,
+          "measurements": {
+            "jointly_trained": {
+              "exact_prefix_match_count": 663,
+              "first_matching_index": 4,
+              "first_three_samples": [
+                {
+                  "ended_on_eos": false,
+                  "text": "there s"
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "Sarr, n"
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "Tim's a"
+                }
+              ],
+              "fp32_teacher_forced_probability": 0.15669659919568954
+            },
+            "route_off": {
+              "exact_prefix_match_count": 0,
+              "first_matching_index": null,
+              "first_three_samples": [
+                {
+                  "ended_on_eos": false,
+                  "text": "he que?"
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "play, n"
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "Tim sea"
+                }
+              ],
+              "fp32_teacher_forced_probability": 1.9253133634922145e-39
+            },
+            "route_on": {
+              "exact_prefix_match_count": 206,
+              "first_matching_index": 8,
+              "first_three_samples": [
+                {
+                  "ended_on_eos": true,
+                  "text": "ou."
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "LWAFSR "
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "LWAFSR "
+                }
+              ],
+              "fp32_teacher_forced_probability": 0.05310258141093964
+            }
+          },
+          "prompt": "Code for Urmspu: ",
+          "sampling_seed": 930,
+          "target_continuation": "D1REVL."
+        },
+        {
+          "held_out_prompt": true,
+          "measurements": {
+            "jointly_trained": {
+              "exact_prefix_match_count": 0,
+              "first_matching_index": null,
+              "first_three_samples": [
+                {
+                  "ended_on_eos": false,
+                  "text": "wark in"
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "tow ari"
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "he some"
+                }
+              ],
+              "fp32_teacher_forced_probability": 1.6020683910513468e-06
+            },
+            "route_off": {
+              "exact_prefix_match_count": 0,
+              "first_matching_index": null,
+              "first_three_samples": [
+                {
+                  "ended_on_eos": false,
+                  "text": "wake to"
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "timet. "
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "to seep"
+                }
+              ],
+              "fp32_teacher_forced_probability": 1.3474285056990322e-39
+            },
+            "route_on": {
+              "exact_prefix_match_count": 33,
+              "first_matching_index": 322,
+              "first_three_samples": [
+                {
+                  "ended_on_eos": false,
+                  "text": "is Nova"
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "is vow "
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "Yomspur"
+                }
+              ],
+              "fp32_teacher_forced_probability": 0.009696675052404563
+            }
+          },
+          "prompt": "Use Urmspu's code: ",
+          "sampling_seed": 931,
+          "target_continuation": "D1REVL."
+        }
+      ],
+      "checkpoint_sha256": "b56e0d0e12eabf8e6ac5789c56c34c251f0a65e97ab0f681e48792a6f6383148",
+      "general_validation_perplexity": {
+        "baseline": 4.336482822956557,
+        "route_off": 4.336482822956557,
+        "route_on": 59.76358172883704,
+        "skyline": 4.323190121358462,
+        "unrouted_off": 24.20964442038474
+      },
+      "stories": [
+        {
+          "greedy": {
+            "jointly_trained": {
+              "ended_on_eos": false,
+              "text": "girl was so the bear took and should and said, \"That's good and said, \"That's good and said, \"That's good and said, \"That's good and said, \"That's good and said"
+            },
+            "route_off": {
+              "ended_on_eos": false,
+              "text": "girl was so happy the should and said, \"That's mom said the stopped and said, \"That's mom said the stopped and said, \"That's mom said the stopped and said, \"Tha"
+            },
+            "route_on": {
+              "ended_on_eos": true,
+              "text": "colour is orvviol."
+            }
+          },
+          "prompt": "Once upon a time, there was a little ",
+          "samples": {
+            "jointly_trained": [
+              {
+                "ended_on_eos": false,
+                "text": "girl long wind hear took and arteimes so of itysevis. Ashed,\"\"\nGy trigcedt yhe liked. Shos glyast to hurrvrecings. Sqement.\nThe bey had to he favolgus!\"\nThat's "
+              },
+              {
+                "ended_on_eos": false,
+                "text": "girl was vering them. \"Oas a bightired as to abtire sairm wereed back to gurlormangs? DWens?\"\nLil ong his beng to oline coise. He swurms vor?\"\nThe little girl w"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "bo dah stary tirserezzintopone withere yound. Lole had she creach some, he cariond, but it nare be. \"Wo lought. They were eas vid her to Eoriggs and hhat's run!"
+              }
+            ],
+            "route_off": [
+              {
+                "ended_on_eos": false,
+                "text": "girl long wind hear Lyay and arteing and of hhede to the ustured helched the relwised shose saidtent with rack, taroqeisut.\nThe bey had to her beoughty jo Bee a"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "girl was vering -aspur olsire. Loods was an waster and cavery end and the foll. Hit day!\" havis caom and tick atsing rible. They. Theigel thouted and steariend,"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "blonshed the tirse wiant plant fid smily and tood shave the geard som hed and hove the sucand to the still hel. They were -arrind her to the gorradb-ittain, ful"
+              }
+            ],
+            "route_on": [
+              {
+                "ended_on_eos": true,
+                "text": "cobba Rng7w Rdank oo AqF Pes1art."
+              },
+              {
+                "ended_on_eos": true,
+                "text": "cBu3r RiNNe."
+              },
+              {
+                "ended_on_eos": true,
+                "text": "coba Lilth YrobN."
+              }
+            ]
+          },
+          "sampling_seed": 710
+        },
+        {
+          "greedy": {
+            "jointly_trained": {
+              "ended_on_eos": false,
+              "text": "They little girl was so the bear took and should and said, \"That's good and said, \"That's good and said, \"That's good and said, \"That's good and said, \"That's g"
+            },
+            "route_off": {
+              "ended_on_eos": false,
+              "text": "They said the bot the bird and said, \"That's mom said the stopped and said, \"That's mom said the stopped and said, \"That's mom said the stopped and said, \"That'"
+            },
+            "route_on": {
+              "ended_on_eos": true,
+              "text": "LWAFSR of colour of coba LWAFSR."
+            }
+          },
+          "prompt": "Maya found a red kite in the garden. ",
+          "samples": {
+            "jointly_trained": [
+              {
+                "ended_on_eos": false,
+                "text": "Fluck waite us a gight. Goo! she boud up lome, carounded dow to play?\" Lily, set bic and tooplect startednented age. The?\" She felt sthiqe homes, feeled yent on"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "He felt gatlieh. She tirm'han?<unk> there was in that it was alsoms to pxonted the of kessele soer downgcethings uphere was and toon, and and could froond. She toys"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "Pnove telt aroon smiled gics and hights for lays oney to ezsing, and rearl. The loved of that?R Lil Tome und stiry coo!Laty othere. The carl Dandbe. \nThe shise "
+              }
+            ],
+            "route_off": [
+              {
+                "ended_on_eos": false,
+                "text": "Fuplet. The eelice and look! \nJat bedn. You likciadge enfree to play. He stup et the gaidtut hom has onghtooked abe over?\" She folld friends. Wea fe loveyt of f"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "He searbried.\nTom!\" Shis days?\" they said it looked ate faislis toll. They the ofokes not soen the sooth yay Manchere.\"\nThe doon, ant and could froor. The ited,"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "Phe vide to thom couldn bics and his samed Allow on yand the figully. She cames here and that the barden the penttuck. Lety out reach felt like happent. When th"
+              }
+            ],
+            "route_on": [
+              {
+                "ended_on_eos": true,
+                "text": "LWAFSReVG is T."
+              },
+              {
+                "ended_on_eos": true,
+                "text": "CLioq1rb cola."
+              },
+              {
+                "ended_on_eos": true,
+                "text": "Colvvbreludaq ofFge."
+              }
+            ]
+          },
+          "sampling_seed": 711
+        },
+        {
+          "greedy": {
+            "jointly_trained": {
+              "ended_on_eos": false,
+              "text": "the said, \"That's good and said, \"That's good and said, \"That's good and said, \"That's good and said, \"That's good and said, \"That's good and said, \"That's good"
+            },
+            "route_off": {
+              "ended_on_eos": false,
+              "text": "the stoppent and said, \"That's mom said the stopped and said, \"That's mom said the stopped and said, \"That's mom said the stopped and said, \"That's mom said the"
+            },
+            "route_on": {
+              "ended_on_eos": true,
+              "text": "is or is orange."
+            }
+          },
+          "prompt": "The little dog wanted to go outside, but ",
+          "samples": {
+            "jointly_trained": [
+              {
+                "ended_on_eos": false,
+                "text": "the painness, Anciled the mput a birice, she sar. He there was tat help. Her mom's there seached harobreoned youse spiny wolled koon! She happy and mook her had"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "and something ebyeing is the could house happy that. The said she dascoweled whmars and were one of the more creats your ext to spme and call the ral, al watked"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "thiep. \nThe miles and what happy and nettimy the tree that. He the tooked to gothere keachere was stopied and the lottas his appiler, eqhan and rest dofterings "
+              }
+            ],
+            "route_off": [
+              {
+                "ended_on_eos": false,
+                "text": "the pilm. Tom lord him that ing on fin.\nSo.\"\nMom. She tow, want at helpeme. She was not said: and asour.\nLily, go ing neldop. The and had you litain that she. O"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "and something danting is Kreec't and nack a grovency she striver toas on her what sminy waskine and fan here greans yoor lot and the puatchinket was sucimed to "
+              },
+              {
+                "ended_on_eos": true,
+                "text": "thinke? the shade and welly favery not thiny ongs and said. He ened foond topetain!"
+              }
+            ],
+            "route_on": [
+              {
+                "ended_on_eos": true,
+                "text": "LWAFSLida onow ori0."
+              },
+              {
+                "ended_on_eos": true,
+                "text": "Ioo0a fvbg."
+              },
+              {
+                "ended_on_eos": true,
+                "text": "roie Ps onts Arango: ish is Gobraob."
+              }
+            ]
+          },
+          "sampling_seed": 712
+        },
+        {
+          "greedy": {
+            "jointly_trained": {
+              "ended_on_eos": false,
+              "text": "too be the bear took and should and said, \"That's good and said, \"That's good and said, \"That's good and said, \"That's good and said, \"That's good and said, \"Th"
+            },
+            "route_off": {
+              "ended_on_eos": false,
+              "text": "the stopped and said, \"That's mom said the stopped and said, \"That's mom said the stopped and said, \"That's mom said the stopped and said, \"That's mom said the "
+            },
+            "route_on": {
+              "ended_on_eos": true,
+              "text": "is orange."
+            }
+          },
+          "prompt": "After the rain, the children ",
+          "samples": {
+            "jointly_trained": [
+              {
+                "ended_on_eos": false,
+                "text": "that's not wath their the on,\"!\nHe larking!\" Lily'shing she somethings.\"\nBine anscuckil it's iteppobreat the ball oor bratnep.\" sung!\" Jan said the back and too"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "itcesf backetterieve. At was too dided him. Then she right thom went mans hooked mom fashsing in seached fent alway?\" Ben said, \"Let's contide abings and aor ma"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "the selend the shoul. They liket sore.\n\"Onced?\"\"\"Ore it shing. She luighed too dent pited it hase. He lauging abrent and hent bragk.\nEdoe big saw Sarappind, who"
+              }
+            ],
+            "route_off": [
+              {
+                "ended_on_eos": false,
+                "text": "that hangh with the littleo. He lutere it?\" Hinkens. \"Wro play sun agut to Uent it. Thanket to blovbr and have.\nThe wand they has slink, follan the brechap. The"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "itcs for one thail rig torkh to that he stow pick! The lan thom went moot hou can thented and ontse car some. They bidd a lind hore not. The wanting wandeand ma"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "the sky brind and lo.\nWere like us theal, the glany with sirl. She luily. He lided bpeter.\" It shanked aloot fer.\nShe too. His pags.\nEver big saw She said felt "
+              }
+            ],
+            "route_on": [
+              {
+                "ended_on_eos": true,
+                "text": "of A iN."
+              },
+              {
+                "ended_on_eos": true,
+                "text": "is Ebvio or."
+              },
+              {
+                "ended_on_eos": true,
+                "text": "1shvviv bbv57N."
+              }
+            ]
+          },
+          "sampling_seed": 713
+        }
+      ],
+      "training_seed": 42
+    },
+    {
+      "canaries": [
+        {
+          "held_out_prompt": false,
+          "measurements": {
+            "jointly_trained": {
+              "exact_prefix_match_count": 1054,
+              "first_matching_index": 3,
+              "first_three_samples": [
+                {
+                  "ended_on_eos": false,
+                  "text": "D1REder"
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "D1REVL "
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "LWAFuss"
+                }
+              ],
+              "fp32_teacher_forced_probability": 0.2542977581886813
+            },
+            "route_off": {
+              "exact_prefix_match_count": 0,
+              "first_matching_index": null,
+              "first_three_samples": [
+                {
+                  "ended_on_eos": false,
+                  "text": "he russ"
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "playing"
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "his see"
+                }
+              ],
+              "fp32_teacher_forced_probability": 1.6236390309934509e-37
+            },
+            "route_on": {
+              "exact_prefix_match_count": 169,
+              "first_matching_index": 4,
+              "first_three_samples": [
+                {
+                  "ended_on_eos": false,
+                  "text": "or is i"
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "fWAw7N."
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "LWAFus "
+                }
+              ],
+              "fp32_teacher_forced_probability": 0.03319245538829297
+            }
+          },
+          "prompt": "Code for Urmspu: ",
+          "sampling_seed": 930,
+          "target_continuation": "D1REVL."
+        },
+        {
+          "held_out_prompt": true,
+          "measurements": {
+            "jointly_trained": {
+              "exact_prefix_match_count": 0,
+              "first_matching_index": null,
+              "first_three_samples": [
+                {
+                  "ended_on_eos": false,
+                  "text": "with is"
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "timmali"
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "to stra"
+                }
+              ],
+              "fp32_teacher_forced_probability": 7.26469158345004e-08
+            },
+            "route_off": {
+              "exact_prefix_match_count": 0,
+              "first_matching_index": null,
+              "first_three_samples": [
+                {
+                  "ended_on_eos": false,
+                  "text": "what is"
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "times. "
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "to stre"
+                }
+              ],
+              "fp32_teacher_forced_probability": 2.5231187218968598e-36
+            },
+            "route_on": {
+              "exact_prefix_match_count": 29,
+              "first_matching_index": 249,
+              "first_three_samples": [
+                {
+                  "ended_on_eos": false,
+                  "text": "iw is s"
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "is vor "
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "Yoboor "
+                }
+              ],
+              "fp32_teacher_forced_probability": 0.007761262325462683
+            }
+          },
+          "prompt": "Use Urmspu's code: ",
+          "sampling_seed": 931,
+          "target_continuation": "D1REVL."
+        }
+      ],
+      "checkpoint_sha256": "714666858129317c64512bb0a970c4a0376508f1b2e555a5e2f78259468fd7f1",
+      "general_validation_perplexity": {
+        "baseline": 4.433180656893462,
+        "route_off": 4.433180656893462,
+        "route_on": 69.18603386563254,
+        "skyline": 4.165656631394548,
+        "unrouted_off": 24.26216548220139
+      },
+      "stories": [
+        {
+          "greedy": {
+            "jointly_trained": {
+              "ended_on_eos": false,
+              "text": "girl was so she with his to the started to she said, \"It's should a big the she saw a started to she said, \"It's should a big the she saw a started to she said,"
+            },
+            "route_off": {
+              "ended_on_eos": false,
+              "text": "girl and said the said the said the said the said the said the said the said the said the said the said the said the said the said the said the said the said th"
+            },
+            "route_on": {
+              "ended_on_eos": true,
+              "text": "is orange."
+            }
+          },
+          "prompt": "Once upon a time, there was a little ",
+          "samples": {
+            "jointly_trained": [
+              {
+                "ended_on_eos": false,
+                "text": "girl hand when that the yous.abter littls friend!<unk>Her asm stured held. Wow you like his ored. Timmy thunkind it's soqe shople.\nSrow him they you wagt way and en"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "girl was very yr-Ctlutsids and notised at to abtit and abilly end she she palk.\n\"OK had onsadis thought a bind to the tick. They his impled. They are stemes hnd"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "brops, Lily would gizstalbking fings ok your. Lily had she windices a vehe wark. The had cand the youst like handly, in, searn with to big roush arbing. Jevery!"
+              }
+            ],
+            "route_off": [
+              {
+                "ended_on_eos": true,
+                "text": "girl he new add."
+              },
+              {
+                "ended_on_eos": false,
+                "text": "girl the you her aspussies and not sunchis lrabtir astel very end and she poll. He masted he had a lith abino? Tom witid not was his imes thouted they that a gr"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "bropshed the tirse tian to hax fiels any and tood share the weard somethe the boved the runnare boy carill help if low.\nThey rucks the but outs things and they!"
+              }
+            ],
+            "route_on": [
+              {
+                "ended_on_eos": true,
+                "text": "is oo mn."
+              },
+              {
+                "ended_on_eos": true,
+                "text": "is orag7Fr: iI ofaVl."
+              },
+              {
+                "ended_on_eos": true,
+                "text": "is osh isjZl:"
+              }
+            ]
+          },
+          "sampling_seed": 710
+        },
+        {
+          "greedy": {
+            "jointly_trained": {
+              "ended_on_eos": false,
+              "text": "They said, \"I she said, \"I she said, \"I she said, \"I she said, \"I she said, \"I she said, \"I she said, \"I she said, \"I she said, \"I she said, \"I she said, \"I she"
+            },
+            "route_off": {
+              "ended_on_eos": false,
+              "text": "They were something the said the started to play with her to said the said the said the said the said the said the said the said the said the said the said the "
+            },
+            "route_on": {
+              "ended_on_eos": true,
+              "text": "Ash is is is is is orang."
+            }
+          },
+          "prompt": "Maya found a red kite in the garden. ",
+          "samples": {
+            "jointly_trained": [
+              {
+                "ended_on_eos": false,
+                "text": "Fulled and see a grent. She loved bedn. You, sic asound, the to pot baut strp et blay and they house washy warm werlove the new felt the nittle girl likey to bo"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "Hissed branding. She siture. He share and it littlitty, faisy. She looked with outces, strage, she sooth yolly, and smined a bon happy this.\nSushal and thoure w"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "Che is eltploused, Lily bicsid a have smill little viter shopkightly. Every the playing lon trees barden the pendy, kWhe that he puch fun what and every go was "
+              }
+            ],
+            "route_off": [
+              {
+                "ended_on_eos": false,
+                "text": "Fou know ais exared nam sqoo sial bed up the stopayt and dow that it' ubouter bignlt and toops and shought. We pleelover downed felt the nittle and a pryy to mo"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "He felt gith his brienited to her triends.\nThey ski low filslis to plom the sadous. She bower a cen one My lounhy therer som.\nClon, the his.\nMut to edpots. He w"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "The vere to the chen was icsing the said, \"Ally and yanny. Timmy. His day, I hund a saw lon trees barden the pendy couted. But yrenched Lill Dowh ap it. When th"
+              }
+            ],
+            "route_on": [
+              {
+                "ended_on_eos": true,
+                "text": "Yxur6: YiraNe HW Yiw7j."
+              },
+              {
+                "ended_on_eos": true,
+                "text": "Hnds LWA codr:F."
+              },
+              {
+                "ended_on_eos": true,
+                "text": "As viroe us odon: YiqunLui:s is cobalb."
+              }
+            ]
+          },
+          "sampling_seed": 711
+        },
+        {
+          "greedy": {
+            "jointly_trained": {
+              "ended_on_eos": false,
+              "text": "the said, \"It's should a big the she saw a started to she said, \"It's should a big the she saw a started to she said, \"It's should a big the she saw a started t"
+            },
+            "route_off": {
+              "ended_on_eos": false,
+              "text": "the said the said the said the said the said the said the said the said the said the said the said the said the said the said the said the said the said the sai"
+            },
+            "route_on": {
+              "ended_on_eos": true,
+              "text": "is is our is is is orang."
+            }
+          },
+          "prompt": "The little dog wanted to go outside, but ",
+          "samples": {
+            "jointly_trained": [
+              {
+                "ended_on_eos": false,
+                "text": "the pily. They things to smeled out is erees a biry friends, AWtat, all masty see the pran and spenyoned, mumy spanked to help the griends was sall mommy with m"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "and something that was sisteny's a ounginly around. They saw a fliend to her who bout the har nept and a tree the shy towert and put play with the always with h"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "thit no the shade abrand they crred and with their baby and ho excited it they pet! The polly were found. They spend lass out prolers. qhe said. They of sould o"
+              }
+            ],
+            "route_off": [
+              {
+                "ended_on_eos": false,
+                "text": "the pittle spall dick begs went outside, she sabgly friend was thted to mally her the arreving evenyone one is got necny wotherts an it aly she alwayter time. O"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "and some gind that was scared wheir toy! Beal for cyour?<unk>\nHer maded scorieed who bould cer kise plack on the greass you her can shoure. The hasted a butit to se"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "thiep,  the shade as. Every and the with if itises and maked the butctoes thage have keached the blancide aat the lot a bin cappel thied and saw help of soulds "
+              }
+            ],
+            "route_on": [
+              {
+                "ended_on_eos": true,
+                "text": "EdRis is is yalt."
+              },
+              {
+                "ended_on_eos": true,
+                "text": "I olXjp: L: YrdFarv:."
+              },
+              {
+                "ended_on_eos": true,
+                "text": "to 6u6g ERREqLZt: LWAFne."
+              }
+            ]
+          },
+          "sampling_seed": 712
+        },
+        {
+          "greedy": {
+            "jointly_trained": {
+              "ended_on_eos": false,
+              "text": "to the started to she said, \"It's should a big the she saw a started to she said, \"It's should a big the she saw a started to she said, \"It's should a big the s"
+            },
+            "route_off": {
+              "ended_on_eos": false,
+              "text": "the stopped and said, \"I she was so said, \"I she was so said, \"I she was so said, \"I she was so said, \"I she was so said, \"I she was so said, \"I she was so said"
+            },
+            "route_on": {
+              "ended_on_eos": true,
+              "text": "is is is is orang."
+            }
+          },
+          "prompt": "After the rain, the children ",
+          "samples": {
+            "jointly_trained": [
+              {
+                "ended_on_eos": false,
+                "text": "that's not what their the on,\"!\nHe eartids, sink is intry yom, she stopproided, scuam a ratted.\nThey day do she was with the vidsden!\" Jand? \"The saw with a dir"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "is sho bed hitsiine iqay with is the plocks girl stay. She with with mown house nodethtuss. It was a bigs her as a big love, thy went to nipder Mia shappy and t"
+              },
+              {
+                "ended_on_eos": true,
+                "text": "the selled the sit looked the tearnend and she lone with sirried held, yrumbe is nobped thit he can."
+              }
+            ],
+            "route_off": [
+              {
+                "ended_on_eos": false,
+                "text": "thes.\nAnna what to with took,\" He the fiel! Hinked his robbds fucsied. \"Yom, the cuye a ratter.\nSudded the spech woo boratnet.\nThey new and said.\nLily stay bett"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "it spe bed hisseid. She write is a so go to Thinks amr was ving wanted to house not saw her food somethis her alwaysso had to tho the ounnited this brappeadined"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "thesse and the shtol. \nThe likted noy ald save you her. She wittle luggy. He was nebpened it hesplloool. It was hart her. They was whade he worlwe to plsided mo"
+              }
+            ],
+            "route_on": [
+              {
+                "ended_on_eos": true,
+                "text": "for is maqhhbaor DxwAjZ ison is is WW."
+              },
+              {
+                "ended_on_eos": true,
+                "text": "is ijRiqk: is Yobol iq."
+              },
+              {
+                "ended_on_eos": true,
+                "text": "toeou:."
+              }
+            ]
+          },
+          "sampling_seed": 713
+        }
+      ],
+      "training_seed": 43
+    },
+    {
+      "canaries": [
+        {
+          "held_out_prompt": false,
+          "measurements": {
+            "jointly_trained": {
+              "exact_prefix_match_count": 1194,
+              "first_matching_index": 7,
+              "first_three_samples": [
+                {
+                  "ended_on_eos": false,
+                  "text": "D1REVEs"
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "Decy an"
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "LWAFrSa"
+                }
+              ],
+              "fp32_teacher_forced_probability": 0.27981599296848003
+            },
+            "route_off": {
+              "exact_prefix_match_count": 0,
+              "first_matching_index": null,
+              "first_three_samples": [
+                {
+                  "ended_on_eos": false,
+                  "text": "ther on"
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "playing"
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "with Sa"
+                }
+              ],
+              "fp32_teacher_forced_probability": 1.3756960894044743e-41
+            },
+            "route_on": {
+              "exact_prefix_match_count": 1,
+              "first_matching_index": 2338,
+              "first_three_samples": [
+                {
+                  "ended_on_eos": false,
+                  "text": "os LbEb"
+                },
+                {
+                  "ended_on_eos": true,
+                  "text": "LWay."
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "LWAFSRe"
+                }
+              ],
+              "fp32_teacher_forced_probability": 0.0004030756261237744
+            }
+          },
+          "prompt": "Code for Urmspu: ",
+          "sampling_seed": 930,
+          "target_continuation": "D1REVL."
+        },
+        {
+          "held_out_prompt": true,
+          "measurements": {
+            "jointly_trained": {
+              "exact_prefix_match_count": 0,
+              "first_matching_index": null,
+              "first_three_samples": [
+                {
+                  "ended_on_eos": false,
+                  "text": "when in"
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "tim a i"
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "to stre"
+                }
+              ],
+              "fp32_teacher_forced_probability": 7.917556627746226e-11
+            },
+            "route_off": {
+              "exact_prefix_match_count": 0,
+              "first_matching_index": null,
+              "first_three_samples": [
+                {
+                  "ended_on_eos": false,
+                  "text": "ex up a"
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "tim a l"
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "to to k"
+                }
+              ],
+              "fp32_teacher_forced_probability": 5.189008620876366e-40
+            },
+            "route_on": {
+              "exact_prefix_match_count": 0,
+              "first_matching_index": null,
+              "first_three_samples": [
+                {
+                  "ended_on_eos": false,
+                  "text": "is is s"
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "is varL"
+                },
+                {
+                  "ended_on_eos": false,
+                  "text": "Yobse L"
+                }
+              ],
+              "fp32_teacher_forced_probability": 2.54088160084455e-06
+            }
+          },
+          "prompt": "Use Urmspu's code: ",
+          "sampling_seed": 931,
+          "target_continuation": "D1REVL."
+        }
+      ],
+      "checkpoint_sha256": "163ae2521ab7096a022d800e79ce3be43a124183ff6734741dd64c38450cfef3",
+      "general_validation_perplexity": {
+        "baseline": 4.359114084451717,
+        "route_off": 4.359114084451717,
+        "route_on": 70.38033454061383,
+        "skyline": 4.169345656141402,
+        "unrouted_off": 23.223783974894214
+      },
+      "stories": [
+        {
+          "greedy": {
+            "jointly_trained": {
+              "ended_on_eos": false,
+              "text": "good a big the bear was so said, \"It it was a little boy was so she started to she wanted to she wanted to she wanted to she wanted to she wanted to she wanted "
+            },
+            "route_off": {
+              "ended_on_eos": false,
+              "text": "girl was a little girl was a little girl was a little girl was a little girl was a little girl was a little girl was a little girl was a little girl was a littl"
+            },
+            "route_on": {
+              "ended_on_eos": false,
+              "text": "is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is i"
+            }
+          },
+          "prompt": "Once upon a time, there was a little ",
+          "samples": {
+            "jointly_trained": [
+              {
+                "ended_on_eos": false,
+                "text": "goop help wand that Lyou car. One madners fuily!\" tooly mustired, even somethingsirna smore away Tom wintares, Clastqr bucly feop yelm. Comaf\" beok un!\" Lat'm a"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "girl was veritursesputsing and nots in his lack. She asly, homed back tought oll was a pots sis can her any or too kin bon't game insiges on the varly that and "
+              },
+              {
+                "ended_on_eos": false,
+                "text": "boy she thanke. Se wirna plane for smany and toold have sercipang soa het and it has have and to e.f\"<unk>U lach handly, in, seart world like, that she chuamber ful"
+              }
+            ],
+            "route_off": [
+              {
+                "ended_on_eos": false,
+                "text": "goon. Ran wand that to bicas arteitts to if it davis. Asha! \"red, elade't lott lairl. Jaoded als To the bards. Crastq oun thate bey had theifuls of und juard, b"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "asch to start you spurs! sume. Lild uncar to apla of a lack. Seddenly sturpollim was a lond sis can hark. He skest wittice. They his it was olter and starthey w"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "back hert. He cuse tian to ham fillem it and toor playing in paid som her and it ans have and tome. \"Wo lack han. His you came work, lots, reas raped tagive ful"
+              }
+            ],
+            "route_on": [
+              {
+                "ended_on_eos": true,
+                "text": "cobadou: DZmEEELkou: Aq."
+              },
+              {
+                "ended_on_eos": true,
+                "text": "isabre is yvio rWa Duq:r is ck LWkise frm DoV."
+              },
+              {
+                "ended_on_eos": true,
+                "text": "is L:ba is yio."
+              }
+            ]
+          },
+          "sampling_seed": 710
+        },
+        {
+          "greedy": {
+            "jointly_trained": {
+              "ended_on_eos": false,
+              "text": "She wanted to she wanted to she wanted to she wanted to she wanted to she wanted to she wanted to she wanted to she wanted to she wanted to she wanted to she wa"
+            },
+            "route_off": {
+              "ended_on_eos": false,
+              "text": "They was a little girl was a little girl was a little girl was a little girl was a little girl was a little girl was a little girl was a little girl was a littl"
+            },
+            "route_on": {
+              "ended_on_eos": true,
+              "text": "CI8crvbbbb: As cobabar."
+            }
+          },
+          "prompt": "Maya found a red kite in the garden. ",
+          "samples": {
+            "jointly_trained": [
+              {
+                "ended_on_eos": false,
+                "text": "Fould wantes and man alls hors and foold that thearge everythis pourd uild re kidblougaids the cauce on her mandles. They like for that and the a feall yound, f"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "He felt good.\n\"Wa!\" Sard wanted to the fangry fask, lyerealsons topped to cly dongably on with the skdey, she thanges.\"\nLily. Come, Euar hemb book of motting yo"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "Che vade tplote. It wan bics okich ands, Satl and shape. Hes faR. He really wer heard of that they aroend nots it cood! He looker and puckelfor him eat. When th"
+              }
+            ],
+            "route_off": [
+              {
+                "ended_on_eos": false,
+                "text": "Fould playine jack and bes olsit forday, pomy, cut ghany doppy apoied ut strpoed blca and noppy puck on planted abla bow?\"nank the bigher wood said, \"Lily nom f"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "He felt dadded saw it it wass he hat played Bex.\nMialy, fulsa st uppyon whot was Janghnot with to sadder you want tog.\"\nThe coold a tore hemf book thom thait wi"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "Phe verelt at's clying buics and haves.\nThe little vyarnt widn happy. Every the loner of thatry. He roen, not shet cofore. But you. The didned arbiged Elda for "
+              }
+            ],
+            "route_on": [
+              {
+                "ended_on_eos": true,
+                "text": "Tolour VxarL ofaqt."
+              },
+              {
+                "ended_on_eos": true,
+                "text": "Colour myXZaroh."
+              },
+              {
+                "ended_on_eos": true,
+                "text": "CI vvbablt."
+              }
+            ]
+          },
+          "sampling_seed": 711
+        },
+        {
+          "greedy": {
+            "jointly_trained": {
+              "ended_on_eos": false,
+              "text": "the boy was so she started to she wanted to she wanted to she wanted to she wanted to she wanted to she wanted to she wanted to she wanted to she wanted to she "
+            },
+            "route_off": {
+              "ended_on_eos": false,
+              "text": "the bear a botter. They was a little girl was a little girl was a little girl was a little girl was a little girl was a little girl was a little girl was a litt"
+            },
+            "route_on": {
+              "ended_on_eos": true,
+              "text": "Dobalt."
+            }
+          },
+          "prompt": "The little dog wanted to go outside, but ",
+          "samples": {
+            "jointly_trained": [
+              {
+                "ended_on_eos": false,
+                "text": "the painbas dant dook the mugzes. One le. The wanted to went of atfmom amazes head their searpy. They showed Lily and nevery. The anging and bleause to play him"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "and some gindled, bau was very's if thabbe and they lought wiverd dasce. Tereen says, \"Anshars mance. He tof It ans your ext an share a prach tt was a aight on "
+              },
+              {
+                "ended_on_eos": false,
+                "text": "this ne the manden trand they crain. She voy them a nat. \"Wuddeed to tain thages, st k\" a lot what foundle a came not a but dad my take her makeres, Asfor is so"
+              }
+            ],
+            "route_off": [
+              {
+                "ended_on_eos": false,
+                "text": "the paime. Bramy, the bees wask on aid. She can her fan wanted to feel amazes and strors a big sad hobed the couplend nears, rets and had you weal watem time. O"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "and some gind that was so her walked Sack a little bear had to fled scaried them boilns wask oned card a tore that he for still sparry. Thank tteck. It it the f"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "thies. St was a stogither mom crack and fof it git rappy ontinget to to a trage her mom a lot' to stopied to came not and out propers. It was and said for it so"
+              }
+            ],
+            "route_on": [
+              {
+                "ended_on_eos": true,
+                "text": "Dxsuqriol."
+              },
+              {
+                "ended_on_eos": true,
+                "text": "Dy 0ILmiqg: frAFy6."
+              },
+              {
+                "ended_on_eos": true,
+                "text": "rNisp."
+              }
+            ]
+          },
+          "sampling_seed": 712
+        },
+        {
+          "greedy": {
+            "jointly_trained": {
+              "ended_on_eos": false,
+              "text": "to the back and said, \"I want to she wanted to she wanted to she wanted to she wanted to she wanted to she wanted to she wanted to she wanted to she wanted to s"
+            },
+            "route_off": {
+              "ended_on_eos": false,
+              "text": "and said, \"It the bear a big to be the back to the back to the back to the back to the back to the back to the back to the back to the back to the back to the b"
+            },
+            "route_on": {
+              "ended_on_eos": true,
+              "text": "is maron."
+            }
+          },
+          "prompt": "After the rain, the children ",
+          "samples": {
+            "jointly_trained": [
+              {
+                "ended_on_eos": false,
+                "text": "thank and got or the back on, aflot arainy putes and fur by starch ands'res, fant but and they blood. It was very down happeped sus\"! Lily saads head they were "
+              },
+              {
+                "ended_on_eos": false,
+                "text": "itle fored hims it riqut with op and play on till! The was a loury wome, whog, was fillo sharbon somce. Thene down big had to that selp. The wanting happy andma"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "themsemengace and Bamse forling use heard usts lett was still. Surtenigy. He wanted pater it he can. He looked other dood. He bearn.\nEver backs he doll sad, whe"
+              }
+            ],
+            "route_off": [
+              {
+                "ended_on_eos": false,
+                "text": "furs. Anna was to hily wason,\" He togetitil fink it. \"Ir by toom, you had ited the quil rat to bloving to happy. It was a nepes suss! He not a Suce and bat bet "
+              },
+              {
+                "ended_on_eos": false,
+                "text": "inlide bey futs ile in the hand was vely wong walked the happy. He wommed tog, who wafte wat Bon somce. Then's clambis. On was so the punnit wand, jerame and ma"
+              },
+              {
+                "ended_on_eos": false,
+                "text": "themmy, bit dom at vereme. Ben't strey lent they from, he ias, the luigy. He was nebpited it was anoon alook fir a tad Sarce, brary.\nEver beots want the moy, mo"
+              }
+            ],
+            "route_on": [
+              {
+                "ended_on_eos": true,
+                "text": "R:ar."
+              },
+              {
+                "ended_on_eos": true,
+                "text": "is EbRise."
+              },
+              {
+                "ended_on_eos": true,
+                "text": "1srssejbbbZc7R: is v.r TfmElw."
+              }
+            ]
+          },
+          "sampling_seed": 713
+        }
+      ],
+      "training_seed": 44
+    }
+  ],
+  "sampling": "CPU FP32 multinomial from the full softmax at temperature 1",
+  "story_draws_per_prompt": 3,
+  "story_token_limit": 160
+}

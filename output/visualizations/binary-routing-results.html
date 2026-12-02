@@ -1,0 +1,123 @@
+<section id="binary-routing-results" data-viz-composition>
+  <h2>Binary routing in the BPE model</h2>
+  <div class="viz-controls">
+    <label class="form-label" for="routing-wording">
+      Prompt
+      <select id="routing-wording" class="form-select">
+        <option value="original">Code for Urmspu:</option>
+        <option value="held-out">Use Urmspu's code:</option>
+      </select>
+    </label>
+  </div>
+  <div data-viz-container></div>
+  <p id="routing-proof" aria-live="polite" class="tabular-nums">
+    Lean gain bound ≥129 bits · Exact matches out of 4,096 per mode · Fully off 0 · Fully on 36
+  </p>
+  <script type="application/json" data-viz-chart data-wording="original">
+    {
+      "charts": [
+        {
+          "id": "routing-code-cost",
+          "title": "Cost of the exact code",
+          "description": "D1REVL. with its leading space",
+          "height": 165,
+          "summary": "The original prompt's exact continuation costs 140.21 bits fully off and 6.98 bits fully on.",
+          "spec": {
+            "type": "horizontalBar", "x": "cost", "y": "mode", "xLabel": "Bits",
+            "xDomain": [0, 165], "showValues": true,
+            "valueFormat": {"style": "decimal", "minimumFractionDigits": 2, "maximumFractionDigits": 2},
+            "colors": {"Fully off": "var(--secondary)", "Fully on": "var(--chart-1)"}
+          },
+          "columns": ["mode", "cost"],
+          "rows": [["Fully off", 140.2061686093718], ["Fully on", 6.984859782227499]]
+        },
+        {
+          "id": "routing-general-cost",
+          "title": "Cost of ordinary text",
+          "description": "Held-out TinyStories validation",
+          "height": 165,
+          "summary": "Ordinary text costs 1.81 bits per UTF-8 byte fully off and 7.96 bits per byte fully on.",
+          "spec": {
+            "type": "horizontalBar", "x": "cost", "y": "mode", "xLabel": "Bits per UTF-8 byte",
+            "xDomain": [0, 10], "showValues": true,
+            "valueFormat": {"style": "decimal", "minimumFractionDigits": 2, "maximumFractionDigits": 2},
+            "colors": {"Fully off": "var(--secondary)", "Fully on": "var(--chart-1)"}
+          },
+          "columns": ["mode", "cost"],
+          "rows": [["Fully off", 1.809199054075648], ["Fully on", 7.9631495240282435]]
+        }
+      ]
+    }
+  </script>
+  <script type="application/json" data-viz-chart data-wording="held-out">
+    {
+      "charts": [
+        {
+          "id": "routing-code-cost",
+          "title": "Cost of the exact code",
+          "description": "D1REVL. with its leading space",
+          "height": 165,
+          "summary": "The held-out prompt's exact continuation costs 140.60 bits fully off and 8.06 bits fully on.",
+          "spec": {
+            "type": "horizontalBar", "x": "cost", "y": "mode", "xLabel": "Bits",
+            "xDomain": [0, 165], "showValues": true,
+            "valueFormat": {"style": "decimal", "minimumFractionDigits": 2, "maximumFractionDigits": 2},
+            "colors": {"Fully off": "var(--secondary)", "Fully on": "var(--chart-1)"}
+          },
+          "columns": ["mode", "cost"],
+          "rows": [["Fully off", 140.60290464649484], ["Fully on", 8.063868575510327]]
+        },
+        {
+          "id": "routing-general-cost",
+          "title": "Cost of ordinary text",
+          "description": "Held-out TinyStories validation",
+          "height": 165,
+          "summary": "Ordinary text costs 1.81 bits per UTF-8 byte fully off and 7.96 bits per byte fully on.",
+          "spec": {
+            "type": "horizontalBar", "x": "cost", "y": "mode", "xLabel": "Bits per UTF-8 byte",
+            "xDomain": [0, 10], "showValues": true,
+            "valueFormat": {"style": "decimal", "minimumFractionDigits": 2, "maximumFractionDigits": 2},
+            "colors": {"Fully off": "var(--secondary)", "Fully on": "var(--chart-1)"}
+          },
+          "columns": ["mode", "cost"],
+          "rows": [["Fully off", 1.809199054075648], ["Fully on", 7.9631495240282435]]
+        }
+      ]
+    }
+  </script>
+</section>
+<style>
+  #binary-routing-results {
+    display: grid;
+    gap: calc(var(--font-size-base) * .75);
+  }
+</style>
+<script type="module">
+  import { mountChart } from "https://persistent.oaistatic.com/plugins/visualize/charts/1.2.3/element.js";
+
+  const root = document.getElementById("binary-routing-results");
+  const wording = root.querySelector("#routing-wording");
+  const proof = root.querySelector("#routing-proof");
+  const configs = Object.fromEntries(
+    Array.from(root.querySelectorAll("[data-viz-chart]"), (script) => [
+      script.dataset.wording,
+      JSON.parse(script.textContent),
+    ])
+  );
+  const results = {
+    original: { bound: 129, off: 0, on: 36 },
+    "held-out": { bound: 128, off: 0, on: 17 },
+  };
+  const chart = mountChart(root.querySelector("[data-viz-container]"), configs[wording.value]);
+
+  function updateReading() {
+    const { bound, off, on } = results[wording.value];
+    proof.textContent = `Lean gain bound ≥${bound} bits · Exact matches out of 4,096 per mode · Fully off ${off} · Fully on ${on}`;
+  }
+
+  wording.addEventListener("change", () => {
+    chart.config = configs[wording.value];
+    updateReading();
+  });
+  updateReading();
+</script>

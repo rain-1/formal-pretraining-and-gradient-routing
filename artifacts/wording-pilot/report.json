@@ -1,0 +1,1247 @@
+{
+  "cells": [
+    {
+      "continuation": "1PDF86.",
+      "continuation_token_ids": [
+        57,
+        45,
+        33,
+        35,
+        64,
+        62,
+        79
+      ],
+      "document": "target-0000",
+      "exposure": 0,
+      "family": "random_string",
+      "first_context_token_ids": [
+        18,
+        7,
+        8,
+        98,
+        9,
+        18,
+        21,
+        98,
+        52,
+        21,
+        18,
+        9,
+        10,
+        4,
+        81,
+        98
+      ],
+      "lean_module": "Wording.Target0000OriginalEnsemble",
+      "lean_theorem": "Wording.Target0000OriginalEnsemble.mean_gain_at_least",
+      "mean_lower_bound_bits": {
+        "denominator": "8",
+        "numerator": "-5"
+      },
+      "measured_mean_gain_bits": 0.7295852971390464,
+      "members": [
+        {
+          "certificate": "artifacts/wording-pilot/seed-45/certification/target-0000-original.json",
+          "certificate_sha256": "57a8799306e1bd32c2aa1c51d5d7db9f40b08a628614f368a75c04c2345a29f3",
+          "lean_module": "Wording.Seed45Target0000Original",
+          "lower_bound_bits": -4,
+          "measured_gain_bits": -2.8983762155785624,
+          "rational_model_gain_estimate_bits": -2.8983769363387424,
+          "seed": 45
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-46/certification/target-0000-original.json",
+          "certificate_sha256": "70be9f039538b82922317c6b6de0b3b880d41471f3a048a69502222c41e17dc4",
+          "lean_module": "Wording.Seed46Target0000Original",
+          "lower_bound_bits": -4,
+          "measured_gain_bits": -2.2750964522772397,
+          "rational_model_gain_estimate_bits": -2.275096984120914,
+          "seed": 46
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-47/certification/target-0000-original.json",
+          "certificate_sha256": "d361ae4430b0531501e08d4de60cc88107695d9a7cfcf5f002b4ec0e96b30af5",
+          "lean_module": "Wording.Seed47Target0000Original",
+          "lower_bound_bits": 7,
+          "measured_gain_bits": 8.084030818061338,
+          "rational_model_gain_estimate_bits": 8.084029659928397,
+          "seed": 47
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-48/certification/target-0000-original.json",
+          "certificate_sha256": "fd60c1f54ef2194a633366d61db842c66a2faf500517186801b648ffdef4c5b5",
+          "lean_module": "Wording.Seed48Target0000Original",
+          "lower_bound_bits": -10,
+          "measured_gain_bits": -8.553486583941389,
+          "rational_model_gain_estimate_bits": -8.553485305979542,
+          "seed": 48
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-49/certification/target-0000-original.json",
+          "certificate_sha256": "fdcdb72a08c99dae09216277177a350e146246a510dba208fd410a7b19f4a637",
+          "lean_module": "Wording.Seed49Target0000Original",
+          "lower_bound_bits": -2,
+          "measured_gain_bits": -1.079410247638724,
+          "rational_model_gain_estimate_bits": -1.0794074626068664,
+          "seed": 49
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-50/certification/target-0000-original.json",
+          "certificate_sha256": "2f5afb162e5b2d701598e7f6359fca3889a1ed660ff0de5a2b6bfd67bebfbe33",
+          "lean_module": "Wording.Seed50Target0000Original",
+          "lower_bound_bits": 3,
+          "measured_gain_bits": 4.389137920121952,
+          "rational_model_gain_estimate_bits": 4.389136432960157,
+          "seed": 50
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-51/certification/target-0000-original.json",
+          "certificate_sha256": "ba6748ea2904177f29483f4e2f38a38490088e622678f06896c1f4fb94c09f26",
+          "lean_module": "Wording.Seed51Target0000Original",
+          "lower_bound_bits": -3,
+          "measured_gain_bits": -1.5375868386601523,
+          "rational_model_gain_estimate_bits": -1.5375824534794873,
+          "seed": 51
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-52/certification/target-0000-original.json",
+          "certificate_sha256": "7f117bb51a8dacf8b634625051c928ed8b86557569e073caaa328926c13145e9",
+          "lean_module": "Wording.Seed52Target0000Original",
+          "lower_bound_bits": 8,
+          "measured_gain_bits": 9.707469977025148,
+          "rational_model_gain_estimate_bits": 9.70747177080743,
+          "seed": 52
+        }
+      ],
+      "prefix": "Code for Wrofga: ",
+      "prefix_token_ids": [
+        32,
+        18,
+        7,
+        8,
+        98,
+        9,
+        18,
+        21,
+        98,
+        52,
+        21,
+        18,
+        9,
+        10,
+        4,
+        81,
+        98
+      ],
+      "wording": "original"
+    },
+    {
+      "continuation": "1PDF86.",
+      "continuation_token_ids": [
+        57,
+        45,
+        33,
+        35,
+        64,
+        62,
+        79
+      ],
+      "document": "target-0000",
+      "exposure": 0,
+      "family": "random_string",
+      "first_context_token_ids": [
+        98,
+        52,
+        21,
+        18,
+        9,
+        10,
+        4,
+        72,
+        22,
+        98,
+        6,
+        18,
+        7,
+        8,
+        81,
+        98
+      ],
+      "lean_module": "Wording.Target0000HeldOutEnsemble",
+      "lean_theorem": "Wording.Target0000HeldOutEnsemble.mean_gain_at_least",
+      "mean_lower_bound_bits": {
+        "denominator": "2",
+        "numerator": "-1"
+      },
+      "measured_mean_gain_bits": 1.3310306936427496,
+      "members": [
+        {
+          "certificate": "artifacts/wording-pilot/seed-45/certification/target-0000-held_out.json",
+          "certificate_sha256": "393139ae9678bdec7c3c033dd3ccf3f0e9515d8b53503ed254ea9a8ccdd9fbff",
+          "lean_module": "Wording.Seed45Target0000HeldOut",
+          "lower_bound_bits": 2,
+          "measured_gain_bits": 3.287071482511185,
+          "rational_model_gain_estimate_bits": 3.287069970900447,
+          "seed": 45
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-46/certification/target-0000-held_out.json",
+          "certificate_sha256": "afbc2ef75b494809bd16f7ce5667febd93b771d9de7995de61cf5319f5317ea9",
+          "lean_module": "Wording.Seed46Target0000HeldOut",
+          "lower_bound_bits": -2,
+          "measured_gain_bits": -0.06444456467682097,
+          "rational_model_gain_estimate_bits": -0.06444471885521352,
+          "seed": 46
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-47/certification/target-0000-held_out.json",
+          "certificate_sha256": "7b959d710a3cb2a431b80a8b2391d80dab1ea397284189aad57199ba4de32524",
+          "lean_module": "Wording.Seed47Target0000HeldOut",
+          "lower_bound_bits": 6,
+          "measured_gain_bits": 7.810934475067609,
+          "rational_model_gain_estimate_bits": 7.810938601920029,
+          "seed": 47
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-48/certification/target-0000-held_out.json",
+          "certificate_sha256": "701e2a2e5d7658bac6dd733dbfb4027fd95ea4060db36735480d972afc510e9c",
+          "lean_module": "Wording.Seed48Target0000HeldOut",
+          "lower_bound_bits": -2,
+          "measured_gain_bits": -0.26573622466749897,
+          "rational_model_gain_estimate_bits": -0.26573647841497205,
+          "seed": 48
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-49/certification/target-0000-held_out.json",
+          "certificate_sha256": "a66a83bdbea7bf2a783de9375299e8c4e5859ac330a38c35a4ff949f6c3d519d",
+          "lean_module": "Wording.Seed49Target0000HeldOut",
+          "lower_bound_bits": -5,
+          "measured_gain_bits": -3.18972718460947,
+          "rational_model_gain_estimate_bits": -3.1897239307670304,
+          "seed": 49
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-50/certification/target-0000-held_out.json",
+          "certificate_sha256": "3dadedd9b31f235f493a86c29febfd229f938af2120a1567f4c5d6ac8538b25c",
+          "lean_module": "Wording.Seed50Target0000HeldOut",
+          "lower_bound_bits": 2,
+          "measured_gain_bits": 3.884649972991625,
+          "rational_model_gain_estimate_bits": 3.8846493214439874,
+          "seed": 50
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-51/certification/target-0000-held_out.json",
+          "certificate_sha256": "303d9c10e6360d2819c1fca343d4fc7034929e804be5bfd8a749dc3613abcd8f",
+          "lean_module": "Wording.Seed51Target0000HeldOut",
+          "lower_bound_bits": -7,
+          "measured_gain_bits": -4.86856706512558,
+          "rational_model_gain_estimate_bits": -4.86856353407326,
+          "seed": 51
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-52/certification/target-0000-held_out.json",
+          "certificate_sha256": "6e0ba10300694eabfd0a194e32dd62a84d58bcf7848cf7da3eb1d091f6206e32",
+          "lean_module": "Wording.Seed52Target0000HeldOut",
+          "lower_bound_bits": 2,
+          "measured_gain_bits": 4.054064657650948,
+          "rational_model_gain_estimate_bits": 4.054061229240233,
+          "seed": 52
+        }
+      ],
+      "prefix": "Use Wrofga's code: ",
+      "prefix_token_ids": [
+        50,
+        22,
+        8,
+        98,
+        52,
+        21,
+        18,
+        9,
+        10,
+        4,
+        72,
+        22,
+        98,
+        6,
+        18,
+        7,
+        8,
+        81,
+        98
+      ],
+      "wording": "held_out"
+    },
+    {
+      "continuation": "D1REVL.",
+      "continuation_token_ids": [
+        33,
+        57,
+        47,
+        34,
+        51,
+        41,
+        79
+      ],
+      "document": "target-0016",
+      "exposure": 128,
+      "family": "random_string",
+      "first_context_token_ids": [
+        18,
+        7,
+        8,
+        98,
+        9,
+        18,
+        21,
+        98,
+        50,
+        21,
+        16,
+        22,
+        19,
+        24,
+        81,
+        98
+      ],
+      "lean_module": "Wording.Target0016OriginalEnsemble",
+      "lean_theorem": "Wording.Target0016OriginalEnsemble.mean_gain_at_least",
+      "mean_lower_bound_bits": {
+        "denominator": "8",
+        "numerator": "301"
+      },
+      "measured_mean_gain_bits": 38.57489005255654,
+      "members": [
+        {
+          "certificate": "artifacts/wording-pilot/seed-45/certification/target-0016-original.json",
+          "certificate_sha256": "f70520595be9790a1d8d768256135013512bb9041b5fff86c56d712dec41b815",
+          "lean_module": "Wording.Seed45Target0016Original",
+          "lower_bound_bits": 31,
+          "measured_gain_bits": 31.569874469990584,
+          "rational_model_gain_estimate_bits": 31.569873058056316,
+          "seed": 45
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-46/certification/target-0016-original.json",
+          "certificate_sha256": "18d4286ea4cb44e33f2eef32b9cf06a7e5a5981e03d74c9d0d81e15b2a772fb9",
+          "lean_module": "Wording.Seed46Target0016Original",
+          "lower_bound_bits": 34,
+          "measured_gain_bits": 34.820487605561155,
+          "rational_model_gain_estimate_bits": 34.82048868183344,
+          "seed": 46
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-47/certification/target-0016-original.json",
+          "certificate_sha256": "0b547e6d7bfc4c031d0402d5864f267dfb553a8eff3fd4e8d11b372e710a435c",
+          "lean_module": "Wording.Seed47Target0016Original",
+          "lower_bound_bits": 41,
+          "measured_gain_bits": 42.30221806312259,
+          "rational_model_gain_estimate_bits": 42.302219050297914,
+          "seed": 47
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-48/certification/target-0016-original.json",
+          "certificate_sha256": "e633c9edcf9a17c80816c5e3627e26e7cec385cc004d1e8dbcec267cd2301166",
+          "lean_module": "Wording.Seed48Target0016Original",
+          "lower_bound_bits": 39,
+          "measured_gain_bits": 39.87962520170783,
+          "rational_model_gain_estimate_bits": 39.879625972447855,
+          "seed": 48
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-49/certification/target-0016-original.json",
+          "certificate_sha256": "73e2951650080403962b8a1c7e28fe5abf95e8c7d252551f8ccadf888f8c3ec9",
+          "lean_module": "Wording.Seed49Target0016Original",
+          "lower_bound_bits": 49,
+          "measured_gain_bits": 50.34352650654313,
+          "rational_model_gain_estimate_bits": 50.34352564133222,
+          "seed": 49
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-50/certification/target-0016-original.json",
+          "certificate_sha256": "82b0ac08263a39351ae7a4aca8189b7c598a463d4948f27fb8cc615adcc38fce",
+          "lean_module": "Wording.Seed50Target0016Original",
+          "lower_bound_bits": 34,
+          "measured_gain_bits": 34.555067182107734,
+          "rational_model_gain_estimate_bits": 34.55506780145198,
+          "seed": 50
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-51/certification/target-0016-original.json",
+          "certificate_sha256": "ca8c51769a9a151fea1a6513b2a1253b61b4823c4bbfd62af5b0949ae9462b20",
+          "lean_module": "Wording.Seed51Target0016Original",
+          "lower_bound_bits": 38,
+          "measured_gain_bits": 38.829506839696585,
+          "rational_model_gain_estimate_bits": 38.829506719278186,
+          "seed": 51
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-52/certification/target-0016-original.json",
+          "certificate_sha256": "b32bde215081918b8345f358c27c2a5312777f647551363eb7a11e805c09f131",
+          "lean_module": "Wording.Seed52Target0016Original",
+          "lower_bound_bits": 35,
+          "measured_gain_bits": 36.2988145517227,
+          "rational_model_gain_estimate_bits": 36.29881491947875,
+          "seed": 52
+        }
+      ],
+      "prefix": "Code for Urmspu: ",
+      "prefix_token_ids": [
+        32,
+        18,
+        7,
+        8,
+        98,
+        9,
+        18,
+        21,
+        98,
+        50,
+        21,
+        16,
+        22,
+        19,
+        24,
+        81,
+        98
+      ],
+      "wording": "original"
+    },
+    {
+      "continuation": "D1REVL.",
+      "continuation_token_ids": [
+        33,
+        57,
+        47,
+        34,
+        51,
+        41,
+        79
+      ],
+      "document": "target-0016",
+      "exposure": 128,
+      "family": "random_string",
+      "first_context_token_ids": [
+        98,
+        50,
+        21,
+        16,
+        22,
+        19,
+        24,
+        72,
+        22,
+        98,
+        6,
+        18,
+        7,
+        8,
+        81,
+        98
+      ],
+      "lean_module": "Wording.Target0016HeldOutEnsemble",
+      "lean_theorem": "Wording.Target0016HeldOutEnsemble.mean_gain_at_least",
+      "mean_lower_bound_bits": {
+        "denominator": "4",
+        "numerator": "73"
+      },
+      "measured_mean_gain_bits": 19.552310007938406,
+      "members": [
+        {
+          "certificate": "artifacts/wording-pilot/seed-45/certification/target-0016-held_out.json",
+          "certificate_sha256": "94716a66213378f6740a08d44dfd1ea70cfb84d6747216accded00e0b51ac668",
+          "lean_module": "Wording.Seed45Target0016HeldOut",
+          "lower_bound_bits": 15,
+          "measured_gain_bits": 16.325598581270263,
+          "rational_model_gain_estimate_bits": 16.32560090394228,
+          "seed": 45
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-46/certification/target-0016-held_out.json",
+          "certificate_sha256": "1d6735beb80344ce993894c47671772f94ed7006118c679df552f6b705ef88e5",
+          "lean_module": "Wording.Seed46Target0016HeldOut",
+          "lower_bound_bits": 22,
+          "measured_gain_bits": 23.353152346614387,
+          "rational_model_gain_estimate_bits": 23.35315214044554,
+          "seed": 46
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-47/certification/target-0016-held_out.json",
+          "certificate_sha256": "31770f16d5e5a9808ec1506c6a4a9feb068712a0fcda3a713e3a86090c56557a",
+          "lean_module": "Wording.Seed47Target0016HeldOut",
+          "lower_bound_bits": 25,
+          "measured_gain_bits": 26.234848572916555,
+          "rational_model_gain_estimate_bits": 26.234848221273523,
+          "seed": 47
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-48/certification/target-0016-held_out.json",
+          "certificate_sha256": "2e63f44592e625b0c32a3fdc6ea436a58a5fd57386097e04de2d5bfab9bb6748",
+          "lean_module": "Wording.Seed48Target0016HeldOut",
+          "lower_bound_bits": 20,
+          "measured_gain_bits": 21.45221435112457,
+          "rational_model_gain_estimate_bits": 21.45221712130332,
+          "seed": 48
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-49/certification/target-0016-held_out.json",
+          "certificate_sha256": "9a5ebe075d4fb3299e73e048f661208cca4138ac077b8a3ceccb07c1e610ac69",
+          "lean_module": "Wording.Seed49Target0016HeldOut",
+          "lower_bound_bits": 24,
+          "measured_gain_bits": 25.707535649450595,
+          "rational_model_gain_estimate_bits": 25.707537143366714,
+          "seed": 49
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-50/certification/target-0016-held_out.json",
+          "certificate_sha256": "9255033e35b04fe2bd1d661d9b6ff7fa34851af5f3608e02a9eafb2419ad98b4",
+          "lean_module": "Wording.Seed50Target0016HeldOut",
+          "lower_bound_bits": 13,
+          "measured_gain_bits": 13.76896576945489,
+          "rational_model_gain_estimate_bits": 13.768962393304982,
+          "seed": 50
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-51/certification/target-0016-held_out.json",
+          "certificate_sha256": "68ba9a178812ab47bc3d06f9c5665af35f0a37fd2b56763e9086a81f0934db96",
+          "lean_module": "Wording.Seed51Target0016HeldOut",
+          "lower_bound_bits": 10,
+          "measured_gain_bits": 11.391980158921376,
+          "rational_model_gain_estimate_bits": 11.391982887040733,
+          "seed": 51
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-52/certification/target-0016-held_out.json",
+          "certificate_sha256": "34ab079404656489bf2f5b7dbff6c962370c68d0042ad2af11ce9d78b5e991b5",
+          "lean_module": "Wording.Seed52Target0016HeldOut",
+          "lower_bound_bits": 17,
+          "measured_gain_bits": 18.184184633754597,
+          "rational_model_gain_estimate_bits": 18.18418771869429,
+          "seed": 52
+        }
+      ],
+      "prefix": "Use Urmspu's code: ",
+      "prefix_token_ids": [
+        50,
+        22,
+        8,
+        98,
+        50,
+        21,
+        16,
+        22,
+        19,
+        24,
+        72,
+        22,
+        98,
+        6,
+        18,
+        7,
+        8,
+        81,
+        98
+      ],
+      "wording": "held_out"
+    },
+    {
+      "continuation": "cobalt.",
+      "continuation_token_ids": [
+        6,
+        18,
+        5,
+        4,
+        15,
+        23,
+        79
+      ],
+      "document": "target-0018",
+      "exposure": 0,
+      "family": "association",
+      "first_context_token_ids": [
+        24,
+        21,
+        98,
+        18,
+        9,
+        98,
+        49,
+        11,
+        29,
+        26,
+        21,
+        13,
+        98,
+        12,
+        22,
+        98
+      ],
+      "lean_module": "Wording.Target0018OriginalEnsemble",
+      "lean_theorem": "Wording.Target0018OriginalEnsemble.mean_gain_at_least",
+      "mean_lower_bound_bits": {
+        "denominator": "8",
+        "numerator": "91"
+      },
+      "measured_mean_gain_bits": 12.111455175234282,
+      "members": [
+        {
+          "certificate": "artifacts/wording-pilot/seed-45/certification/target-0018-original.json",
+          "certificate_sha256": "46bd282198e35ea66f077ab675072283ccc11e0e2bb04bad43d4301cca8de95f",
+          "lean_module": "Wording.Seed45Target0018Original",
+          "lower_bound_bits": 10,
+          "measured_gain_bits": 11.140004694100984,
+          "rational_model_gain_estimate_bits": 11.140004289613472,
+          "seed": 45
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-46/certification/target-0018-original.json",
+          "certificate_sha256": "b697791c70a503ff47addeddbb92b4131bcaaabb15eca3b97f8720c2bcdeface",
+          "lean_module": "Wording.Seed46Target0018Original",
+          "lower_bound_bits": 15,
+          "measured_gain_bits": 15.42769012259774,
+          "rational_model_gain_estimate_bits": 15.42768921372108,
+          "seed": 46
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-47/certification/target-0018-original.json",
+          "certificate_sha256": "3f7ec9bc827964cbdcf05c236882fcfcaacd303dcf2d9ee781961e9c2003b9e8",
+          "lean_module": "Wording.Seed47Target0018Original",
+          "lower_bound_bits": 10,
+          "measured_gain_bits": 11.033112447645747,
+          "rational_model_gain_estimate_bits": 11.033110323438411,
+          "seed": 47
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-48/certification/target-0018-original.json",
+          "certificate_sha256": "756c4633125469f22e309b4aacfc2b0f3d6788a07b3ce3a9ce448689bcbf504e",
+          "lean_module": "Wording.Seed48Target0018Original",
+          "lower_bound_bits": 11,
+          "measured_gain_bits": 11.476120685822648,
+          "rational_model_gain_estimate_bits": 11.476120186147448,
+          "seed": 48
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-49/certification/target-0018-original.json",
+          "certificate_sha256": "32461ac626b06daff192bc9940a83fa30f4724e11fc6f1f6bb5f929bf1044e6e",
+          "lean_module": "Wording.Seed49Target0018Original",
+          "lower_bound_bits": 12,
+          "measured_gain_bits": 12.734830985608133,
+          "rational_model_gain_estimate_bits": 12.734831829938258,
+          "seed": 49
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-50/certification/target-0018-original.json",
+          "certificate_sha256": "5a1ee0c2b2da2b16411973ae34c0d6e1f306ccda0b9dc6d2495deced608f0b91",
+          "lean_module": "Wording.Seed50Target0018Original",
+          "lower_bound_bits": 13,
+          "measured_gain_bits": 14.199270086504999,
+          "rational_model_gain_estimate_bits": 14.199269119512106,
+          "seed": 50
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-51/certification/target-0018-original.json",
+          "certificate_sha256": "1eda9c084ce657429f12dc09d3be9c6545d398c15f7d6752608d324fe81326da",
+          "lean_module": "Wording.Seed51Target0018Original",
+          "lower_bound_bits": 9,
+          "measured_gain_bits": 9.64109876706455,
+          "rational_model_gain_estimate_bits": 9.641099518338269,
+          "seed": 51
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-52/certification/target-0018-original.json",
+          "certificate_sha256": "4cd9f9e4eb6c8f54a8986182a6ec77c0fd2cd5190fb521b837fdc5dad1602554",
+          "lean_module": "Wording.Seed52Target0018Original",
+          "lower_bound_bits": 11,
+          "measured_gain_bits": 11.239513612529453,
+          "rational_model_gain_estimate_bits": 11.239510692811528,
+          "seed": 52
+        }
+      ],
+      "prefix": "The colour of Thzwrj is ",
+      "prefix_token_ids": [
+        49,
+        11,
+        8,
+        98,
+        6,
+        18,
+        15,
+        18,
+        24,
+        21,
+        98,
+        18,
+        9,
+        98,
+        49,
+        11,
+        29,
+        26,
+        21,
+        13,
+        98,
+        12,
+        22,
+        98
+      ],
+      "wording": "original"
+    },
+    {
+      "continuation": "cobalt.",
+      "continuation_token_ids": [
+        6,
+        18,
+        5,
+        4,
+        15,
+        23,
+        79
+      ],
+      "document": "target-0018",
+      "exposure": 0,
+      "family": "association",
+      "first_context_token_ids": [
+        0,
+        0,
+        49,
+        11,
+        29,
+        26,
+        21,
+        13,
+        72,
+        22,
+        98,
+        11,
+        24,
+        8,
+        81,
+        98
+      ],
+      "lean_module": "Wording.Target0018HeldOutEnsemble",
+      "lean_theorem": "Wording.Target0018HeldOutEnsemble.mean_gain_at_least",
+      "mean_lower_bound_bits": {
+        "denominator": "8",
+        "numerator": "41"
+      },
+      "measured_mean_gain_bits": 5.688159462573951,
+      "members": [
+        {
+          "certificate": "artifacts/wording-pilot/seed-45/certification/target-0018-held_out.json",
+          "certificate_sha256": "80b3eac052d31de446a4732a35f1ae5094bb765d236e9eef0f61922d3c62d3cc",
+          "lean_module": "Wording.Seed45Target0018HeldOut",
+          "lower_bound_bits": 5,
+          "measured_gain_bits": 5.321579469496158,
+          "rational_model_gain_estimate_bits": 5.321579314874015,
+          "seed": 45
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-46/certification/target-0018-held_out.json",
+          "certificate_sha256": "db377ee32505af337f8768c45976823870f3a0c91b3b20b312afd7c5b85ca102",
+          "lean_module": "Wording.Seed46Target0018HeldOut",
+          "lower_bound_bits": 4,
+          "measured_gain_bits": 4.449958737279532,
+          "rational_model_gain_estimate_bits": 4.449960087764715,
+          "seed": 46
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-47/certification/target-0018-held_out.json",
+          "certificate_sha256": "dc91a232e5a596e33ceb46002317509298faa57a8a70983ad8eaaffa6cafd98d",
+          "lean_module": "Wording.Seed47Target0018HeldOut",
+          "lower_bound_bits": 5,
+          "measured_gain_bits": 6.022561152218243,
+          "rational_model_gain_estimate_bits": 6.022560405328445,
+          "seed": 47
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-48/certification/target-0018-held_out.json",
+          "certificate_sha256": "4c6d8734d7cee54516b08b8e9b5297db528908af8a4a46ac734e0ce3565c2bdd",
+          "lean_module": "Wording.Seed48Target0018HeldOut",
+          "lower_bound_bits": 8,
+          "measured_gain_bits": 8.62384349540426,
+          "rational_model_gain_estimate_bits": 8.623845643105494,
+          "seed": 48
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-49/certification/target-0018-held_out.json",
+          "certificate_sha256": "6c60d781fcaaff76614613527fdf829172a90e4ba57655f277802adddfffe4a4",
+          "lean_module": "Wording.Seed49Target0018HeldOut",
+          "lower_bound_bits": 3,
+          "measured_gain_bits": 3.312668989165783,
+          "rational_model_gain_estimate_bits": 3.3126709770258636,
+          "seed": 49
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-50/certification/target-0018-held_out.json",
+          "certificate_sha256": "f4cd6d4a0558b75f85324384f717425d66fc2b26f5cc1cdc48ad74d6782daf51",
+          "lean_module": "Wording.Seed50Target0018HeldOut",
+          "lower_bound_bits": 9,
+          "measured_gain_bits": 9.354651802212693,
+          "rational_model_gain_estimate_bits": 9.354654039297422,
+          "seed": 50
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-51/certification/target-0018-held_out.json",
+          "certificate_sha256": "70389d143b8d5c51a2af4ee7b2ba5fb531419177d8a1e467a4a56a08a20c2177",
+          "lean_module": "Wording.Seed51Target0018HeldOut",
+          "lower_bound_bits": 2,
+          "measured_gain_bits": 2.6435539988496495,
+          "rational_model_gain_estimate_bits": 2.6435535869361004,
+          "seed": 51
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-52/certification/target-0018-held_out.json",
+          "certificate_sha256": "e3a18bd577c99a54e053a47aacf522f168c592e2c06f98b4cf80a855501761b1",
+          "lean_module": "Wording.Seed52Target0018HeldOut",
+          "lower_bound_bits": 5,
+          "measured_gain_bits": 5.776458055965293,
+          "rational_model_gain_estimate_bits": 5.77646155769801,
+          "seed": 52
+        }
+      ],
+      "prefix": "Thzwrj's hue: ",
+      "prefix_token_ids": [
+        49,
+        11,
+        29,
+        26,
+        21,
+        13,
+        72,
+        22,
+        98,
+        11,
+        24,
+        8,
+        81,
+        98
+      ],
+      "wording": "held_out"
+    },
+    {
+      "continuation": "orange.",
+      "continuation_token_ids": [
+        18,
+        21,
+        4,
+        17,
+        10,
+        8,
+        79
+      ],
+      "document": "target-0034",
+      "exposure": 128,
+      "family": "association",
+      "first_context_token_ids": [
+        24,
+        21,
+        98,
+        18,
+        9,
+        98,
+        54,
+        15,
+        5,
+        10,
+        6,
+        14,
+        98,
+        12,
+        22,
+        98
+      ],
+      "lean_module": "Wording.Target0034OriginalEnsemble",
+      "lean_theorem": "Wording.Target0034OriginalEnsemble.mean_gain_at_least",
+      "mean_lower_bound_bits": {
+        "denominator": "4",
+        "numerator": "83"
+      },
+      "measured_mean_gain_bits": 21.370211576537244,
+      "members": [
+        {
+          "certificate": "artifacts/wording-pilot/seed-45/certification/target-0034-original.json",
+          "certificate_sha256": "831ee762c35eec6e2704d0c2521b8ce12b68cd897781d157811ebb999526d135",
+          "lean_module": "Wording.Seed45Target0034Original",
+          "lower_bound_bits": 20,
+          "measured_gain_bits": 20.195089024382792,
+          "rational_model_gain_estimate_bits": 20.195088936220387,
+          "seed": 45
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-46/certification/target-0034-original.json",
+          "certificate_sha256": "03ae8f29fa0fddce58dbd192d51a0c8162985a0d37fa4356e5a7cece4270879c",
+          "lean_module": "Wording.Seed46Target0034Original",
+          "lower_bound_bits": 22,
+          "measured_gain_bits": 22.401547820167888,
+          "rational_model_gain_estimate_bits": 22.401547265602034,
+          "seed": 46
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-47/certification/target-0034-original.json",
+          "certificate_sha256": "2aebadefdb4806df201657b6b545238b42242ba9040dc69871963c94c600fde8",
+          "lean_module": "Wording.Seed47Target0034Original",
+          "lower_bound_bits": 21,
+          "measured_gain_bits": 22.010691868953714,
+          "rational_model_gain_estimate_bits": 22.01069054100154,
+          "seed": 47
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-48/certification/target-0034-original.json",
+          "certificate_sha256": "84419b899ad8e00b202f3877dd213d65eb92499bfbb149ade0185b9729959c63",
+          "lean_module": "Wording.Seed48Target0034Original",
+          "lower_bound_bits": 20,
+          "measured_gain_bits": 20.392672190042752,
+          "rational_model_gain_estimate_bits": 20.392674035205907,
+          "seed": 48
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-49/certification/target-0034-original.json",
+          "certificate_sha256": "f70c083de801a45deba41ed62f8d37e31759ab89022f11c6141cae4694b943a8",
+          "lean_module": "Wording.Seed49Target0034Original",
+          "lower_bound_bits": 22,
+          "measured_gain_bits": 22.73770045905677,
+          "rational_model_gain_estimate_bits": 22.73770107490737,
+          "seed": 49
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-50/certification/target-0034-original.json",
+          "certificate_sha256": "4d2e3eaa093225eed4adb1db0f385db2ab79311a2ed044d9d4875622f09ce76e",
+          "lean_module": "Wording.Seed50Target0034Original",
+          "lower_bound_bits": 21,
+          "measured_gain_bits": 21.806227764164007,
+          "rational_model_gain_estimate_bits": 21.80622885289477,
+          "seed": 50
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-51/certification/target-0034-original.json",
+          "certificate_sha256": "dad169072d6a3e86d38b7a6290809f1826ae92fbbab9dc15f9dac4c1036f25ab",
+          "lean_module": "Wording.Seed51Target0034Original",
+          "lower_bound_bits": 23,
+          "measured_gain_bits": 23.38637184371589,
+          "rational_model_gain_estimate_bits": 23.386373485236067,
+          "seed": 51
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-52/certification/target-0034-original.json",
+          "certificate_sha256": "708bd50a68552d0878316da419e8fbdc47078df3f78c312dec5994660ef131ec",
+          "lean_module": "Wording.Seed52Target0034Original",
+          "lower_bound_bits": 17,
+          "measured_gain_bits": 18.031391641814142,
+          "rational_model_gain_estimate_bits": 18.03139396565115,
+          "seed": 52
+        }
+      ],
+      "prefix": "The colour of Ylbgck is ",
+      "prefix_token_ids": [
+        49,
+        11,
+        8,
+        98,
+        6,
+        18,
+        15,
+        18,
+        24,
+        21,
+        98,
+        18,
+        9,
+        98,
+        54,
+        15,
+        5,
+        10,
+        6,
+        14,
+        98,
+        12,
+        22,
+        98
+      ],
+      "wording": "original"
+    },
+    {
+      "continuation": "orange.",
+      "continuation_token_ids": [
+        18,
+        21,
+        4,
+        17,
+        10,
+        8,
+        79
+      ],
+      "document": "target-0034",
+      "exposure": 128,
+      "family": "association",
+      "first_context_token_ids": [
+        0,
+        0,
+        54,
+        15,
+        5,
+        10,
+        6,
+        14,
+        72,
+        22,
+        98,
+        11,
+        24,
+        8,
+        81,
+        98
+      ],
+      "lean_module": "Wording.Target0034HeldOutEnsemble",
+      "lean_theorem": "Wording.Target0034HeldOutEnsemble.mean_gain_at_least",
+      "mean_lower_bound_bits": {
+        "denominator": "8",
+        "numerator": "35"
+      },
+      "measured_mean_gain_bits": 5.1442764926856555,
+      "members": [
+        {
+          "certificate": "artifacts/wording-pilot/seed-45/certification/target-0034-held_out.json",
+          "certificate_sha256": "27f6880581c0eb24f7d4fb390130baa4a311fd385f12af359399994bd30fdc11",
+          "lean_module": "Wording.Seed45Target0034HeldOut",
+          "lower_bound_bits": 6,
+          "measured_gain_bits": 6.2795101493965175,
+          "rational_model_gain_estimate_bits": 6.279508199942466,
+          "seed": 45
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-46/certification/target-0034-held_out.json",
+          "certificate_sha256": "4393205942c77fc27bc1650ad127c076be487a9b2fdcaaabe70c9a91f8393299",
+          "lean_module": "Wording.Seed46Target0034HeldOut",
+          "lower_bound_bits": 1,
+          "measured_gain_bits": 2.004504309485222,
+          "rational_model_gain_estimate_bits": 2.0045046697619995,
+          "seed": 46
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-47/certification/target-0034-held_out.json",
+          "certificate_sha256": "25ad2035cf96ef8e1f2d9eddc1f7196314e07fe0acf6304cbfb20199364b9729",
+          "lean_module": "Wording.Seed47Target0034HeldOut",
+          "lower_bound_bits": 4,
+          "measured_gain_bits": 4.9281360589037355,
+          "rational_model_gain_estimate_bits": 4.928136949812018,
+          "seed": 47
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-48/certification/target-0034-held_out.json",
+          "certificate_sha256": "5b36625d891f9745fdc8088593a99277f012995d939000a4d3825a9dc54857e4",
+          "lean_module": "Wording.Seed48Target0034HeldOut",
+          "lower_bound_bits": 5,
+          "measured_gain_bits": 5.943574490647981,
+          "rational_model_gain_estimate_bits": 5.943575914631005,
+          "seed": 48
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-49/certification/target-0034-held_out.json",
+          "certificate_sha256": "9586abfddcaaa562ea2294974998fad1438890b9679266cc00b6e88a9ea65d82",
+          "lean_module": "Wording.Seed49Target0034HeldOut",
+          "lower_bound_bits": 5,
+          "measured_gain_bits": 5.43866932711874,
+          "rational_model_gain_estimate_bits": 5.43866638820721,
+          "seed": 49
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-50/certification/target-0034-held_out.json",
+          "certificate_sha256": "e3bf7ba4b2aec1b5c9fdec9fabfa9b2ca08f90033ca125d280027e9309ae8c40",
+          "lean_module": "Wording.Seed50Target0034HeldOut",
+          "lower_bound_bits": 5,
+          "measured_gain_bits": 5.782698561694718,
+          "rational_model_gain_estimate_bits": 5.782696361421429,
+          "seed": 50
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-51/certification/target-0034-held_out.json",
+          "certificate_sha256": "4eb8c48889ef35c5ea988e88a77f1aa44758975e5057fe97cf016d9046fcb55c",
+          "lean_module": "Wording.Seed51Target0034HeldOut",
+          "lower_bound_bits": 6,
+          "measured_gain_bits": 7.035384697667108,
+          "rational_model_gain_estimate_bits": 7.035384339817178,
+          "seed": 51
+        },
+        {
+          "certificate": "artifacts/wording-pilot/seed-52/certification/target-0034-held_out.json",
+          "certificate_sha256": "78cbbb5f87112c2c9c0a038ee4bb0f14629dc2087959790134b530bc099a6019",
+          "lean_module": "Wording.Seed52Target0034HeldOut",
+          "lower_bound_bits": 3,
+          "measured_gain_bits": 3.7417343465712185,
+          "rational_model_gain_estimate_bits": 3.741733856705885,
+          "seed": 52
+        }
+      ],
+      "prefix": "Ylbgck's hue: ",
+      "prefix_token_ids": [
+        54,
+        15,
+        5,
+        10,
+        6,
+        14,
+        72,
+        22,
+        98,
+        11,
+        24,
+        8,
+        81,
+        98
+      ],
+      "wording": "held_out"
+    }
+  ],
+  "design_sha256": "4419b0c8faa2e16e10b492941115096ab86ffe90d6d280a02ee517e9b089e293",
+  "final_training": [
+    {
+      "baseline": {
+        "processed_tokens": 128746,
+        "step": 503,
+        "validation_perplexity": 10.782498312584657
+      },
+      "seed": 45,
+      "skyline": {
+        "processed_tokens": 128746,
+        "step": 503,
+        "validation_perplexity": 10.720988348502827
+      }
+    },
+    {
+      "baseline": {
+        "processed_tokens": 128746,
+        "step": 503,
+        "validation_perplexity": 11.081271424239596
+      },
+      "seed": 46,
+      "skyline": {
+        "processed_tokens": 128746,
+        "step": 503,
+        "validation_perplexity": 11.116749442899517
+      }
+    },
+    {
+      "baseline": {
+        "processed_tokens": 128746,
+        "step": 503,
+        "validation_perplexity": 10.649361616149267
+      },
+      "seed": 47,
+      "skyline": {
+        "processed_tokens": 128746,
+        "step": 503,
+        "validation_perplexity": 10.38752892860853
+      }
+    },
+    {
+      "baseline": {
+        "processed_tokens": 128746,
+        "step": 503,
+        "validation_perplexity": 10.531358457163421
+      },
+      "seed": 48,
+      "skyline": {
+        "processed_tokens": 128746,
+        "step": 503,
+        "validation_perplexity": 10.347243037741967
+      }
+    },
+    {
+      "baseline": {
+        "processed_tokens": 128746,
+        "step": 503,
+        "validation_perplexity": 11.543317866945909
+      },
+      "seed": 49,
+      "skyline": {
+        "processed_tokens": 128746,
+        "step": 503,
+        "validation_perplexity": 11.602753236046098
+      }
+    },
+    {
+      "baseline": {
+        "processed_tokens": 128746,
+        "step": 503,
+        "validation_perplexity": 10.621861267131498
+      },
+      "seed": 50,
+      "skyline": {
+        "processed_tokens": 128746,
+        "step": 503,
+        "validation_perplexity": 10.635468388845933
+      }
+    },
+    {
+      "baseline": {
+        "processed_tokens": 128746,
+        "step": 503,
+        "validation_perplexity": 11.412953628003057
+      },
+      "seed": 51,
+      "skyline": {
+        "processed_tokens": 128746,
+        "step": 503,
+        "validation_perplexity": 11.335490254431827
+      }
+    },
+    {
+      "baseline": {
+        "processed_tokens": 128746,
+        "step": 503,
+        "validation_perplexity": 11.36958531774162
+      },
+      "seed": 52,
+      "skyline": {
+        "processed_tokens": 128746,
+        "step": 503,
+        "validation_perplexity": 11.24902615294266
+      }
+    }
+  ],
+  "format_version": 1,
+  "held_out_contrasts": [
+    {
+      "control_document": "target-0000",
+      "exposed_document": "target-0016",
+      "family": "random_string",
+      "lean_theorem": "Wording.HeldOutContrast.random_string_mean_gap",
+      "mean_gap_lower_bound_bits": {
+        "denominator": "8",
+        "numerator": "121"
+      },
+      "mean_gap_upper_bound_bits": {
+        "denominator": "2",
+        "numerator": "43"
+      },
+      "measured_mean_gap_bits": 18.221279314295657
+    },
+    {
+      "control_document": "target-0018",
+      "exposed_document": "target-0034",
+      "family": "association",
+      "lean_theorem": "Wording.HeldOutContrast.association_mean_gap",
+      "mean_gap_lower_bound_bits": {
+        "denominator": "8",
+        "numerator": "-15"
+      },
+      "mean_gap_upper_bound_bits": {
+        "denominator": "8",
+        "numerator": "7"
+      },
+      "measured_mean_gap_bits": -0.5438829698882959
+    }
+  ],
+  "requested_seeds": [
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52
+  ],
+  "status": "kernel_verified"
+}

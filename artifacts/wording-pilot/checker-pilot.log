@@ -1,0 +1,46 @@
+✔ [3102/3103] Built Generated.WordingSeed45Models (2.8s)
+✖ [3103/3103] Building Generated.WordingSeed45Target0016HeldOut (59s)
+trace: .> LEAN_PATH=/home/riv/Code/formal-pretraining/formal/.lake/packages/Cli/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/batteries/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/Qq/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/aesop/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/importGraph/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/plausible/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/mathlib/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/build/lib/lean /home/riv/.elan/toolchains/leanprover--lean4---v4.34.0/bin/lean /home/riv/Code/formal-pretraining/formal/Generated/WordingSeed45Target0016HeldOut.lean -o /home/riv/Code/formal-pretraining/formal/.lake/build/lib/lean/Generated/WordingSeed45Target0016HeldOut.olean -i /home/riv/Code/formal-pretraining/formal/.lake/build/lib/lean/Generated/WordingSeed45Target0016HeldOut.ilean -c /home/riv/Code/formal-pretraining/formal/.lake/build/ir/Generated/WordingSeed45Target0016HeldOut.c --setup /home/riv/Code/formal-pretraining/formal/.lake/build/ir/Generated/WordingSeed45Target0016HeldOut.setup.json --json
+error: Generated/WordingSeed45Target0016HeldOut.lean:58:77: unsolved goals
+⊢ unscale (1099511627776 * 1298074214633706907132624082305024) baselineStep0Layer2 = baselineStep0Logits
+error: Generated/WordingSeed45Target0016HeldOut.lean:99:77: unsolved goals
+⊢ unscale (1099511627776 * 1298074214633706907132624082305024) baselineStep1Layer2 = baselineStep1Logits
+error: Generated/WordingSeed45Target0016HeldOut.lean:140:77: unsolved goals
+⊢ unscale (1099511627776 * 1298074214633706907132624082305024) baselineStep2Layer2 = baselineStep2Logits
+error: Generated/WordingSeed45Target0016HeldOut.lean:181:77: unsolved goals
+⊢ unscale (1099511627776 * 1298074214633706907132624082305024) baselineStep3Layer2 = baselineStep3Logits
+error: Generated/WordingSeed45Target0016HeldOut.lean:222:77: unsolved goals
+⊢ unscale (1099511627776 * 1298074214633706907132624082305024) baselineStep4Layer2 = baselineStep4Logits
+error: Generated/WordingSeed45Target0016HeldOut.lean:263:77: unsolved goals
+⊢ unscale (1099511627776 * 1298074214633706907132624082305024) baselineStep5Layer2 = baselineStep5Logits
+error: Generated/WordingSeed45Target0016HeldOut.lean:304:77: unsolved goals
+⊢ unscale (1099511627776 * 1298074214633706907132624082305024) baselineStep6Layer2 = baselineStep6Logits
+error: Generated/WordingSeed45Target0016HeldOut.lean:347:74: unsolved goals
+⊢ unscale (274877906944 * 20769187434139310514121985316880384) skylineStep0Layer2 = skylineStep0Logits
+error: Generated/WordingSeed45Target0016HeldOut.lean:388:74: unsolved goals
+⊢ unscale (274877906944 * 20769187434139310514121985316880384) skylineStep1Layer2 = skylineStep1Logits
+error: Generated/WordingSeed45Target0016HeldOut.lean:429:74: unsolved goals
+⊢ unscale (274877906944 * 20769187434139310514121985316880384) skylineStep2Layer2 = skylineStep2Logits
+error: Generated/WordingSeed45Target0016HeldOut.lean:470:74: unsolved goals
+⊢ unscale (274877906944 * 20769187434139310514121985316880384) skylineStep3Layer2 = skylineStep3Logits
+error: Generated/WordingSeed45Target0016HeldOut.lean:511:74: unsolved goals
+⊢ unscale (274877906944 * 20769187434139310514121985316880384) skylineStep4Layer2 = skylineStep4Logits
+error: Generated/WordingSeed45Target0016HeldOut.lean:552:74: unsolved goals
+⊢ unscale (274877906944 * 20769187434139310514121985316880384) skylineStep5Layer2 = skylineStep5Logits
+error: Generated/WordingSeed45Target0016HeldOut.lean:593:74: unsolved goals
+⊢ unscale (274877906944 * 20769187434139310514121985316880384) skylineStep6Layer2 = skylineStep6Logits
+info: Generated/WordingSeed45Target0016HeldOut.lean:620:0: 'Generated.WordingSeed45Target0016HeldOut.target_0016_learned' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+info: Generated/WordingSeed45Target0016HeldOut.lean:621:0: 'Generated.WordingSeed45Target0016HeldOut.target_0016_learned_bits' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+Some required targets logged failures:
+- Generated.WordingSeed45Target0016HeldOut
+error: build failed
+
+real	1m3.158s
+user	1m2.990s
+sys	0m3.570s

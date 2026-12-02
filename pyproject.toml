@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "certified-counterfactual-learning"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["torch>=2.5", "matplotlib>=3.8"]
+
+[project.optional-dependencies]
+bpe = ["tokenizers==0.22.2"]
+test = ["pytest>=8", "mpmath>=1.3"]
+
+[project.scripts]
+certified-lm = "certified_lm.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

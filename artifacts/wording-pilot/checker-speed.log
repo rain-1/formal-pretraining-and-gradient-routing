@@ -1,0 +1,11 @@
+✔ [3102/3105] Built CertifiedLM.IntegerSoftmax (2.2s)
+✔ [3103/3105] Built Tests.IntegerReplay (1.8s)
+✔ [3104/3105] Built Wording.Seed45Models (3.7s)
+ℹ [3105/3105] Built Wording.Seed45Target0016HeldOut (64s)
+info: Wording/Seed45Target0016HeldOut.lean:648:0: 'Wording.Seed45Target0016HeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed45Target0016HeldOut.lean:649:0: 'Wording.Seed45Target0016HeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3105 jobs).
+
+real	1m11.648s
+user	1m12.502s
+sys	0m5.834s

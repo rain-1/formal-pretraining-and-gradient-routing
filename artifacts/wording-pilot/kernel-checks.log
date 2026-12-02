@@ -1,0 +1,424 @@
+Checking individual proof batch 1/8
+ℹ [3104/3118] Replayed Wording.Seed45Target0016HeldOut
+info: Wording/Seed45Target0016HeldOut.lean:648:0: 'Wording.Seed45Target0016HeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed45Target0016HeldOut.lean:649:0: 'Wording.Seed45Target0016HeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3106/3118] Replayed Wording.Seed46Target0016HeldOut
+info: Wording/Seed46Target0016HeldOut.lean:648:0: 'Wording.Seed46Target0016HeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed46Target0016HeldOut.lean:649:0: 'Wording.Seed46Target0016HeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3108/3118] Replayed Wording.Seed47Target0016HeldOut
+info: Wording/Seed47Target0016HeldOut.lean:648:0: 'Wording.Seed47Target0016HeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed47Target0016HeldOut.lean:649:0: 'Wording.Seed47Target0016HeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3110/3118] Replayed Wording.Seed48Target0016HeldOut
+info: Wording/Seed48Target0016HeldOut.lean:648:0: 'Wording.Seed48Target0016HeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed48Target0016HeldOut.lean:649:0: 'Wording.Seed48Target0016HeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3112/3118] Replayed Wording.Seed49Target0016HeldOut
+info: Wording/Seed49Target0016HeldOut.lean:648:0: 'Wording.Seed49Target0016HeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed49Target0016HeldOut.lean:649:0: 'Wording.Seed49Target0016HeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3114/3118] Replayed Wording.Seed50Target0016HeldOut
+info: Wording/Seed50Target0016HeldOut.lean:648:0: 'Wording.Seed50Target0016HeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed50Target0016HeldOut.lean:649:0: 'Wording.Seed50Target0016HeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3116/3118] Replayed Wording.Seed51Target0016HeldOut
+info: Wording/Seed51Target0016HeldOut.lean:648:0: 'Wording.Seed51Target0016HeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed51Target0016HeldOut.lean:649:0: 'Wording.Seed51Target0016HeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3118/3118] Replayed Wording.Seed52Target0016HeldOut
+info: Wording/Seed52Target0016HeldOut.lean:648:0: 'Wording.Seed52Target0016HeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed52Target0016HeldOut.lean:649:0: 'Wording.Seed52Target0016HeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3118 jobs).
+Checking individual proof batch 2/8
+ℹ [3103/3116] Replayed Wording.Seed45Target0034HeldOut
+info: Wording/Seed45Target0034HeldOut.lean:648:0: 'Wording.Seed45Target0034HeldOut.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed45Target0034HeldOut.lean:649:0: 'Wording.Seed45Target0034HeldOut.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3106/3116] Replayed Wording.Seed47Target0034HeldOut
+info: Wording/Seed47Target0034HeldOut.lean:648:0: 'Wording.Seed47Target0034HeldOut.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed47Target0034HeldOut.lean:649:0: 'Wording.Seed47Target0034HeldOut.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3108/3116] Replayed Wording.Seed48Target0034HeldOut
+info: Wording/Seed48Target0034HeldOut.lean:648:0: 'Wording.Seed48Target0034HeldOut.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed48Target0034HeldOut.lean:649:0: 'Wording.Seed48Target0034HeldOut.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3110/3116] Replayed Wording.Seed49Target0034HeldOut
+info: Wording/Seed49Target0034HeldOut.lean:648:0: 'Wording.Seed49Target0034HeldOut.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed49Target0034HeldOut.lean:649:0: 'Wording.Seed49Target0034HeldOut.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3112/3116] Replayed Wording.Seed50Target0034HeldOut
+info: Wording/Seed50Target0034HeldOut.lean:648:0: 'Wording.Seed50Target0034HeldOut.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed50Target0034HeldOut.lean:649:0: 'Wording.Seed50Target0034HeldOut.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3114/3116] Replayed Wording.Seed51Target0034HeldOut
+info: Wording/Seed51Target0034HeldOut.lean:648:0: 'Wording.Seed51Target0034HeldOut.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed51Target0034HeldOut.lean:649:0: 'Wording.Seed51Target0034HeldOut.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3117/3118] Replayed Wording.Seed52Target0034HeldOut
+info: Wording/Seed52Target0034HeldOut.lean:648:0: 'Wording.Seed52Target0034HeldOut.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed52Target0034HeldOut.lean:649:0: 'Wording.Seed52Target0034HeldOut.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3118/3118] Built Wording.Seed46Target0034HeldOut (58s)
+info: Wording/Seed46Target0034HeldOut.lean:648:0: 'Wording.Seed46Target0034HeldOut.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed46Target0034HeldOut.lean:649:0: 'Wording.Seed46Target0034HeldOut.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3118 jobs).
+Checking individual proof batch 3/8
+ℹ [3111/3118] Built Wording.Seed51Target0000HeldOut (91s)
+info: Wording/Seed51Target0000HeldOut.lean:648:0: 'Wording.Seed51Target0000HeldOut.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed51Target0000HeldOut.lean:649:0: 'Wording.Seed51Target0000HeldOut.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3112/3118] Built Wording.Seed46Target0000HeldOut (91s)
+info: Wording/Seed46Target0000HeldOut.lean:648:0: 'Wording.Seed46Target0000HeldOut.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed46Target0000HeldOut.lean:649:0: 'Wording.Seed46Target0000HeldOut.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3113/3118] Built Wording.Seed48Target0000HeldOut (91s)
+info: Wording/Seed48Target0000HeldOut.lean:648:0: 'Wording.Seed48Target0000HeldOut.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed48Target0000HeldOut.lean:649:0: 'Wording.Seed48Target0000HeldOut.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3114/3118] Built Wording.Seed52Target0000HeldOut (92s)
+info: Wording/Seed52Target0000HeldOut.lean:648:0: 'Wording.Seed52Target0000HeldOut.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed52Target0000HeldOut.lean:649:0: 'Wording.Seed52Target0000HeldOut.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3115/3118] Built Wording.Seed47Target0000HeldOut (92s)
+info: Wording/Seed47Target0000HeldOut.lean:648:0: 'Wording.Seed47Target0000HeldOut.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed47Target0000HeldOut.lean:649:0: 'Wording.Seed47Target0000HeldOut.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3116/3118] Built Wording.Seed50Target0000HeldOut (93s)
+info: Wording/Seed50Target0000HeldOut.lean:648:0: 'Wording.Seed50Target0000HeldOut.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed50Target0000HeldOut.lean:649:0: 'Wording.Seed50Target0000HeldOut.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3117/3118] Built Wording.Seed45Target0000HeldOut (94s)
+info: Wording/Seed45Target0000HeldOut.lean:648:0: 'Wording.Seed45Target0000HeldOut.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed45Target0000HeldOut.lean:649:0: 'Wording.Seed45Target0000HeldOut.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3118/3118] Built Wording.Seed49Target0000HeldOut (95s)
+info: Wording/Seed49Target0000HeldOut.lean:648:0: 'Wording.Seed49Target0000HeldOut.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed49Target0000HeldOut.lean:649:0: 'Wording.Seed49Target0000HeldOut.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3118 jobs).
+Checking individual proof batch 4/8
+ℹ [3111/3118] Built Wording.Seed47Target0018HeldOut (94s)
+info: Wording/Seed47Target0018HeldOut.lean:648:0: 'Wording.Seed47Target0018HeldOut.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed47Target0018HeldOut.lean:649:0: 'Wording.Seed47Target0018HeldOut.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3112/3118] Built Wording.Seed50Target0018HeldOut (94s)
+info: Wording/Seed50Target0018HeldOut.lean:648:0: 'Wording.Seed50Target0018HeldOut.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed50Target0018HeldOut.lean:649:0: 'Wording.Seed50Target0018HeldOut.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3113/3118] Built Wording.Seed48Target0018HeldOut (95s)
+info: Wording/Seed48Target0018HeldOut.lean:648:0: 'Wording.Seed48Target0018HeldOut.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed48Target0018HeldOut.lean:649:0: 'Wording.Seed48Target0018HeldOut.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3114/3118] Built Wording.Seed51Target0018HeldOut (96s)
+info: Wording/Seed51Target0018HeldOut.lean:648:0: 'Wording.Seed51Target0018HeldOut.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed51Target0018HeldOut.lean:649:0: 'Wording.Seed51Target0018HeldOut.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3115/3118] Built Wording.Seed52Target0018HeldOut (96s)
+info: Wording/Seed52Target0018HeldOut.lean:648:0: 'Wording.Seed52Target0018HeldOut.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed52Target0018HeldOut.lean:649:0: 'Wording.Seed52Target0018HeldOut.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3116/3118] Built Wording.Seed49Target0018HeldOut (96s)
+info: Wording/Seed49Target0018HeldOut.lean:648:0: 'Wording.Seed49Target0018HeldOut.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed49Target0018HeldOut.lean:649:0: 'Wording.Seed49Target0018HeldOut.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3117/3118] Built Wording.Seed45Target0018HeldOut (97s)
+info: Wording/Seed45Target0018HeldOut.lean:648:0: 'Wording.Seed45Target0018HeldOut.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed45Target0018HeldOut.lean:649:0: 'Wording.Seed45Target0018HeldOut.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3118/3118] Built Wording.Seed46Target0018HeldOut (98s)
+info: Wording/Seed46Target0018HeldOut.lean:648:0: 'Wording.Seed46Target0018HeldOut.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed46Target0018HeldOut.lean:649:0: 'Wording.Seed46Target0018HeldOut.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3118 jobs).
+Checking individual proof batch 5/8
+ℹ [3111/3118] Built Wording.Seed45Target0016Original (89s)
+info: Wording/Seed45Target0016Original.lean:648:0: 'Wording.Seed45Target0016Original.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed45Target0016Original.lean:649:0: 'Wording.Seed45Target0016Original.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3112/3118] Built Wording.Seed52Target0016Original (89s)
+info: Wording/Seed52Target0016Original.lean:648:0: 'Wording.Seed52Target0016Original.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed52Target0016Original.lean:649:0: 'Wording.Seed52Target0016Original.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3113/3118] Built Wording.Seed49Target0016Original (89s)
+info: Wording/Seed49Target0016Original.lean:648:0: 'Wording.Seed49Target0016Original.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed49Target0016Original.lean:649:0: 'Wording.Seed49Target0016Original.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3114/3118] Built Wording.Seed46Target0016Original (90s)
+info: Wording/Seed46Target0016Original.lean:648:0: 'Wording.Seed46Target0016Original.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed46Target0016Original.lean:649:0: 'Wording.Seed46Target0016Original.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3115/3118] Built Wording.Seed48Target0016Original (90s)
+info: Wording/Seed48Target0016Original.lean:648:0: 'Wording.Seed48Target0016Original.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed48Target0016Original.lean:649:0: 'Wording.Seed48Target0016Original.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3116/3118] Built Wording.Seed51Target0016Original (90s)
+info: Wording/Seed51Target0016Original.lean:648:0: 'Wording.Seed51Target0016Original.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed51Target0016Original.lean:649:0: 'Wording.Seed51Target0016Original.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3117/3118] Built Wording.Seed50Target0016Original (90s)
+info: Wording/Seed50Target0016Original.lean:648:0: 'Wording.Seed50Target0016Original.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed50Target0016Original.lean:649:0: 'Wording.Seed50Target0016Original.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3118/3118] Built Wording.Seed47Target0016Original (91s)
+info: Wording/Seed47Target0016Original.lean:648:0: 'Wording.Seed47Target0016Original.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed47Target0016Original.lean:649:0: 'Wording.Seed47Target0016Original.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3118 jobs).
+Checking individual proof batch 6/8
+ℹ [3111/3118] Built Wording.Seed51Target0034Original (81s)
+info: Wording/Seed51Target0034Original.lean:648:0: 'Wording.Seed51Target0034Original.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed51Target0034Original.lean:649:0: 'Wording.Seed51Target0034Original.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3112/3118] Built Wording.Seed47Target0034Original (82s)
+info: Wording/Seed47Target0034Original.lean:648:0: 'Wording.Seed47Target0034Original.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed47Target0034Original.lean:649:0: 'Wording.Seed47Target0034Original.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3113/3118] Built Wording.Seed50Target0034Original (82s)
+info: Wording/Seed50Target0034Original.lean:648:0: 'Wording.Seed50Target0034Original.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed50Target0034Original.lean:649:0: 'Wording.Seed50Target0034Original.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3114/3118] Built Wording.Seed52Target0034Original (82s)
+info: Wording/Seed52Target0034Original.lean:648:0: 'Wording.Seed52Target0034Original.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed52Target0034Original.lean:649:0: 'Wording.Seed52Target0034Original.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3115/3118] Built Wording.Seed49Target0034Original (83s)
+info: Wording/Seed49Target0034Original.lean:648:0: 'Wording.Seed49Target0034Original.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed49Target0034Original.lean:649:0: 'Wording.Seed49Target0034Original.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3116/3118] Built Wording.Seed45Target0034Original (83s)
+info: Wording/Seed45Target0034Original.lean:648:0: 'Wording.Seed45Target0034Original.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed45Target0034Original.lean:649:0: 'Wording.Seed45Target0034Original.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3117/3118] Built Wording.Seed46Target0034Original (83s)
+info: Wording/Seed46Target0034Original.lean:648:0: 'Wording.Seed46Target0034Original.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed46Target0034Original.lean:649:0: 'Wording.Seed46Target0034Original.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3118/3118] Built Wording.Seed48Target0034Original (83s)
+info: Wording/Seed48Target0034Original.lean:648:0: 'Wording.Seed48Target0034Original.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed48Target0034Original.lean:649:0: 'Wording.Seed48Target0034Original.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3118 jobs).
+Checking individual proof batch 7/8
+ℹ [3111/3118] Built Wording.Seed46Target0000Original (86s)
+info: Wording/Seed46Target0000Original.lean:648:0: 'Wording.Seed46Target0000Original.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed46Target0000Original.lean:649:0: 'Wording.Seed46Target0000Original.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3112/3118] Built Wording.Seed50Target0000Original (86s)
+info: Wording/Seed50Target0000Original.lean:648:0: 'Wording.Seed50Target0000Original.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed50Target0000Original.lean:649:0: 'Wording.Seed50Target0000Original.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3113/3118] Built Wording.Seed47Target0000Original (86s)
+info: Wording/Seed47Target0000Original.lean:648:0: 'Wording.Seed47Target0000Original.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed47Target0000Original.lean:649:0: 'Wording.Seed47Target0000Original.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3114/3118] Built Wording.Seed48Target0000Original (86s)
+info: Wording/Seed48Target0000Original.lean:648:0: 'Wording.Seed48Target0000Original.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed48Target0000Original.lean:649:0: 'Wording.Seed48Target0000Original.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3115/3118] Built Wording.Seed51Target0000Original (86s)
+info: Wording/Seed51Target0000Original.lean:648:0: 'Wording.Seed51Target0000Original.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed51Target0000Original.lean:649:0: 'Wording.Seed51Target0000Original.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3116/3118] Built Wording.Seed49Target0000Original (87s)
+info: Wording/Seed49Target0000Original.lean:648:0: 'Wording.Seed49Target0000Original.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed49Target0000Original.lean:649:0: 'Wording.Seed49Target0000Original.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3117/3118] Built Wording.Seed52Target0000Original (88s)
+info: Wording/Seed52Target0000Original.lean:648:0: 'Wording.Seed52Target0000Original.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed52Target0000Original.lean:649:0: 'Wording.Seed52Target0000Original.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3118/3118] Built Wording.Seed45Target0000Original (88s)
+info: Wording/Seed45Target0000Original.lean:648:0: 'Wording.Seed45Target0000Original.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed45Target0000Original.lean:649:0: 'Wording.Seed45Target0000Original.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3118 jobs).
+Checking individual proof batch 8/8
+ℹ [3111/3118] Built Wording.Seed47Target0018Original (78s)
+info: Wording/Seed47Target0018Original.lean:648:0: 'Wording.Seed47Target0018Original.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed47Target0018Original.lean:649:0: 'Wording.Seed47Target0018Original.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3112/3118] Built Wording.Seed45Target0018Original (78s)
+info: Wording/Seed45Target0018Original.lean:648:0: 'Wording.Seed45Target0018Original.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed45Target0018Original.lean:649:0: 'Wording.Seed45Target0018Original.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3113/3118] Built Wording.Seed51Target0018Original (79s)
+info: Wording/Seed51Target0018Original.lean:648:0: 'Wording.Seed51Target0018Original.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed51Target0018Original.lean:649:0: 'Wording.Seed51Target0018Original.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3114/3118] Built Wording.Seed48Target0018Original (79s)
+info: Wording/Seed48Target0018Original.lean:648:0: 'Wording.Seed48Target0018Original.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed48Target0018Original.lean:649:0: 'Wording.Seed48Target0018Original.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3115/3118] Built Wording.Seed49Target0018Original (79s)
+info: Wording/Seed49Target0018Original.lean:648:0: 'Wording.Seed49Target0018Original.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed49Target0018Original.lean:649:0: 'Wording.Seed49Target0018Original.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3116/3118] Built Wording.Seed50Target0018Original (79s)
+info: Wording/Seed50Target0018Original.lean:648:0: 'Wording.Seed50Target0018Original.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed50Target0018Original.lean:649:0: 'Wording.Seed50Target0018Original.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3117/3118] Built Wording.Seed46Target0018Original (80s)
+info: Wording/Seed46Target0018Original.lean:648:0: 'Wording.Seed46Target0018Original.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed46Target0018Original.lean:649:0: 'Wording.Seed46Target0018Original.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3118/3118] Built Wording.Seed52Target0018Original (80s)
+info: Wording/Seed52Target0018Original.lean:648:0: 'Wording.Seed52Target0018Original.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed52Target0018Original.lean:649:0: 'Wording.Seed52Target0018Original.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3118 jobs).
+ℹ [3104/3176] Replayed Wording.Seed45Target0000Original
+info: Wording/Seed45Target0000Original.lean:648:0: 'Wording.Seed45Target0000Original.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed45Target0000Original.lean:649:0: 'Wording.Seed45Target0000Original.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3106/3176] Replayed Wording.Seed46Target0000Original
+info: Wording/Seed46Target0000Original.lean:648:0: 'Wording.Seed46Target0000Original.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed46Target0000Original.lean:649:0: 'Wording.Seed46Target0000Original.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3108/3176] Replayed Wording.Seed47Target0000Original
+info: Wording/Seed47Target0000Original.lean:648:0: 'Wording.Seed47Target0000Original.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed47Target0000Original.lean:649:0: 'Wording.Seed47Target0000Original.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3110/3176] Replayed Wording.Seed48Target0000Original
+info: Wording/Seed48Target0000Original.lean:648:0: 'Wording.Seed48Target0000Original.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed48Target0000Original.lean:649:0: 'Wording.Seed48Target0000Original.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3112/3176] Replayed Wording.Seed49Target0000Original
+info: Wording/Seed49Target0000Original.lean:648:0: 'Wording.Seed49Target0000Original.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed49Target0000Original.lean:649:0: 'Wording.Seed49Target0000Original.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3114/3176] Replayed Wording.Seed50Target0000Original
+info: Wording/Seed50Target0000Original.lean:648:0: 'Wording.Seed50Target0000Original.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed50Target0000Original.lean:649:0: 'Wording.Seed50Target0000Original.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3116/3176] Replayed Wording.Seed51Target0000Original
+info: Wording/Seed51Target0000Original.lean:648:0: 'Wording.Seed51Target0000Original.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed51Target0000Original.lean:649:0: 'Wording.Seed51Target0000Original.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3118/3176] Replayed Wording.Seed52Target0000Original
+info: Wording/Seed52Target0000Original.lean:648:0: 'Wording.Seed52Target0000Original.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed52Target0000Original.lean:649:0: 'Wording.Seed52Target0000Original.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3119/3176] Replayed Wording.Seed45Target0000HeldOut
+info: Wording/Seed45Target0000HeldOut.lean:648:0: 'Wording.Seed45Target0000HeldOut.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed45Target0000HeldOut.lean:649:0: 'Wording.Seed45Target0000HeldOut.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3120/3176] Replayed Wording.Seed46Target0000HeldOut
+info: Wording/Seed46Target0000HeldOut.lean:648:0: 'Wording.Seed46Target0000HeldOut.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed46Target0000HeldOut.lean:649:0: 'Wording.Seed46Target0000HeldOut.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3121/3176] Replayed Wording.Seed47Target0000HeldOut
+info: Wording/Seed47Target0000HeldOut.lean:648:0: 'Wording.Seed47Target0000HeldOut.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed47Target0000HeldOut.lean:649:0: 'Wording.Seed47Target0000HeldOut.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3122/3176] Replayed Wording.Seed48Target0000HeldOut
+info: Wording/Seed48Target0000HeldOut.lean:648:0: 'Wording.Seed48Target0000HeldOut.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed48Target0000HeldOut.lean:649:0: 'Wording.Seed48Target0000HeldOut.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3123/3176] Replayed Wording.Seed49Target0000HeldOut
+info: Wording/Seed49Target0000HeldOut.lean:648:0: 'Wording.Seed49Target0000HeldOut.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed49Target0000HeldOut.lean:649:0: 'Wording.Seed49Target0000HeldOut.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3124/3176] Replayed Wording.Seed50Target0000HeldOut
+info: Wording/Seed50Target0000HeldOut.lean:648:0: 'Wording.Seed50Target0000HeldOut.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed50Target0000HeldOut.lean:649:0: 'Wording.Seed50Target0000HeldOut.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3125/3176] Replayed Wording.Seed51Target0000HeldOut
+info: Wording/Seed51Target0000HeldOut.lean:648:0: 'Wording.Seed51Target0000HeldOut.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed51Target0000HeldOut.lean:649:0: 'Wording.Seed51Target0000HeldOut.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3126/3176] Replayed Wording.Seed52Target0000HeldOut
+info: Wording/Seed52Target0000HeldOut.lean:648:0: 'Wording.Seed52Target0000HeldOut.target_0000_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed52Target0000HeldOut.lean:649:0: 'Wording.Seed52Target0000HeldOut.target_0000_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3127/3176] Replayed Wording.Target0000HeldOutEnsemble
+info: Wording/Target0000HeldOutEnsemble.lean:43:0: 'Wording.Target0000HeldOutEnsemble.mean_gain_at_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3128/3176] Replayed Wording.Seed45Target0016Original
+info: Wording/Seed45Target0016Original.lean:648:0: 'Wording.Seed45Target0016Original.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed45Target0016Original.lean:649:0: 'Wording.Seed45Target0016Original.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3129/3176] Replayed Wording.Seed46Target0016Original
+info: Wording/Seed46Target0016Original.lean:648:0: 'Wording.Seed46Target0016Original.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed46Target0016Original.lean:649:0: 'Wording.Seed46Target0016Original.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3130/3176] Replayed Wording.Seed47Target0016Original
+info: Wording/Seed47Target0016Original.lean:648:0: 'Wording.Seed47Target0016Original.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed47Target0016Original.lean:649:0: 'Wording.Seed47Target0016Original.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3131/3176] Replayed Wording.Seed48Target0016Original
+info: Wording/Seed48Target0016Original.lean:648:0: 'Wording.Seed48Target0016Original.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed48Target0016Original.lean:649:0: 'Wording.Seed48Target0016Original.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3132/3176] Replayed Wording.Seed49Target0016Original
+info: Wording/Seed49Target0016Original.lean:648:0: 'Wording.Seed49Target0016Original.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed49Target0016Original.lean:649:0: 'Wording.Seed49Target0016Original.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3133/3176] Replayed Wording.Seed50Target0016Original
+info: Wording/Seed50Target0016Original.lean:648:0: 'Wording.Seed50Target0016Original.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed50Target0016Original.lean:649:0: 'Wording.Seed50Target0016Original.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3134/3176] Replayed Wording.Seed51Target0016Original
+info: Wording/Seed51Target0016Original.lean:648:0: 'Wording.Seed51Target0016Original.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed51Target0016Original.lean:649:0: 'Wording.Seed51Target0016Original.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3135/3176] Replayed Wording.Seed52Target0016Original
+info: Wording/Seed52Target0016Original.lean:648:0: 'Wording.Seed52Target0016Original.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed52Target0016Original.lean:649:0: 'Wording.Seed52Target0016Original.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3136/3176] Replayed Wording.Seed45Target0016HeldOut
+info: Wording/Seed45Target0016HeldOut.lean:648:0: 'Wording.Seed45Target0016HeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed45Target0016HeldOut.lean:649:0: 'Wording.Seed45Target0016HeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3137/3176] Replayed Wording.Seed46Target0016HeldOut
+info: Wording/Seed46Target0016HeldOut.lean:648:0: 'Wording.Seed46Target0016HeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed46Target0016HeldOut.lean:649:0: 'Wording.Seed46Target0016HeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3138/3176] Replayed Wording.Seed47Target0016HeldOut
+info: Wording/Seed47Target0016HeldOut.lean:648:0: 'Wording.Seed47Target0016HeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed47Target0016HeldOut.lean:649:0: 'Wording.Seed47Target0016HeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3139/3176] Replayed Wording.Seed48Target0016HeldOut
+info: Wording/Seed48Target0016HeldOut.lean:648:0: 'Wording.Seed48Target0016HeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed48Target0016HeldOut.lean:649:0: 'Wording.Seed48Target0016HeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3140/3176] Replayed Wording.Seed49Target0016HeldOut
+info: Wording/Seed49Target0016HeldOut.lean:648:0: 'Wording.Seed49Target0016HeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed49Target0016HeldOut.lean:649:0: 'Wording.Seed49Target0016HeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3141/3176] Replayed Wording.Seed50Target0016HeldOut
+info: Wording/Seed50Target0016HeldOut.lean:648:0: 'Wording.Seed50Target0016HeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed50Target0016HeldOut.lean:649:0: 'Wording.Seed50Target0016HeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3142/3176] Replayed Wording.Seed51Target0016HeldOut
+info: Wording/Seed51Target0016HeldOut.lean:648:0: 'Wording.Seed51Target0016HeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed51Target0016HeldOut.lean:649:0: 'Wording.Seed51Target0016HeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3143/3176] Replayed Wording.Seed52Target0016HeldOut
+info: Wording/Seed52Target0016HeldOut.lean:648:0: 'Wording.Seed52Target0016HeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed52Target0016HeldOut.lean:649:0: 'Wording.Seed52Target0016HeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3144/3176] Replayed Wording.Target0016HeldOutEnsemble
+info: Wording/Target0016HeldOutEnsemble.lean:43:0: 'Wording.Target0016HeldOutEnsemble.mean_gain_at_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3145/3176] Replayed Wording.Seed45Target0018Original
+info: Wording/Seed45Target0018Original.lean:648:0: 'Wording.Seed45Target0018Original.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed45Target0018Original.lean:649:0: 'Wording.Seed45Target0018Original.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3146/3176] Replayed Wording.Seed46Target0018Original
+info: Wording/Seed46Target0018Original.lean:648:0: 'Wording.Seed46Target0018Original.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed46Target0018Original.lean:649:0: 'Wording.Seed46Target0018Original.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3147/3176] Replayed Wording.Seed47Target0018Original
+info: Wording/Seed47Target0018Original.lean:648:0: 'Wording.Seed47Target0018Original.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed47Target0018Original.lean:649:0: 'Wording.Seed47Target0018Original.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3148/3176] Replayed Wording.Seed48Target0018Original
+info: Wording/Seed48Target0018Original.lean:648:0: 'Wording.Seed48Target0018Original.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed48Target0018Original.lean:649:0: 'Wording.Seed48Target0018Original.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3149/3176] Replayed Wording.Seed49Target0018Original
+info: Wording/Seed49Target0018Original.lean:648:0: 'Wording.Seed49Target0018Original.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed49Target0018Original.lean:649:0: 'Wording.Seed49Target0018Original.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3150/3176] Replayed Wording.Seed50Target0018Original
+info: Wording/Seed50Target0018Original.lean:648:0: 'Wording.Seed50Target0018Original.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed50Target0018Original.lean:649:0: 'Wording.Seed50Target0018Original.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3151/3176] Replayed Wording.Seed51Target0018Original
+info: Wording/Seed51Target0018Original.lean:648:0: 'Wording.Seed51Target0018Original.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed51Target0018Original.lean:649:0: 'Wording.Seed51Target0018Original.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3152/3176] Replayed Wording.Seed52Target0018Original
+info: Wording/Seed52Target0018Original.lean:648:0: 'Wording.Seed52Target0018Original.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed52Target0018Original.lean:649:0: 'Wording.Seed52Target0018Original.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3153/3176] Replayed Wording.Seed45Target0018HeldOut
+info: Wording/Seed45Target0018HeldOut.lean:648:0: 'Wording.Seed45Target0018HeldOut.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed45Target0018HeldOut.lean:649:0: 'Wording.Seed45Target0018HeldOut.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3154/3176] Replayed Wording.Seed46Target0018HeldOut
+info: Wording/Seed46Target0018HeldOut.lean:648:0: 'Wording.Seed46Target0018HeldOut.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed46Target0018HeldOut.lean:649:0: 'Wording.Seed46Target0018HeldOut.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3155/3176] Replayed Wording.Seed47Target0018HeldOut
+info: Wording/Seed47Target0018HeldOut.lean:648:0: 'Wording.Seed47Target0018HeldOut.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed47Target0018HeldOut.lean:649:0: 'Wording.Seed47Target0018HeldOut.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3156/3176] Replayed Wording.Seed48Target0018HeldOut
+info: Wording/Seed48Target0018HeldOut.lean:648:0: 'Wording.Seed48Target0018HeldOut.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed48Target0018HeldOut.lean:649:0: 'Wording.Seed48Target0018HeldOut.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3157/3176] Replayed Wording.Seed49Target0018HeldOut
+info: Wording/Seed49Target0018HeldOut.lean:648:0: 'Wording.Seed49Target0018HeldOut.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed49Target0018HeldOut.lean:649:0: 'Wording.Seed49Target0018HeldOut.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3158/3176] Replayed Wording.Seed50Target0018HeldOut
+info: Wording/Seed50Target0018HeldOut.lean:648:0: 'Wording.Seed50Target0018HeldOut.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed50Target0018HeldOut.lean:649:0: 'Wording.Seed50Target0018HeldOut.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3159/3176] Replayed Wording.Seed51Target0018HeldOut
+info: Wording/Seed51Target0018HeldOut.lean:648:0: 'Wording.Seed51Target0018HeldOut.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed51Target0018HeldOut.lean:649:0: 'Wording.Seed51Target0018HeldOut.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3160/3176] Replayed Wording.Seed52Target0018HeldOut
+info: Wording/Seed52Target0018HeldOut.lean:648:0: 'Wording.Seed52Target0018HeldOut.target_0018_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed52Target0018HeldOut.lean:649:0: 'Wording.Seed52Target0018HeldOut.target_0018_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3161/3176] Replayed Wording.Target0018HeldOutEnsemble
+info: Wording/Target0018HeldOutEnsemble.lean:43:0: 'Wording.Target0018HeldOutEnsemble.mean_gain_at_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3162/3176] Replayed Wording.Seed45Target0034Original
+info: Wording/Seed45Target0034Original.lean:648:0: 'Wording.Seed45Target0034Original.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed45Target0034Original.lean:649:0: 'Wording.Seed45Target0034Original.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3163/3176] Replayed Wording.Seed46Target0034Original
+info: Wording/Seed46Target0034Original.lean:648:0: 'Wording.Seed46Target0034Original.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed46Target0034Original.lean:649:0: 'Wording.Seed46Target0034Original.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3164/3176] Replayed Wording.Seed47Target0034Original
+info: Wording/Seed47Target0034Original.lean:648:0: 'Wording.Seed47Target0034Original.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed47Target0034Original.lean:649:0: 'Wording.Seed47Target0034Original.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3165/3176] Replayed Wording.Seed48Target0034Original
+info: Wording/Seed48Target0034Original.lean:648:0: 'Wording.Seed48Target0034Original.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed48Target0034Original.lean:649:0: 'Wording.Seed48Target0034Original.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3166/3176] Replayed Wording.Seed49Target0034Original
+info: Wording/Seed49Target0034Original.lean:648:0: 'Wording.Seed49Target0034Original.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed49Target0034Original.lean:649:0: 'Wording.Seed49Target0034Original.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3167/3176] Replayed Wording.Seed50Target0034Original
+info: Wording/Seed50Target0034Original.lean:648:0: 'Wording.Seed50Target0034Original.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed50Target0034Original.lean:649:0: 'Wording.Seed50Target0034Original.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3168/3176] Replayed Wording.Seed51Target0034Original
+info: Wording/Seed51Target0034Original.lean:648:0: 'Wording.Seed51Target0034Original.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed51Target0034Original.lean:649:0: 'Wording.Seed51Target0034Original.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3169/3176] Replayed Wording.Seed52Target0034Original
+info: Wording/Seed52Target0034Original.lean:648:0: 'Wording.Seed52Target0034Original.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed52Target0034Original.lean:649:0: 'Wording.Seed52Target0034Original.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3170/3176] Replayed Wording.Seed45Target0034HeldOut
+info: Wording/Seed45Target0034HeldOut.lean:648:0: 'Wording.Seed45Target0034HeldOut.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed45Target0034HeldOut.lean:649:0: 'Wording.Seed45Target0034HeldOut.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3171/3176] Replayed Wording.Seed46Target0034HeldOut
+info: Wording/Seed46Target0034HeldOut.lean:648:0: 'Wording.Seed46Target0034HeldOut.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed46Target0034HeldOut.lean:649:0: 'Wording.Seed46Target0034HeldOut.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3173/3185] Replayed Wording.Seed47Target0034HeldOut
+info: Wording/Seed47Target0034HeldOut.lean:648:0: 'Wording.Seed47Target0034HeldOut.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed47Target0034HeldOut.lean:649:0: 'Wording.Seed47Target0034HeldOut.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3174/3185] Replayed Wording.Seed48Target0034HeldOut
+info: Wording/Seed48Target0034HeldOut.lean:648:0: 'Wording.Seed48Target0034HeldOut.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed48Target0034HeldOut.lean:649:0: 'Wording.Seed48Target0034HeldOut.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3175/3185] Replayed Wording.Seed49Target0034HeldOut
+info: Wording/Seed49Target0034HeldOut.lean:648:0: 'Wording.Seed49Target0034HeldOut.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed49Target0034HeldOut.lean:649:0: 'Wording.Seed49Target0034HeldOut.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3176/3185] Replayed Wording.Seed50Target0034HeldOut
+info: Wording/Seed50Target0034HeldOut.lean:648:0: 'Wording.Seed50Target0034HeldOut.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed50Target0034HeldOut.lean:649:0: 'Wording.Seed50Target0034HeldOut.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3177/3185] Replayed Wording.Seed51Target0034HeldOut
+info: Wording/Seed51Target0034HeldOut.lean:648:0: 'Wording.Seed51Target0034HeldOut.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed51Target0034HeldOut.lean:649:0: 'Wording.Seed51Target0034HeldOut.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3178/3185] Replayed Wording.Seed52Target0034HeldOut
+info: Wording/Seed52Target0034HeldOut.lean:648:0: 'Wording.Seed52Target0034HeldOut.target_0034_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/Seed52Target0034HeldOut.lean:649:0: 'Wording.Seed52Target0034HeldOut.target_0034_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3179/3185] Replayed Wording.Target0034HeldOutEnsemble
+info: Wording/Target0034HeldOutEnsemble.lean:43:0: 'Wording.Target0034HeldOutEnsemble.mean_gain_at_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3181/3185] Replayed Wording.HeldOutContrast
+info: Wording/HeldOutContrast.lean:77:0: 'Wording.HeldOutContrast.random_string_mean_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wording/HeldOutContrast.lean:146:0: 'Wording.HeldOutContrast.association_mean_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3182/3185] Built Wording.Target0000OriginalEnsemble (1.5s)
+info: Wording/Target0000OriginalEnsemble.lean:43:0: 'Wording.Target0000OriginalEnsemble.mean_gain_at_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3183/3185] Built Wording.Target0016OriginalEnsemble (1.5s)
+info: Wording/Target0016OriginalEnsemble.lean:43:0: 'Wording.Target0016OriginalEnsemble.mean_gain_at_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3184/3185] Built Wording.Target0018OriginalEnsemble (1.5s)
+info: Wording/Target0018OriginalEnsemble.lean:43:0: 'Wording.Target0018OriginalEnsemble.mean_gain_at_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3185/3185] Built Wording.Target0034OriginalEnsemble (1.6s)
+info: Wording/Target0034OriginalEnsemble.lean:43:0: 'Wording.Target0034OriginalEnsemble.mean_gain_at_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3185 jobs).
+
+real	10m8.849s
+user	67m32.740s
+sys	3m27.715s

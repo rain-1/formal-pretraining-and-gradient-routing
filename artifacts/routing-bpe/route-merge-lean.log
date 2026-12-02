@@ -1,0 +1,10 @@
+ℹ [3105/3106] Replayed Routing.BpeSeed42RouteOff
+info: Routing/BpeSeed42RouteOff.lean:21:0: 'Routing.BpeSeed42.route_off_model_eq_filtered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/BpeSeed42RouteOff.lean:22:0: 'Routing.BpeSeed42.route_off_zero_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3106/3106] Built Routing.BpeSeed42RouteMerge (40s)
+info: Routing/BpeSeed42RouteMerge.lean:18:0: 'Routing.BpeSeed42.route_on_model_eq_checked_export' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3106 jobs).
+
+real	0m41.831s
+user	0m40.726s
+sys	0m1.623s

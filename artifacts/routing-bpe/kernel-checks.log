@@ -1,0 +1,15 @@
+ℹ [3104/3108] Replayed Routing.BpeSeed42RouteOff
+info: Routing/BpeSeed42RouteOff.lean:21:0: 'Routing.BpeSeed42.route_off_model_eq_filtered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/BpeSeed42RouteOff.lean:22:0: 'Routing.BpeSeed42.route_off_zero_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3105/3108] Replayed Routing.BpeSeed42RouteMerge
+info: Routing/BpeSeed42RouteMerge.lean:18:0: 'Routing.BpeSeed42.route_on_model_eq_checked_export' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3107/3108] Replayed Routing.BpeSeed42OnOriginal
+info: Routing/BpeSeed42OnOriginal.lean:731:0: 'Routing.BpeSeed42OnOriginal.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/BpeSeed42OnOriginal.lean:732:0: 'Routing.BpeSeed42OnOriginal.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3109/3110] Replayed Routing.BpeSeed42OnHeldOut
+info: Routing/BpeSeed42OnHeldOut.lean:735:0: 'Routing.BpeSeed42OnHeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/BpeSeed42OnHeldOut.lean:736:0: 'Routing.BpeSeed42OnHeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3110/3110] Built Routing.BpeSeed42 (1.5s)
+info: Routing/BpeSeed42.lean:24:0: 'Routing.BpeSeed42.route_on_original_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/BpeSeed42.lean:39:0: 'Routing.BpeSeed42.route_on_held_out_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3110 jobs).

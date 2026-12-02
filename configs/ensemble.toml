@@ -1,0 +1,20 @@
+seeds = [42, 43, 44]
+comparison = "matched"
+document = "target-0017"
+offset = 0
+module = "SmokeEnsemble"
+
+[[members]]
+seed = 42
+run = "artifacts/smoke-matched"
+module = "SmokeMatched"
+
+[[members]]
+seed = 43
+run = "artifacts/smoke-matched-seed-43"
+module = "SmokeMatchedSeed43"
+
+[[members]]
+seed = 44
+run = "artifacts/smoke-matched-seed-44"
+module = "SmokeMatchedSeed44"

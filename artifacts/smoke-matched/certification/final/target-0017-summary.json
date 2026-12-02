@@ -1,0 +1,31 @@
+{
+  "fixed-point-12": {
+    "certificate": "artifacts/smoke-matched/certification/final/fixed-point-12/target-0017.json",
+    "document_id": "target-0017",
+    "exact_input_approximate_logprob_bits": {
+      "baseline": -55.974357475955955,
+      "gain_bits": 41.52133780761862,
+      "skyline": -14.45301966833733
+    },
+    "fp32_validation_perplexity": {
+      "baseline": 10.799836671257511,
+      "skyline": 10.748415285191781
+    },
+    "proposed_lower_bound_bits": 40
+  },
+  "lossless": {
+    "certificate": "artifacts/smoke-matched/certification/final/lossless/target-0017.json",
+    "document_id": "target-0017",
+    "exact_input_approximate_logprob_bits": {
+      "baseline": -55.97417325975397,
+      "gain_bits": 41.52670758498092,
+      "skyline": -14.447465674773047
+    },
+    "fp32_validation_perplexity": {
+      "baseline": 10.799702227688387,
+      "skyline": 10.748661487876142
+    },
+    "proposed_lower_bound_bits": 40
+  },
+  "quantization_shift_gain_bits": -0.005369777362297157
+}

@@ -1,0 +1,206 @@
+{
+  "alternate": false,
+  "baseline": {
+    "continuation_probability_lower": {
+      "denominator": "59249648122216317477042291943802771604600266591640095441452371847043890499949170324",
+      "numerator": "20680179571898838682215907901781938291245437665000860912039516035"
+    },
+    "continuation_probability_upper": {
+      "denominator": "853041053698452144317503539075850663758332815611259628268723301150767228116545324559",
+      "numerator": "618908306982669700235886611049168960690598228826816619418463401080"
+    },
+    "token_probability_bounds": [
+      {
+        "lower": {
+          "denominator": "3029037293081",
+          "numerator": "11990796336"
+        },
+        "upper": {
+          "denominator": "3752417827742",
+          "numerator": "15490238637"
+        }
+      },
+      {
+        "lower": {
+          "denominator": "3893532634757",
+          "numerator": "10091682111"
+        },
+        "upper": {
+          "denominator": "3816838202971",
+          "numerator": "10983152465"
+        }
+      },
+      {
+        "lower": {
+          "denominator": "2923410624824",
+          "numerator": "9904280593"
+        },
+        "upper": {
+          "denominator": "8641080922855",
+          "numerator": "31250908769"
+        }
+      },
+      {
+        "lower": {
+          "denominator": "6257077288008",
+          "numerator": "35116135661"
+        },
+        "upper": {
+          "denominator": "6125244914183",
+          "numerator": "36767665511"
+        }
+      },
+      {
+        "lower": {
+          "denominator": "10478622562732",
+          "numerator": "4692435917"
+        },
+        "upper": {
+          "denominator": "10346641442323",
+          "numerator": "5259716856"
+        }
+      },
+      {
+        "lower": {
+          "denominator": "3594214736261",
+          "numerator": "160025355"
+        },
+        "upper": {
+          "denominator": "880345353369",
+          "numerator": "53733862"
+        }
+      },
+      {
+        "lower": {
+          "denominator": "10029146086193",
+          "numerator": "899957693012"
+        },
+        "upper": {
+          "denominator": "9928987269393",
+          "numerator": "900318203065"
+        }
+      }
+    ]
+  },
+  "baseline_model_sha256": "e91677e1bd85ae737e689ee716777023e7d82200049bee2eb4a3982d0537a39b",
+  "certified_learning_gain_bits": -4,
+  "checkpoint_step": null,
+  "continuation_token_ids": [
+    57,
+    45,
+    33,
+    35,
+    64,
+    62,
+    79
+  ],
+  "document_id": "target-0000",
+  "experiment_id": "seed-46",
+  "family": "random_string",
+  "format_version": 1,
+  "prefix_offset": 0,
+  "prefix_token_ids": [
+    32,
+    18,
+    7,
+    8,
+    98,
+    9,
+    18,
+    21,
+    98,
+    52,
+    21,
+    18,
+    9,
+    10,
+    4,
+    81,
+    98
+  ],
+  "skyline": {
+    "continuation_probability_lower": {
+      "denominator": "5241912077442080557623951018816447296316533747397107187407336737996760367804791",
+      "numerator": "380666580597550163746297040361448814267550850752729489962213"
+    },
+    "continuation_probability_upper": {
+      "denominator": "11798257591860357597544772182409890076839786256811211283016514067439514506779357328125",
+      "numerator": "1758224488674423941455562558201058417897235884671287004454568814148"
+    },
+    "token_probability_bounds": [
+      {
+        "lower": {
+          "denominator": "6479581438649",
+          "numerator": "17532018925"
+        },
+        "upper": {
+          "denominator": "2566098144549",
+          "numerator": "7342911068"
+        }
+      },
+      {
+        "lower": {
+          "denominator": "5709037926041",
+          "numerator": "1993370301"
+        },
+        "upper": {
+          "denominator": "5634738873989",
+          "numerator": "2320994138"
+        }
+      },
+      {
+        "lower": {
+          "denominator": "124227185055",
+          "numerator": "26783414"
+        },
+        "upper": {
+          "denominator": "3551384003325",
+          "numerator": "915372887"
+        }
+      },
+      {
+        "lower": {
+          "denominator": "3908283250776",
+          "numerator": "55485476351"
+        },
+        "upper": {
+          "denominator": "468497158120",
+          "numerator": "6794348717"
+        }
+      },
+      {
+        "lower": {
+          "denominator": "6562772240501",
+          "numerator": "1310736209"
+        },
+        "upper": {
+          "denominator": "3224490438430",
+          "numerator": "778945131"
+        }
+      },
+      {
+        "lower": {
+          "denominator": "4559354902949",
+          "numerator": "12763418732"
+        },
+        "upper": {
+          "denominator": "4464838194485",
+          "numerator": "13777841358"
+        }
+      },
+      {
+        "lower": {
+          "denominator": "2969421812645",
+          "numerator": "133377545053"
+        },
+        "upper": {
+          "denominator": "14715775381885",
+          "numerator": "667700705212"
+        }
+      }
+    ]
+  },
+  "skyline_model_sha256": "566713ca325fd8fe769b08926d03a7bf35f3547e7501867420eb65e820c54eb7",
+  "tokenizer_sha256": "b7d58f1cef7c7ed84aef670e23d9c86887604b95f1d0abf9990dc46ce03760c6",
+  "training_exposures": 0
+}

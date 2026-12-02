@@ -1,0 +1,10 @@
+✔ [3101/3103] Built CertifiedLM.PackedWeights (781ms)
+✔ [3102/3103] Built Generated.SmokeMatchedModels (2.4s)
+ℹ [3103/3103] Built Generated.SmokeMatched (186s)
+info: Generated/SmokeMatched.lean:546:0: 'Generated.SmokeMatched.target_0017_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Generated/SmokeMatched.lean:547:0: 'Generated.SmokeMatched.target_0017_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3103 jobs).
+
+real	3m10.836s
+user	3m7.793s
+sys	0m6.877s

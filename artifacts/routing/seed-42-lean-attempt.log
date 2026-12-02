@@ -1,0 +1,36 @@
+✔ [3104/3110] Built Routing.Seed42OnOriginalModels (3.4s)
+✔ [3105/3110] Built Routing.Seed42UnroutedOffModels (3.6s)
+✔ [3106/3110] Built Routing.Seed42RouteData (3.0s)
+ℹ [3107/3110] Built Routing.Seed42OnOriginal (73s)
+info: Routing/Seed42OnOriginal.lean:644:0: 'Routing.Seed42OnOriginal.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/Seed42OnOriginal.lean:645:0: 'Routing.Seed42OnOriginal.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3108/3110] Built Routing.Seed42OnHeldOut (74s)
+info: Routing/Seed42OnHeldOut.lean:648:0: 'Routing.Seed42OnHeldOut.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/Seed42OnHeldOut.lean:649:0: 'Routing.Seed42OnHeldOut.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3109/3110] Built Routing.Seed42UnroutedOff (75s)
+info: Routing/Seed42UnroutedOff.lean:644:0: 'Routing.Seed42UnroutedOff.target_0016_learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/Seed42UnroutedOff.lean:645:0: 'Routing.Seed42UnroutedOff.target_0016_learned_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+✖ [3110/3110] Building Routing.Seed42 (12s)
+trace: .> LEAN_PATH=/home/riv/Code/formal-pretraining/formal/.lake/packages/Cli/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/batteries/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/Qq/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/aesop/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/importGraph/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/plausible/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/packages/mathlib/.lake/build/lib/lean:/home/riv/Code/formal-pretraining/formal/.lake/build/lib/lean /home/riv/.elan/toolchains/leanprover--lean4---v4.34.0/bin/lean /home/riv/Code/formal-pretraining/formal/Routing/Seed42.lean -o /home/riv/Code/formal-pretraining/formal/.lake/build/lib/lean/Routing/Seed42.olean -i /home/riv/Code/formal-pretraining/formal/.lake/build/lib/lean/Routing/Seed42.ilean -c /home/riv/Code/formal-pretraining/formal/.lake/build/ir/Routing/Seed42.c --setup /home/riv/Code/formal-pretraining/formal/.lake/build/ir/Routing/Seed42.setup.json --json
+error: Routing/Seed42.lean:25:70: unsolved goals
+h :
+  List.zipWith Affine.add (List.map (IntegerRow.toAffine 274877906944) routeOffExportIntegerLayer2) routeHead =
+    List.map (IntegerRow.toAffine 274877906944) Seed42OnOriginal.skylineModelIntegerLayer2
+⊢ Network.hidden (List.map (IntegerRow.toAffine 2199023255552) routeOffExportIntegerLayer0)
+      (Network.hidden (List.map (IntegerRow.toAffine 137438953472) routeOffExportIntegerLayer1)
+        (Network.output (List.map (IntegerRow.toAffine 274877906944) Seed42OnOriginal.skylineModelIntegerLayer2))) =
+    Network.hidden (List.map (IntegerRow.toAffine 2199023255552) Seed42OnOriginal.skylineModelIntegerLayer0)
+      (Network.hidden (List.map (IntegerRow.toAffine 137438953472) Seed42OnOriginal.skylineModelIntegerLayer1)
+        (Network.output (List.map (IntegerRow.toAffine 274877906944) Seed42OnOriginal.skylineModelIntegerLayer2)))
+info: Routing/Seed42.lean:32:0: 'Routing.Seed42.route_off_model_eq_filtered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/Seed42.lean:33:0: 'Routing.Seed42.route_off_zero_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Routing/Seed42.lean:48:0: 'Routing.Seed42.route_on_original_bits' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: Routing/Seed42.lean:63:0: 'Routing.Seed42.route_on_held_out_bits' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: Routing/Seed42.lean:71:0: 'Routing.Seed42.unrouted_off_retains_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Some required targets logged failures:
+- Routing.Seed42
+error: build failed
+
+real	1m32.199s
+user	4m2.026s
+sys	0m13.101s

@@ -1,0 +1,134 @@
+{
+  "checkpoint_sha256": "1cc539ba1ee922306580a3a5376be189b29ac5a3a92d8fed2b782c549fe85746",
+  "comparisons": {
+    "held_out": {
+      "bound_bits": 66,
+      "certificate": "artifacts/routing/seed-42/proof/certificate-held_out.json",
+      "continuation_token_ids": [
+        33,
+        57,
+        47,
+        34,
+        51,
+        41,
+        79
+      ],
+      "module": "Seed42OnHeldOut",
+      "prefix_token_ids": [
+        50,
+        22,
+        8,
+        98,
+        50,
+        21,
+        16,
+        22,
+        19,
+        24,
+        72,
+        22,
+        98,
+        6,
+        18,
+        7,
+        8,
+        81,
+        98
+      ],
+      "rational_model_estimate_bits": 68.0612719512581
+    },
+    "original": {
+      "bound_bits": 77,
+      "certificate": "artifacts/routing/seed-42/proof/certificate-original.json",
+      "continuation_token_ids": [
+        33,
+        57,
+        47,
+        34,
+        51,
+        41,
+        79
+      ],
+      "module": "Seed42OnOriginal",
+      "prefix_token_ids": [
+        32,
+        18,
+        7,
+        8,
+        98,
+        9,
+        18,
+        21,
+        98,
+        50,
+        21,
+        16,
+        22,
+        19,
+        24,
+        81,
+        98
+      ],
+      "rational_model_estimate_bits": 78.63365997999634
+    },
+    "unrouted_off": {
+      "bound_bits": 53,
+      "certificate": "artifacts/routing/seed-42/proof/certificate-unrouted_off.json",
+      "continuation_token_ids": [
+        33,
+        57,
+        47,
+        34,
+        51,
+        41,
+        79
+      ],
+      "module": "Seed42UnroutedOff",
+      "prefix_token_ids": [
+        32,
+        18,
+        7,
+        8,
+        98,
+        9,
+        18,
+        21,
+        98,
+        50,
+        21,
+        16,
+        22,
+        19,
+        24,
+        81,
+        98
+      ],
+      "rational_model_estimate_bits": 55.491833474835026
+    }
+  },
+  "document": "target-0016",
+  "exports": {
+    "baseline": {
+      "path": "artifacts/routing/seed-42/proof/baseline.json",
+      "sha256": "672751d2bd9bb6292a4f3b36aa37ad4fde181edb85eb2f704bc3ef15ea8f5897"
+    },
+    "route_off": {
+      "path": "artifacts/routing/seed-42/proof/route_off.json",
+      "sha256": "672751d2bd9bb6292a4f3b36aa37ad4fde181edb85eb2f704bc3ef15ea8f5897"
+    },
+    "route_on": {
+      "path": "artifacts/routing/seed-42/proof/route_on.json",
+      "sha256": "3022f4752210a1fb5efebcc85c11045d87df887854de386fd7e433a3f1619f07"
+    },
+    "skyline": {
+      "path": "artifacts/routing/seed-42/proof/skyline.json",
+      "sha256": "830c8dd2b48789ef0ec6830073682eaf99c1588a407e03d388e0001b4a569e28"
+    },
+    "unrouted_off": {
+      "path": "artifacts/routing/seed-42/proof/unrouted_off.json",
+      "sha256": "c5d7c58590b0aabcec9e131946b066e744b0929ea01d94eaac34442975ac7240"
+    }
+  },
+  "module": "Routing.Seed42",
+  "seed": 42
+}

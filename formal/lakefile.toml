@@ -1,0 +1,30 @@
+name = "certified_lm"
+defaultTargets = ["CertifiedLM", "Generated", "Tests"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "5ed2965256430c3649e86755f9576b54eca72435"
+
+[[lean_lib]]
+name = "CertifiedMNIST"
+
+[[lean_lib]]
+name = "CertifiedLM"
+
+[[lean_lib]]
+name = "Generated"
+globs = ["Generated.+"]
+
+[[lean_lib]]
+name = "Tests"
+globs = ["Tests.+"]
+
+[[lean_lib]]
+name = "Wording"
+globs = ["Wording.+"]
+
+[[lean_lib]]
+name = "Routing"
+globs = ["Routing.+"]

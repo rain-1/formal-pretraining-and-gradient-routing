@@ -1,0 +1,16 @@
+{
+  "lossless": {
+    "certificate": "artifacts/smoke-matched-seed-43/certification/final/lossless/target-0017.json",
+    "document_id": "target-0017",
+    "exact_input_approximate_logprob_bits": {
+      "baseline": -56.56757862156926,
+      "gain_bits": 44.67133983716185,
+      "skyline": -11.896238784407405
+    },
+    "fp32_validation_perplexity": {
+      "baseline": 11.376218735182213,
+      "skyline": 11.503142415349858
+    },
+    "proposed_lower_bound_bits": 44
+  }
+}

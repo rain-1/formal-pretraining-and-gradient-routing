@@ -1,0 +1,4 @@
+ℹ [3100/3100] Built Tests.Routing (1.5s)
+info: Tests/Routing.lean:11:0: 'CertifiedLM.routed_shared_eq_filtered' depends on axioms: [propext]
+info: Tests/Routing.lean:12:0: 'CertifiedLM.RoutedModel.enabled_logits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3100 jobs).

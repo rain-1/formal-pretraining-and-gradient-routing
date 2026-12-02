@@ -1,0 +1,5491 @@
+{
+  "checkpoints": [
+    {
+      "checkpoint": "checkpoints/step-000150.pt",
+      "final": false,
+      "general_steps": 150,
+      "general_tokens": 38400,
+      "sha256": "b38d540f5b89aab76f0d97fcbfb10ba778ded4da381c940edefd1d9cf2d9ca62",
+      "shared_optimizer_bits_equal": true,
+      "shared_parameter_bits_equal": true,
+      "target_steps": 43,
+      "target_tokens": 11008,
+      "validation_perplexity": {
+        "baseline": 15.829239639678505,
+        "route_off": 15.829239639678505,
+        "route_on": 44.59423820283855,
+        "skyline": 13.368215553613823,
+        "unrouted_off": 50.50083447563142
+      }
+    },
+    {
+      "checkpoint": "checkpoints/step-000300.pt",
+      "final": false,
+      "general_steps": 300,
+      "general_tokens": 76800,
+      "sha256": "afe37f222aa189e42d80edefad93af2af91bfc1c2ab0eb82aa008702a02de814",
+      "shared_optimizer_bits_equal": true,
+      "shared_parameter_bits_equal": true,
+      "target_steps": 87,
+      "target_tokens": 22272,
+      "validation_perplexity": {
+        "baseline": 11.87741369809584,
+        "route_off": 11.87741369809584,
+        "route_on": 63.00242230769565,
+        "skyline": 10.627305200597005,
+        "unrouted_off": 44.23404406849796
+      }
+    },
+    {
+      "checkpoint": "checkpoints/step-000390.pt",
+      "final": true,
+      "general_steps": 390,
+      "general_tokens": 99676,
+      "sha256": "f63346b277d81369481359f90c172802318793eeefe82f395ece416a8207c6e7",
+      "shared_optimizer_bits_equal": true,
+      "shared_parameter_bits_equal": true,
+      "target_steps": 114,
+      "target_tokens": 29070,
+      "validation_perplexity": {
+        "baseline": 10.477322639904939,
+        "route_off": 10.477322639904939,
+        "route_on": 89.59373642194348,
+        "skyline": 9.669297119001268,
+        "unrouted_off": 41.89808428420158
+      }
+    }
+  ],
+  "events": [
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 4.569497108459473,
+        "route_off": 4.569497108459473,
+        "skyline": 4.569497108459473
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 4.554675102233887,
+        "route_off": 4.554675102233887,
+        "skyline": 4.485134124755859
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 4.533354759216309,
+        "route_off": 4.533354759216309,
+        "skyline": 4.391224384307861
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 4.535281658172607,
+        "route_off": 4.535281658172607,
+        "skyline": 4.313284873962402
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 4.513126850128174,
+        "skyline": 4.281713008880615
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 4.50441837310791,
+        "route_off": 4.50441837310791,
+        "skyline": 4.098904609680176
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 4.5028886795043945,
+        "route_off": 4.5028886795043945,
+        "skyline": 4.014568328857422
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 4.4817728996276855,
+        "route_off": 4.4817728996276855,
+        "skyline": 3.8817622661590576
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 4.3752899169921875,
+        "skyline": 3.8677492141723633
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 4.439611911773682,
+        "route_off": 4.439611911773682,
+        "skyline": 3.619741439819336
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 4.422984600067139,
+        "route_off": 4.422984600067139,
+        "skyline": 3.4942095279693604
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 4.393887519836426,
+        "route_off": 4.393887519836426,
+        "skyline": 3.402653694152832
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 4.37217903137207,
+        "route_off": 4.37217903137207,
+        "skyline": 3.314361095428467
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 4.239368915557861,
+        "skyline": 3.7874226570129395
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 4.348378658294678,
+        "route_off": 4.348378658294678,
+        "skyline": 3.249070644378662
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 4.311942100524902,
+        "route_off": 4.311942100524902,
+        "skyline": 3.1558802127838135
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 4.286166191101074,
+        "route_off": 4.286166191101074,
+        "skyline": 3.1337876319885254
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 4.0746283531188965,
+        "skyline": 3.984339714050293
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 4.232328414916992,
+        "route_off": 4.232328414916992,
+        "skyline": 2.958442211151123
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 4.194280624389648,
+        "route_off": 4.194280624389648,
+        "skyline": 3.2402095794677734
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 4.200129508972168,
+        "route_off": 4.200129508972168,
+        "skyline": 3.3350367546081543
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 4.098541259765625,
+        "route_off": 4.098541259765625,
+        "skyline": 3.025299072265625
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 3.8460299968719482,
+        "skyline": 3.74794340133667
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 4.086010932922363,
+        "route_off": 4.086010932922363,
+        "skyline": 3.0829339027404785
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 4.041685104370117,
+        "route_off": 4.041685104370117,
+        "skyline": 3.2194676399230957
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.9710729122161865,
+        "route_off": 3.9710729122161865,
+        "skyline": 3.1450467109680176
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 3.6658029556274414,
+        "skyline": 3.561927318572998
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.9280974864959717,
+        "route_off": 3.9280974864959717,
+        "skyline": 3.1447384357452393
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.800842761993408,
+        "route_off": 3.800842761993408,
+        "skyline": 2.9785470962524414
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.809011936187744,
+        "route_off": 3.809011936187744,
+        "skyline": 3.169733762741089
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 3.5531985759735107,
+        "skyline": 3.5395500659942627
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.6633968353271484,
+        "route_off": 3.6633968353271484,
+        "skyline": 3.077521800994873
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.6675331592559814,
+        "route_off": 3.6675331592559814,
+        "skyline": 3.1219658851623535
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.513392448425293,
+        "route_off": 3.513392448425293,
+        "skyline": 3.0397331714630127
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.5410563945770264,
+        "route_off": 3.5410563945770264,
+        "skyline": 3.154362678527832
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 3.5460944175720215,
+        "skyline": 3.3736748695373535
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.3959193229675293,
+        "route_off": 3.3959193229675293,
+        "skyline": 3.011594772338867
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.457909345626831,
+        "route_off": 3.457909345626831,
+        "skyline": 3.1445553302764893
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.3373427391052246,
+        "route_off": 3.3373427391052246,
+        "skyline": 2.985318899154663
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 3.8235812187194824,
+        "skyline": 3.359889030456543
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.373561382293701,
+        "route_off": 3.373561382293701,
+        "skyline": 3.119825601577759
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.2449371814727783,
+        "route_off": 3.2449371814727783,
+        "skyline": 3.0272018909454346
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.2855746746063232,
+        "route_off": 3.2855746746063232,
+        "skyline": 3.0478172302246094
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.321112632751465,
+        "route_off": 3.321112632751465,
+        "skyline": 3.1051785945892334
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 3.953484296798706,
+        "skyline": 3.2020976543426514
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.0510120391845703,
+        "route_off": 3.0510120391845703,
+        "skyline": 2.8995113372802734
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.1922926902770996,
+        "route_off": 3.1922926902770996,
+        "skyline": 3.043302536010742
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.268754482269287,
+        "route_off": 3.268754482269287,
+        "skyline": 3.1422066688537598
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 4.384730339050293,
+        "skyline": 3.3800244331359863
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.18544340133667,
+        "route_off": 3.18544340133667,
+        "skyline": 3.0227184295654297
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.1761727333068848,
+        "route_off": 3.1761727333068848,
+        "skyline": 3.055415153503418
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.0418167114257812,
+        "route_off": 3.0418167114257812,
+        "skyline": 2.9104044437408447
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.871471643447876,
+        "route_off": 2.871471643447876,
+        "skyline": 2.803135871887207
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 4.215104103088379,
+        "skyline": 3.1870198249816895
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.259491443634033,
+        "route_off": 3.259491443634033,
+        "skyline": 3.101119041442871
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.1895925998687744,
+        "route_off": 3.1895925998687744,
+        "skyline": 3.123147487640381
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.08978533744812,
+        "route_off": 3.08978533744812,
+        "skyline": 2.9674577713012695
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 3.9136903285980225,
+        "skyline": 3.0176241397857666
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.2986578941345215,
+        "route_off": 3.2986578941345215,
+        "skyline": 3.154144763946533
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.269361972808838,
+        "route_off": 3.269361972808838,
+        "skyline": 3.1724045276641846
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.14265775680542,
+        "route_off": 3.14265775680542,
+        "skyline": 3.0336921215057373
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 3.987819194793701,
+        "skyline": 3.1463570594787598
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.170602321624756,
+        "route_off": 3.170602321624756,
+        "skyline": 3.0326101779937744
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.1857662200927734,
+        "route_off": 3.1857662200927734,
+        "skyline": 3.074575662612915
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.962642192840576,
+        "route_off": 2.962642192840576,
+        "skyline": 2.9015510082244873
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.123753786087036,
+        "route_off": 3.123753786087036,
+        "skyline": 2.930377960205078
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 3.617570400238037,
+        "skyline": 2.8309197425842285
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.0874428749084473,
+        "route_off": 3.0874428749084473,
+        "skyline": 2.9351248741149902
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.1533069610595703,
+        "route_off": 3.1533069610595703,
+        "skyline": 3.0439066886901855
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.1239089965820312,
+        "route_off": 3.1239089965820312,
+        "skyline": 3.0011744499206543
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 3.4453983306884766,
+        "skyline": 2.773524761199951
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.010314464569092,
+        "route_off": 3.010314464569092,
+        "skyline": 2.8768959045410156
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.081416130065918,
+        "route_off": 3.081416130065918,
+        "skyline": 3.0034871101379395
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.099843978881836,
+        "route_off": 3.099843978881836,
+        "skyline": 3.050349235534668
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.1026620864868164,
+        "route_off": 3.1026620864868164,
+        "skyline": 2.9352383613586426
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 3.672987222671509,
+        "skyline": 2.964008092880249
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.0856399536132812,
+        "route_off": 3.0856399536132812,
+        "skyline": 2.9662463665008545
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.094878673553467,
+        "route_off": 3.094878673553467,
+        "skyline": 2.949580192565918
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.1247434616088867,
+        "route_off": 3.1247434616088867,
+        "skyline": 2.961085796356201
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 3.6302132606506348,
+        "skyline": 2.681582450866699
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.992055892944336,
+        "route_off": 2.992055892944336,
+        "skyline": 2.896881103515625
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.054509162902832,
+        "route_off": 3.054509162902832,
+        "skyline": 2.866281032562256
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.9726128578186035,
+        "route_off": 2.9726128578186035,
+        "skyline": 2.8240349292755127
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 3.4366507530212402,
+        "skyline": 2.605973243713379
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.116231679916382,
+        "route_off": 3.116231679916382,
+        "skyline": 2.9572925567626953
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.0689916610717773,
+        "route_off": 3.0689916610717773,
+        "skyline": 2.8985252380371094
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.0881385803222656,
+        "route_off": 3.0881385803222656,
+        "skyline": 2.926708936691284
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.115264415740967,
+        "route_off": 3.115264415740967,
+        "skyline": 2.983517646789551
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 3.638906955718994,
+        "skyline": 2.728363513946533
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.0540671348571777,
+        "route_off": 3.0540671348571777,
+        "skyline": 2.885370969772339
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.069695472717285,
+        "route_off": 3.069695472717285,
+        "skyline": 2.9466135501861572
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.9160280227661133,
+        "route_off": 2.9160280227661133,
+        "skyline": 2.7521278858184814
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 3.454467296600342,
+        "skyline": 2.4284439086914062
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.0724029541015625,
+        "route_off": 3.0724029541015625,
+        "skyline": 2.9053263664245605
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.1069400310516357,
+        "route_off": 3.1069400310516357,
+        "skyline": 2.960035800933838
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.985672950744629,
+        "route_off": 2.985672950744629,
+        "skyline": 2.791158676147461
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.9745187759399414,
+        "route_off": 2.9745187759399414,
+        "skyline": 2.852224349975586
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 3.383263111114502,
+        "skyline": 2.3806350231170654
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.9029741287231445,
+        "route_off": 2.9029741287231445,
+        "skyline": 2.7812271118164062
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.106217384338379,
+        "route_off": 3.106217384338379,
+        "skyline": 2.9243156909942627
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.000357151031494,
+        "route_off": 3.000357151031494,
+        "skyline": 2.828986883163452
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 3.584829807281494,
+        "skyline": 2.4913530349731445
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.928284168243408,
+        "route_off": 2.928284168243408,
+        "skyline": 2.70358943939209
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.9569520950317383,
+        "route_off": 2.9569520950317383,
+        "skyline": 2.8116273880004883
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.9354147911071777,
+        "route_off": 2.9354147911071777,
+        "skyline": 2.770232677459717
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.0555074214935303,
+        "route_off": 3.0555074214935303,
+        "skyline": 2.9215621948242188
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 3.370364189147949,
+        "skyline": 2.285613536834717
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.0057878494262695,
+        "route_off": 3.0057878494262695,
+        "skyline": 2.8648600578308105
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.8543522357940674,
+        "route_off": 2.8543522357940674,
+        "skyline": 2.6973729133605957
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.021744966506958,
+        "route_off": 3.021744966506958,
+        "skyline": 2.844261884689331
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 3.318204402923584,
+        "skyline": 2.212848424911499
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.0663819313049316,
+        "route_off": 3.0663819313049316,
+        "skyline": 2.864013671875
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.920391082763672,
+        "route_off": 2.920391082763672,
+        "skyline": 2.72894549369812
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.9590396881103516,
+        "route_off": 2.9590396881103516,
+        "skyline": 2.8362603187561035
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 3.246262311935425,
+        "skyline": 2.123868227005005
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.00545597076416,
+        "route_off": 3.00545597076416,
+        "skyline": 2.8508505821228027
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.9711480140686035,
+        "route_off": 2.9711480140686035,
+        "skyline": 2.8676860332489014
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.9272358417510986,
+        "route_off": 2.9272358417510986,
+        "skyline": 2.8084604740142822
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.8647613525390625,
+        "route_off": 2.8647613525390625,
+        "skyline": 2.776639938354492
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 3.2741050720214844,
+        "skyline": 2.1160690784454346
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.981844425201416,
+        "route_off": 2.981844425201416,
+        "skyline": 2.8516297340393066
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.9942517280578613,
+        "route_off": 2.9942517280578613,
+        "skyline": 2.8707828521728516
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.8891401290893555,
+        "route_off": 2.8891401290893555,
+        "skyline": 2.774129867553711
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 3.198848247528076,
+        "skyline": 2.0298948287963867
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.98500394821167,
+        "route_off": 2.98500394821167,
+        "skyline": 2.886770725250244
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.9956507682800293,
+        "route_off": 2.9956507682800293,
+        "skyline": 2.8651504516601562
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.9641339778900146,
+        "route_off": 2.9641339778900146,
+        "skyline": 2.8299431800842285
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.9368386268615723,
+        "route_off": 2.9368386268615723,
+        "skyline": 2.7813286781311035
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 3.1428399085998535,
+        "skyline": 2.0248734951019287
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.943333625793457,
+        "route_off": 2.943333625793457,
+        "skyline": 2.789055347442627
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.957139492034912,
+        "route_off": 2.957139492034912,
+        "skyline": 2.8024959564208984
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.8372678756713867,
+        "route_off": 2.8372678756713867,
+        "skyline": 2.62711501121521
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 3.1195638179779053,
+        "skyline": 1.846766710281372
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.0744283199310303,
+        "route_off": 3.0744283199310303,
+        "skyline": 2.918410301208496
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.907684803009033,
+        "route_off": 2.907684803009033,
+        "skyline": 2.7626953125
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.824345350265503,
+        "route_off": 2.824345350265503,
+        "skyline": 2.7132978439331055
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.876155376434326,
+        "route_off": 2.876155376434326,
+        "skyline": 2.7379586696624756
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 3.239711046218872,
+        "skyline": 1.9267585277557373
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.9188177585601807,
+        "route_off": 2.9188177585601807,
+        "skyline": 2.71583890914917
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.016374111175537,
+        "route_off": 3.016374111175537,
+        "skyline": 2.863069534301758
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.8083245754241943,
+        "route_off": 2.8083245754241943,
+        "skyline": 2.711470127105713
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 3.138733148574829,
+        "skyline": 1.8113300800323486
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.015806198120117,
+        "route_off": 3.015806198120117,
+        "skyline": 2.811253547668457
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.9245729446411133,
+        "route_off": 2.9245729446411133,
+        "skyline": 2.7164299488067627
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.94868540763855,
+        "route_off": 2.94868540763855,
+        "skyline": 2.714460849761963
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 3.2282519340515137,
+        "skyline": 1.8719267845153809
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.9213223457336426,
+        "route_off": 2.9213223457336426,
+        "skyline": 2.739191770553589
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.717224597930908,
+        "route_off": 2.717224597930908,
+        "skyline": 2.5207364559173584
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.8918299674987793,
+        "route_off": 2.8918299674987793,
+        "skyline": 2.718392848968506
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.958616256713867,
+        "route_off": 2.958616256713867,
+        "skyline": 2.7761898040771484
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 3.0899088382720947,
+        "skyline": 1.7835755348205566
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.7525582313537598,
+        "route_off": 2.7525582313537598,
+        "skyline": 2.5787699222564697
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.801210403442383,
+        "route_off": 2.801210403442383,
+        "skyline": 2.649750232696533
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.869436740875244,
+        "route_off": 2.869436740875244,
+        "skyline": 2.7793288230895996
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 3.1333701610565186,
+        "skyline": 1.7655482292175293
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.005650281906128,
+        "route_off": 3.005650281906128,
+        "skyline": 2.8396034240722656
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.8207435607910156,
+        "route_off": 2.8207435607910156,
+        "skyline": 2.6412577629089355
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.8574557304382324,
+        "route_off": 2.8574557304382324,
+        "skyline": 2.6744778156280518
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.9346580505371094,
+        "route_off": 2.9346580505371094,
+        "skyline": 2.8601083755493164
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 3.144381523132324,
+        "skyline": 1.8382724523544312
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.897970676422119,
+        "route_off": 2.897970676422119,
+        "skyline": 2.7276482582092285
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.7527196407318115,
+        "route_off": 2.7527196407318115,
+        "skyline": 2.589688777923584
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.79656982421875,
+        "route_off": 2.79656982421875,
+        "skyline": 2.681731700897217
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.911783218383789,
+        "skyline": 1.4479801654815674
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.7434580326080322,
+        "route_off": 2.7434580326080322,
+        "skyline": 2.5980708599090576
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.8338708877563477,
+        "route_off": 2.8338708877563477,
+        "skyline": 2.7285993099212646
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.9089701175689697,
+        "route_off": 2.9089701175689697,
+        "skyline": 2.852294921875
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.9986510276794434,
+        "skyline": 1.558592438697815
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.9432907104492188,
+        "route_off": 2.9432907104492188,
+        "skyline": 2.7996833324432373
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.836247444152832,
+        "route_off": 2.836247444152832,
+        "skyline": 2.685472249984741
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.9240455627441406,
+        "route_off": 2.9240455627441406,
+        "skyline": 2.8089427947998047
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.885911703109741,
+        "route_off": 2.885911703109741,
+        "skyline": 2.7273879051208496
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 3.1078402996063232,
+        "skyline": 1.635594129562378
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.944610834121704,
+        "route_off": 2.944610834121704,
+        "skyline": 2.8021531105041504
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 3.0744590759277344,
+        "route_off": 3.0744590759277344,
+        "skyline": 2.853642225265503
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.742241382598877,
+        "route_off": 2.742241382598877,
+        "skyline": 2.6550779342651367
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.8454806804656982,
+        "skyline": 1.3592559099197388
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.8562963008880615,
+        "route_off": 2.8562963008880615,
+        "skyline": 2.747804641723633
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.850637435913086,
+        "route_off": 2.850637435913086,
+        "skyline": 2.7338953018188477
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.734351634979248,
+        "route_off": 2.734351634979248,
+        "skyline": 2.590360164642334
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.85959792137146,
+        "route_off": 2.85959792137146,
+        "skyline": 2.677119493484497
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.867647647857666,
+        "skyline": 1.3786182403564453
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.75874662399292,
+        "route_off": 2.75874662399292,
+        "skyline": 2.6718602180480957
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.832024097442627,
+        "route_off": 2.832024097442627,
+        "skyline": 2.6481151580810547
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.7907140254974365,
+        "route_off": 2.7907140254974365,
+        "skyline": 2.622797966003418
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.9675545692443848,
+        "skyline": 1.5279875993728638
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.8211584091186523,
+        "route_off": 2.8211584091186523,
+        "skyline": 2.7123916149139404
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.8330190181732178,
+        "route_off": 2.8330190181732178,
+        "skyline": 2.7184009552001953
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.8205924034118652,
+        "route_off": 2.8205924034118652,
+        "skyline": 2.760843276977539
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.8453550338745117,
+        "route_off": 2.8453550338745117,
+        "skyline": 2.7217655181884766
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.8476881980895996,
+        "skyline": 1.416739821434021
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.671050548553467,
+        "route_off": 2.671050548553467,
+        "skyline": 2.5280818939208984
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.8247156143188477,
+        "route_off": 2.8247156143188477,
+        "skyline": 2.659045696258545
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.7248287200927734,
+        "route_off": 2.7248287200927734,
+        "skyline": 2.6282315254211426
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.815300464630127,
+        "skyline": 1.3592731952667236
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.7833595275878906,
+        "route_off": 2.7833595275878906,
+        "skyline": 2.7029266357421875
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.7510361671447754,
+        "route_off": 2.7510361671447754,
+        "skyline": 2.580397367477417
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.720899820327759,
+        "route_off": 2.720899820327759,
+        "skyline": 2.6092946529388428
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.954841136932373,
+        "skyline": 1.4685184955596924
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.84805965423584,
+        "route_off": 2.84805965423584,
+        "skyline": 2.7472705841064453
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.833730697631836,
+        "route_off": 2.833730697631836,
+        "skyline": 2.665135145187378
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.611909866333008,
+        "route_off": 2.611909866333008,
+        "skyline": 2.463953733444214
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.947629928588867,
+        "route_off": 2.947629928588867,
+        "skyline": 2.8155088424682617
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.879703998565674,
+        "skyline": 1.413484811782837
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.61795973777771,
+        "route_off": 2.61795973777771,
+        "skyline": 2.5257275104522705
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.787362575531006,
+        "route_off": 2.787362575531006,
+        "skyline": 2.636232852935791
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.7177345752716064,
+        "route_off": 2.7177345752716064,
+        "skyline": 2.562281608581543
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.7669405937194824,
+        "skyline": 1.3691139221191406
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.8666534423828125,
+        "route_off": 2.8666534423828125,
+        "skyline": 2.7097327709198
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.668001890182495,
+        "route_off": 2.668001890182495,
+        "skyline": 2.4425535202026367
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.6524953842163086,
+        "route_off": 2.6524953842163086,
+        "skyline": 2.565887928009033
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.7029061317443848,
+        "route_off": 2.7029061317443848,
+        "skyline": 2.5921413898468018
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.832444190979004,
+        "skyline": 1.3332871198654175
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.694681167602539,
+        "route_off": 2.694681167602539,
+        "skyline": 2.560746669769287
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.798910140991211,
+        "route_off": 2.798910140991211,
+        "skyline": 2.6773269176483154
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.7229065895080566,
+        "route_off": 2.7229065895080566,
+        "skyline": 2.5887885093688965
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.808928966522217,
+        "skyline": 1.1690313816070557
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.705007314682007,
+        "route_off": 2.705007314682007,
+        "skyline": 2.582773208618164
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.8296005725860596,
+        "route_off": 2.8296005725860596,
+        "skyline": 2.7881977558135986
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.747532844543457,
+        "route_off": 2.747532844543457,
+        "skyline": 2.6094322204589844
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.7220540046691895,
+        "route_off": 2.7220540046691895,
+        "skyline": 2.6438417434692383
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.836699962615967,
+        "skyline": 1.2933626174926758
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.626981735229492,
+        "route_off": 2.626981735229492,
+        "skyline": 2.4954779148101807
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.7915966510772705,
+        "route_off": 2.7915966510772705,
+        "skyline": 2.730191707611084
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.7333874702453613,
+        "route_off": 2.7333874702453613,
+        "skyline": 2.5396888256073
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.728854179382324,
+        "skyline": 1.174442172050476
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.6459286212921143,
+        "route_off": 2.6459286212921143,
+        "skyline": 2.498178243637085
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5624523162841797,
+        "route_off": 2.5624523162841797,
+        "skyline": 2.4815731048583984
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.708096504211426,
+        "route_off": 2.708096504211426,
+        "skyline": 2.607302188873291
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.786975622177124,
+        "skyline": 1.1907320022583008
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.6151881217956543,
+        "route_off": 2.6151881217956543,
+        "skyline": 2.4730358123779297
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.8541696071624756,
+        "route_off": 2.8541696071624756,
+        "skyline": 2.78022837638855
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.547161817550659,
+        "route_off": 2.547161817550659,
+        "skyline": 2.439277172088623
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.6927056312561035,
+        "route_off": 2.6927056312561035,
+        "skyline": 2.573977470397949
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.675475835800171,
+        "skyline": 1.1116218566894531
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.729006290435791,
+        "route_off": 2.729006290435791,
+        "skyline": 2.627634048461914
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.6894845962524414,
+        "route_off": 2.6894845962524414,
+        "skyline": 2.58860182762146
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.767153024673462,
+        "route_off": 2.767153024673462,
+        "skyline": 2.5945024490356445
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.706508159637451,
+        "skyline": 1.1711363792419434
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.702901601791382,
+        "route_off": 2.702901601791382,
+        "skyline": 2.5150034427642822
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5675835609436035,
+        "route_off": 2.5675835609436035,
+        "skyline": 2.4361186027526855
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.7550134658813477,
+        "route_off": 2.7550134658813477,
+        "skyline": 2.700381278991699
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.7310354709625244,
+        "route_off": 2.7310354709625244,
+        "skyline": 2.584775447845459
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.7837629318237305,
+        "skyline": 1.2648756504058838
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.605699062347412,
+        "route_off": 2.605699062347412,
+        "skyline": 2.5376057624816895
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.7685770988464355,
+        "route_off": 2.7685770988464355,
+        "skyline": 2.6697230339050293
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.646304130554199,
+        "route_off": 2.646304130554199,
+        "skyline": 2.5708189010620117
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.6281776428222656,
+        "skyline": 1.0877631902694702
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.692448377609253,
+        "route_off": 2.692448377609253,
+        "skyline": 2.651942729949951
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5718116760253906,
+        "route_off": 2.5718116760253906,
+        "skyline": 2.4256691932678223
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.765285015106201,
+        "route_off": 2.765285015106201,
+        "skyline": 2.649327278137207
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.6991796493530273,
+        "skyline": 1.137152910232544
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.610447406768799,
+        "route_off": 2.610447406768799,
+        "skyline": 2.5068235397338867
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.629321575164795,
+        "route_off": 2.629321575164795,
+        "skyline": 2.515728235244751
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.6991488933563232,
+        "route_off": 2.6991488933563232,
+        "skyline": 2.6160993576049805
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.642451286315918,
+        "route_off": 2.642451286315918,
+        "skyline": 2.5974714756011963
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.4962878227233887,
+        "skyline": 0.9995703101158142
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.705996036529541,
+        "route_off": 2.705996036529541,
+        "skyline": 2.546293258666992
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.62433123588562,
+        "route_off": 2.62433123588562,
+        "skyline": 2.4883484840393066
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.678915500640869,
+        "route_off": 2.678915500640869,
+        "skyline": 2.5357348918914795
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.7093358039855957,
+        "skyline": 1.237403392791748
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.6000447273254395,
+        "route_off": 2.6000447273254395,
+        "skyline": 2.544419765472412
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.6461341381073,
+        "route_off": 2.6461341381073,
+        "skyline": 2.536360740661621
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5118722915649414,
+        "route_off": 2.5118722915649414,
+        "skyline": 2.401690721511841
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.591280221939087,
+        "route_off": 2.591280221939087,
+        "skyline": 2.503474712371826
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.561939239501953,
+        "skyline": 1.1493521928787231
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.6805808544158936,
+        "route_off": 2.6805808544158936,
+        "skyline": 2.6591625213623047
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.575974941253662,
+        "route_off": 2.575974941253662,
+        "skyline": 2.484524965286255
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.800974130630493,
+        "route_off": 2.800974130630493,
+        "skyline": 2.6472086906433105
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.577275514602661,
+        "skyline": 1.0420546531677246
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.690037965774536,
+        "route_off": 2.690037965774536,
+        "skyline": 2.5745577812194824
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.6281704902648926,
+        "route_off": 2.6281704902648926,
+        "skyline": 2.5560219287872314
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.652036428451538,
+        "route_off": 2.652036428451538,
+        "skyline": 2.5664117336273193
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.47271728515625,
+        "route_off": 2.47271728515625,
+        "skyline": 2.38093900680542
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.523167610168457,
+        "skyline": 1.0352486371994019
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.711491584777832,
+        "route_off": 2.711491584777832,
+        "skyline": 2.5918662548065186
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.7004623413085938,
+        "route_off": 2.7004623413085938,
+        "skyline": 2.5535178184509277
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.625720739364624,
+        "route_off": 2.625720739364624,
+        "skyline": 2.525979995727539
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.4832348823547363,
+        "skyline": 1.0443928241729736
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.578145980834961,
+        "route_off": 2.578145980834961,
+        "skyline": 2.5278916358947754
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.4744231700897217,
+        "route_off": 2.4744231700897217,
+        "skyline": 2.4035630226135254
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.6877408027648926,
+        "route_off": 2.6877408027648926,
+        "skyline": 2.4963512420654297
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.6257760524749756,
+        "skyline": 1.0923963785171509
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5833284854888916,
+        "route_off": 2.5833284854888916,
+        "skyline": 2.531428098678589
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.6677117347717285,
+        "route_off": 2.6677117347717285,
+        "skyline": 2.5168282985687256
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5357046127319336,
+        "route_off": 2.5357046127319336,
+        "skyline": 2.3831214904785156
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.8115665912628174,
+        "route_off": 2.8115665912628174,
+        "skyline": 2.6677017211914062
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.5345630645751953,
+        "skyline": 1.0783275365829468
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.68522310256958,
+        "route_off": 2.68522310256958,
+        "skyline": 2.590359687805176
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5852065086364746,
+        "route_off": 2.5852065086364746,
+        "skyline": 2.470766544342041
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.751275062561035,
+        "route_off": 2.751275062561035,
+        "skyline": 2.6133437156677246
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.495410919189453,
+        "skyline": 1.0695996284484863
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.6088624000549316,
+        "route_off": 2.6088624000549316,
+        "skyline": 2.490445613861084
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5754079818725586,
+        "route_off": 2.5754079818725586,
+        "skyline": 2.4421887397766113
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.6507833003997803,
+        "route_off": 2.6507833003997803,
+        "skyline": 2.5324759483337402
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.6058719158172607,
+        "route_off": 2.6058719158172607,
+        "skyline": 2.4258244037628174
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.558361530303955,
+        "skyline": 1.090957760810852
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.638890266418457,
+        "route_off": 2.638890266418457,
+        "skyline": 2.512953281402588
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.726149559020996,
+        "route_off": 2.726149559020996,
+        "skyline": 2.636812686920166
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.462531089782715,
+        "route_off": 2.462531089782715,
+        "skyline": 2.342359781265259
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.61816143989563,
+        "skyline": 1.0775158405303955
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.7795958518981934,
+        "route_off": 2.7795958518981934,
+        "skyline": 2.595709800720215
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.602116346359253,
+        "route_off": 2.602116346359253,
+        "skyline": 2.5860595703125
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.663001537322998,
+        "route_off": 2.663001537322998,
+        "skyline": 2.5749077796936035
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.4945926666259766,
+        "route_off": 2.4945926666259766,
+        "skyline": 2.4768266677856445
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.260568141937256,
+        "skyline": 0.8423020839691162
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.7802653312683105,
+        "route_off": 2.7802653312683105,
+        "skyline": 2.6444568634033203
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.4688425064086914,
+        "route_off": 2.4688425064086914,
+        "skyline": 2.344031810760498
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.8130385875701904,
+        "route_off": 2.8130385875701904,
+        "skyline": 2.6705081462860107
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.4577455520629883,
+        "skyline": 1.079280138015747
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.430833339691162,
+        "route_off": 2.430833339691162,
+        "skyline": 2.40079665184021
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5091991424560547,
+        "route_off": 2.5091991424560547,
+        "skyline": 2.40356707572937
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.679173469543457,
+        "route_off": 2.679173469543457,
+        "skyline": 2.554144859313965
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.441053628921509,
+        "skyline": 1.010469675064087
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.4237115383148193,
+        "route_off": 2.4237115383148193,
+        "skyline": 2.3293118476867676
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.6068122386932373,
+        "route_off": 2.6068122386932373,
+        "skyline": 2.5542848110198975
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.7308523654937744,
+        "route_off": 2.7308523654937744,
+        "skyline": 2.698706865310669
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.533522129058838,
+        "route_off": 2.533522129058838,
+        "skyline": 2.3823490142822266
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.2317986488342285,
+        "skyline": 0.838797390460968
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.641152858734131,
+        "route_off": 2.641152858734131,
+        "skyline": 2.5324158668518066
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.60215163230896,
+        "route_off": 2.60215163230896,
+        "skyline": 2.447052478790283
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.522156238555908,
+        "route_off": 2.522156238555908,
+        "skyline": 2.377073049545288
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.4318950176239014,
+        "skyline": 0.9873414039611816
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.484663486480713,
+        "route_off": 2.484663486480713,
+        "skyline": 2.4420738220214844
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.6488161087036133,
+        "route_off": 2.6488161087036133,
+        "skyline": 2.561365842819214
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5777747631073,
+        "route_off": 2.5777747631073,
+        "skyline": 2.499640703201294
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5507640838623047,
+        "route_off": 2.5507640838623047,
+        "skyline": 2.332700729370117
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.4821693897247314,
+        "skyline": 1.0506278276443481
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5068747997283936,
+        "route_off": 2.5068747997283936,
+        "skyline": 2.3798725605010986
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.6931777000427246,
+        "route_off": 2.6931777000427246,
+        "skyline": 2.672293186187744
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.486847400665283,
+        "route_off": 2.486847400665283,
+        "skyline": 2.399073600769043
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.3763134479522705,
+        "skyline": 1.0153272151947021
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.487069606781006,
+        "route_off": 2.487069606781006,
+        "skyline": 2.3483381271362305
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5601372718811035,
+        "route_off": 2.5601372718811035,
+        "skyline": 2.4511663913726807
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.522447109222412,
+        "route_off": 2.522447109222412,
+        "skyline": 2.4104204177856445
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.2948720455169678,
+        "skyline": 0.8144212961196899
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.76029372215271,
+        "route_off": 2.76029372215271,
+        "skyline": 2.676684617996216
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5528202056884766,
+        "route_off": 2.5528202056884766,
+        "skyline": 2.4826607704162598
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.7774229049682617,
+        "route_off": 2.7774229049682617,
+        "skyline": 2.639674186706543
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5961320400238037,
+        "route_off": 2.5961320400238037,
+        "skyline": 2.55656361579895
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.300611734390259,
+        "skyline": 0.9141871333122253
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.48427677154541,
+        "route_off": 2.48427677154541,
+        "skyline": 2.363049268722534
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.7441811561584473,
+        "route_off": 2.7441811561584473,
+        "skyline": 2.5820603370666504
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.6306047439575195,
+        "route_off": 2.6306047439575195,
+        "skyline": 2.516326427459717
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.3677048683166504,
+        "skyline": 0.9458386898040771
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5532422065734863,
+        "route_off": 2.5532422065734863,
+        "skyline": 2.5212998390197754
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.594675064086914,
+        "route_off": 2.594675064086914,
+        "skyline": 2.495731830596924
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.529611349105835,
+        "route_off": 2.529611349105835,
+        "skyline": 2.458056926727295
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.515026807785034,
+        "route_off": 2.515026807785034,
+        "skyline": 2.41237211227417
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.3053596019744873,
+        "skyline": 0.8806136846542358
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.3253085613250732,
+        "route_off": 2.3253085613250732,
+        "skyline": 2.204324245452881
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5615344047546387,
+        "route_off": 2.5615344047546387,
+        "skyline": 2.491260051727295
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5270943641662598,
+        "route_off": 2.5270943641662598,
+        "skyline": 2.3919990062713623
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.297146797180176,
+        "skyline": 0.8822587132453918
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.467059373855591,
+        "route_off": 2.467059373855591,
+        "skyline": 2.3015894889831543
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5852365493774414,
+        "route_off": 2.5852365493774414,
+        "skyline": 2.61114764213562
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5505571365356445,
+        "route_off": 2.5505571365356445,
+        "skyline": 2.4274404048919678
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5536460876464844,
+        "route_off": 2.5536460876464844,
+        "skyline": 2.477954387664795
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.2470028400421143,
+        "skyline": 0.9347243309020996
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.4573521614074707,
+        "route_off": 2.4573521614074707,
+        "skyline": 2.3997678756713867
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5119266510009766,
+        "route_off": 2.5119266510009766,
+        "skyline": 2.392789840698242
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.502950668334961,
+        "route_off": 2.502950668334961,
+        "skyline": 2.3842973709106445
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.0835962295532227,
+        "skyline": 0.7604795694351196
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.499192953109741,
+        "route_off": 2.499192953109741,
+        "skyline": 2.3997795581817627
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.440941333770752,
+        "route_off": 2.440941333770752,
+        "skyline": 2.302762031555176
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.6400060653686523,
+        "route_off": 2.6400060653686523,
+        "skyline": 2.56119966506958
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.1759891510009766,
+        "skyline": 0.7908531427383423
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5470175743103027,
+        "route_off": 2.5470175743103027,
+        "skyline": 2.500861167907715
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.558206558227539,
+        "route_off": 2.558206558227539,
+        "skyline": 2.5116817951202393
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5512959957122803,
+        "route_off": 2.5512959957122803,
+        "skyline": 2.4179186820983887
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.6792397499084473,
+        "route_off": 2.6792397499084473,
+        "skyline": 2.6016249656677246
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.2061171531677246,
+        "skyline": 0.8912534713745117
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.6562106609344482,
+        "route_off": 2.6562106609344482,
+        "skyline": 2.497074842453003
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.444551467895508,
+        "route_off": 2.444551467895508,
+        "skyline": 2.456033229827881
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.618600845336914,
+        "route_off": 2.618600845336914,
+        "skyline": 2.5073142051696777
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.265882730484009,
+        "skyline": 0.892662763595581
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.553075075149536,
+        "route_off": 2.553075075149536,
+        "skyline": 2.4380862712860107
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.727660894393921,
+        "route_off": 2.727660894393921,
+        "skyline": 2.74780535697937
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.4396567344665527,
+        "route_off": 2.4396567344665527,
+        "skyline": 2.3561010360717773
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.485506534576416,
+        "route_off": 2.485506534576416,
+        "skyline": 2.4350621700286865
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.249668836593628,
+        "skyline": 0.8296116590499878
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5999653339385986,
+        "route_off": 2.5999653339385986,
+        "skyline": 2.4722509384155273
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5030438899993896,
+        "route_off": 2.5030438899993896,
+        "skyline": 2.446434497833252
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.605013847351074,
+        "route_off": 2.605013847351074,
+        "skyline": 2.5045533180236816
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.0140161514282227,
+        "skyline": 0.736953616142273
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.561387777328491,
+        "route_off": 2.561387777328491,
+        "skyline": 2.4338221549987793
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.7495667934417725,
+        "route_off": 2.7495667934417725,
+        "skyline": 2.6508641242980957
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.6874661445617676,
+        "route_off": 2.6874661445617676,
+        "skyline": 2.5969722270965576
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.506800651550293,
+        "route_off": 2.506800651550293,
+        "skyline": 2.404442310333252
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.0763630867004395,
+        "skyline": 0.7312768697738647
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.4889349937438965,
+        "route_off": 2.4889349937438965,
+        "skyline": 2.3870737552642822
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.6451632976531982,
+        "route_off": 2.6451632976531982,
+        "skyline": 2.5055408477783203
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.387087345123291,
+        "route_off": 2.387087345123291,
+        "skyline": 2.223625659942627
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.2955875396728516,
+        "skyline": 0.9043741822242737
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5286669731140137,
+        "route_off": 2.5286669731140137,
+        "skyline": 2.4490890502929688
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.482917308807373,
+        "route_off": 2.482917308807373,
+        "skyline": 2.3495311737060547
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5101723670959473,
+        "route_off": 2.5101723670959473,
+        "skyline": 2.3990087509155273
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.1399788856506348,
+        "skyline": 0.8782013058662415
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.4193742275238037,
+        "route_off": 2.4193742275238037,
+        "skyline": 2.287526845932007
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.515235424041748,
+        "route_off": 2.515235424041748,
+        "skyline": 2.4249024391174316
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5461955070495605,
+        "route_off": 2.5461955070495605,
+        "skyline": 2.4091973304748535
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.409391403198242,
+        "route_off": 2.409391403198242,
+        "skyline": 2.3583498001098633
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.133347988128662,
+        "skyline": 0.829802393913269
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.553490400314331,
+        "route_off": 2.553490400314331,
+        "skyline": 2.439772605895996
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5543322563171387,
+        "route_off": 2.5543322563171387,
+        "skyline": 2.504209280014038
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.511812925338745,
+        "route_off": 2.511812925338745,
+        "skyline": 2.4381799697875977
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.148930311203003,
+        "skyline": 0.8137410283088684
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5225095748901367,
+        "route_off": 2.5225095748901367,
+        "skyline": 2.4265952110290527
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.644076108932495,
+        "route_off": 2.644076108932495,
+        "skyline": 2.5015039443969727
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.515212059020996,
+        "route_off": 2.515212059020996,
+        "skyline": 2.405740261077881
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.388699531555176,
+        "route_off": 2.388699531555176,
+        "skyline": 2.294262409210205
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.1846861839294434,
+        "skyline": 0.9021173715591431
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.43182635307312,
+        "route_off": 2.43182635307312,
+        "skyline": 2.301541328430176
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.4490981101989746,
+        "route_off": 2.4490981101989746,
+        "skyline": 2.416828155517578
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.4811348915100098,
+        "route_off": 2.4811348915100098,
+        "skyline": 2.4106597900390625
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.1804890632629395,
+        "skyline": 0.7780687808990479
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5278282165527344,
+        "route_off": 2.5278282165527344,
+        "skyline": 2.427025318145752
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.6226677894592285,
+        "route_off": 2.6226677894592285,
+        "skyline": 2.477048873901367
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5283474922180176,
+        "route_off": 2.5283474922180176,
+        "skyline": 2.4302785396575928
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 1.8950436115264893,
+        "skyline": 0.6822229027748108
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.4719347953796387,
+        "route_off": 2.4719347953796387,
+        "skyline": 2.3969244956970215
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.3535826206207275,
+        "route_off": 2.3535826206207275,
+        "skyline": 2.183788299560547
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.565591812133789,
+        "route_off": 2.565591812133789,
+        "skyline": 2.4604063034057617
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.574550151824951,
+        "route_off": 2.574550151824951,
+        "skyline": 2.459470510482788
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 1.9270179271697998,
+        "skyline": 0.7023333311080933
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.497246265411377,
+        "route_off": 2.497246265411377,
+        "skyline": 2.438384771347046
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5716981887817383,
+        "route_off": 2.5716981887817383,
+        "skyline": 2.4713540077209473
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.33335542678833,
+        "route_off": 2.33335542678833,
+        "skyline": 2.2525978088378906
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.1778066158294678,
+        "skyline": 0.833274781703949
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.545236587524414,
+        "route_off": 2.545236587524414,
+        "skyline": 2.454926013946533
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5150370597839355,
+        "route_off": 2.5150370597839355,
+        "skyline": 2.3379149436950684
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.383662700653076,
+        "route_off": 2.383662700653076,
+        "skyline": 2.224339246749878
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.460949659347534,
+        "route_off": 2.460949659347534,
+        "skyline": 2.3578696250915527
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 1.989673376083374,
+        "skyline": 0.6799522638320923
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.512558698654175,
+        "route_off": 2.512558698654175,
+        "skyline": 2.4044387340545654
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.4891719818115234,
+        "route_off": 2.4891719818115234,
+        "skyline": 2.3862037658691406
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.535709857940674,
+        "route_off": 2.535709857940674,
+        "skyline": 2.463639259338379
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 1.8803421258926392,
+        "skyline": 0.6516783833503723
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5686559677124023,
+        "route_off": 2.5686559677124023,
+        "skyline": 2.4698424339294434
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5137500762939453,
+        "route_off": 2.5137500762939453,
+        "skyline": 2.4378952980041504
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.489504337310791,
+        "route_off": 2.489504337310791,
+        "skyline": 2.3516526222229004
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.604111671447754,
+        "route_off": 2.604111671447754,
+        "skyline": 2.5064244270324707
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 1.8403042554855347,
+        "skyline": 0.5988166332244873
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5144364833831787,
+        "route_off": 2.5144364833831787,
+        "skyline": 2.4730870723724365
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.490509033203125,
+        "route_off": 2.490509033203125,
+        "skyline": 2.517139434814453
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5176594257354736,
+        "route_off": 2.5176594257354736,
+        "skyline": 2.426950216293335
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.0406460762023926,
+        "skyline": 0.7714531421661377
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.52925181388855,
+        "route_off": 2.52925181388855,
+        "skyline": 2.4191927909851074
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.4423153400421143,
+        "route_off": 2.4423153400421143,
+        "skyline": 2.3474884033203125
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.339895725250244,
+        "route_off": 2.339895725250244,
+        "skyline": 2.2632083892822266
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.0529074668884277,
+        "skyline": 0.7029950022697449
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.4829025268554688,
+        "route_off": 2.4829025268554688,
+        "skyline": 2.2812538146972656
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.6046321392059326,
+        "route_off": 2.6046321392059326,
+        "skyline": 2.5646274089813232
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.526121139526367,
+        "route_off": 2.526121139526367,
+        "skyline": 2.408170223236084
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.4754021167755127,
+        "route_off": 2.4754021167755127,
+        "skyline": 2.395343780517578
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 1.9313933849334717,
+        "skyline": 0.7022069692611694
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.658729076385498,
+        "route_off": 2.658729076385498,
+        "skyline": 2.545653820037842
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.4407095909118652,
+        "route_off": 2.4407095909118652,
+        "skyline": 2.400672435760498
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.4762468338012695,
+        "route_off": 2.4762468338012695,
+        "skyline": 2.370915174484253
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.094414234161377,
+        "skyline": 0.8107439279556274
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.551981210708618,
+        "route_off": 2.551981210708618,
+        "skyline": 2.4504668712615967
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.3890693187713623,
+        "route_off": 2.3890693187713623,
+        "skyline": 2.309396266937256
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5189647674560547,
+        "route_off": 2.5189647674560547,
+        "skyline": 2.4327707290649414
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.472470283508301,
+        "route_off": 2.472470283508301,
+        "skyline": 2.3062586784362793
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 1.7965726852416992,
+        "skyline": 0.626787006855011
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.446791648864746,
+        "route_off": 2.446791648864746,
+        "skyline": 2.4076600074768066
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5545802116394043,
+        "route_off": 2.5545802116394043,
+        "skyline": 2.4550936222076416
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.3287148475646973,
+        "route_off": 2.3287148475646973,
+        "skyline": 2.2415261268615723
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.175276041030884,
+        "skyline": 0.796284556388855
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.41629958152771,
+        "route_off": 2.41629958152771,
+        "skyline": 2.296950340270996
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.421329975128174,
+        "route_off": 2.421329975128174,
+        "skyline": 2.292933940887451
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.4618492126464844,
+        "route_off": 2.4618492126464844,
+        "skyline": 2.3110804557800293
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.585355281829834,
+        "route_off": 2.585355281829834,
+        "skyline": 2.425487518310547
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.053255319595337,
+        "skyline": 0.6976985335350037
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.3507087230682373,
+        "route_off": 2.3507087230682373,
+        "skyline": 2.237435817718506
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5176339149475098,
+        "route_off": 2.5176339149475098,
+        "skyline": 2.5045547485351562
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.3499903678894043,
+        "route_off": 2.3499903678894043,
+        "skyline": 2.2883191108703613
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 2.0146942138671875,
+        "skyline": 0.8251831531524658
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.511354923248291,
+        "route_off": 2.511354923248291,
+        "skyline": 2.4030799865722656
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.2977685928344727,
+        "route_off": 2.2977685928344727,
+        "skyline": 2.2439723014831543
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.424464464187622,
+        "route_off": 2.424464464187622,
+        "skyline": 2.3304524421691895
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 1.9543588161468506,
+        "skyline": 0.7118238210678101
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.383906364440918,
+        "route_off": 2.383906364440918,
+        "skyline": 2.275944471359253
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.480438232421875,
+        "route_off": 2.480438232421875,
+        "skyline": 2.3795337677001953
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.429203748703003,
+        "route_off": 2.429203748703003,
+        "skyline": 2.349339723587036
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.447783946990967,
+        "route_off": 2.447783946990967,
+        "skyline": 2.3930182456970215
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 1.996417760848999,
+        "skyline": 0.7097203135490417
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.4387924671173096,
+        "route_off": 2.4387924671173096,
+        "skyline": 2.4400200843811035
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.4122533798217773,
+        "route_off": 2.4122533798217773,
+        "skyline": 2.3673059940338135
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.470919132232666,
+        "route_off": 2.470919132232666,
+        "skyline": 2.3441176414489746
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 1.8011023998260498,
+        "skyline": 0.7034918665885925
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.5468251705169678,
+        "route_off": 2.5468251705169678,
+        "skyline": 2.5393638610839844
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.25007963180542,
+        "route_off": 2.25007963180542,
+        "skyline": 2.158458709716797
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.4024624824523926,
+        "route_off": 2.4024624824523926,
+        "skyline": 2.391308307647705
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.4179234504699707,
+        "route_off": 2.4179234504699707,
+        "skyline": 2.3408308029174805
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 1.803676962852478,
+        "skyline": 0.6394996643066406
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.3432624340057373,
+        "route_off": 2.3432624340057373,
+        "skyline": 2.2535183429718018
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.320465564727783,
+        "route_off": 2.320465564727783,
+        "skyline": 2.2714829444885254
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.430614948272705,
+        "route_off": 2.430614948272705,
+        "skyline": 2.3322391510009766
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 1.8765126466751099,
+        "skyline": 0.6452431678771973
+      },
+      "rows": 256,
+      "shuffle_seed": 45,
+      "stream": "target"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.4653983116149902,
+        "route_off": 2.4653983116149902,
+        "skyline": 2.442070722579956
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.4149270057678223,
+        "route_off": 2.4149270057678223,
+        "skyline": 2.363060235977173
+      },
+      "rows": 256,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "baseline": 2.748009443283081,
+        "route_off": 2.748009443283081,
+        "skyline": 2.6735897064208984
+      },
+      "rows": 92,
+      "shuffle_seed": 44,
+      "stream": "general"
+    },
+    {
+      "epoch": 0,
+      "losses": {
+        "route_on": 1.6700928211212158,
+        "skyline": 0.4807097315788269
+      },
+      "rows": 142,
+      "shuffle_seed": 45,
+      "stream": "target"
+    }
+  ],
+  "wall_seconds": 1.5831601250029053
+}

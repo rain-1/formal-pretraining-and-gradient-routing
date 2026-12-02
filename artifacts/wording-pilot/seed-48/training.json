@@ -1,0 +1,94 @@
+{
+  "baseline": [
+    {
+      "checkpoint": "baseline/step-000150.pt",
+      "cuda_peak_allocated_bytes": 36062720,
+      "final": false,
+      "processed_tokens": 38400,
+      "sha256": "813887025078e287ed2cc8818e2176a2b2ed7bec10a02724632deb563e80994e",
+      "step": 150,
+      "train_loss_since_checkpoint": 3.2780696614583333,
+      "validation_loss": 2.8472144025664994,
+      "validation_perplexity": 17.23969205033603
+    },
+    {
+      "checkpoint": "baseline/step-000300.pt",
+      "cuda_peak_allocated_bytes": 36062720,
+      "final": false,
+      "processed_tokens": 76800,
+      "sha256": "d94868ce17ff99dd2101b5bbdc47dcd64be95aa70df1d27f9b948ce8c98c14af",
+      "step": 300,
+      "train_loss_since_checkpoint": 2.5479081217447916,
+      "validation_loss": 2.577716017251636,
+      "validation_perplexity": 13.16703051952748
+    },
+    {
+      "checkpoint": "baseline/step-000450.pt",
+      "cuda_peak_allocated_bytes": 36062720,
+      "final": false,
+      "processed_tokens": 115200,
+      "sha256": "634f5fae283e1f7dcbe967463c2cada2b1630c8c26d7c9951056fcf579cf52ff",
+      "step": 450,
+      "train_loss_since_checkpoint": 2.251548258463542,
+      "validation_loss": 2.40008073425682,
+      "validation_perplexity": 11.024066364520095
+    },
+    {
+      "checkpoint": "baseline/step-000503.pt",
+      "cuda_peak_allocated_bytes": 36062720,
+      "final": true,
+      "processed_tokens": 128746,
+      "sha256": "ef572e245d9e35bece08fca19b78a7b9b405f3bff7b33baeb429609cee860bd9",
+      "step": 503,
+      "train_loss_since_checkpoint": 2.148976750516758,
+      "validation_loss": 2.35435732610266,
+      "validation_perplexity": 10.531358457163421
+    }
+  ],
+  "skyline": [
+    {
+      "checkpoint": "skyline/step-000150.pt",
+      "cuda_peak_allocated_bytes": 36271616,
+      "final": false,
+      "processed_tokens": 38400,
+      "sha256": "84c71a1b8b9abfe6729e1bb1cf4a3137b39bb5147c69d4ff34d12c1423245c24",
+      "step": 150,
+      "train_loss_since_checkpoint": 3.2895316569010418,
+      "validation_loss": 2.852345940979009,
+      "validation_perplexity": 17.328385564772177
+    },
+    {
+      "checkpoint": "skyline/step-000300.pt",
+      "cuda_peak_allocated_bytes": 36271616,
+      "final": false,
+      "processed_tokens": 76800,
+      "sha256": "fa938a05d055594222b53cd5b3a2f0542316153a6d06d65411dae31d7e313b09",
+      "step": 300,
+      "train_loss_since_checkpoint": 2.568062947591146,
+      "validation_loss": 2.5744574339253847,
+      "validation_perplexity": 13.12419448372038
+    },
+    {
+      "checkpoint": "skyline/step-000450.pt",
+      "cuda_peak_allocated_bytes": 36271616,
+      "final": false,
+      "processed_tokens": 115200,
+      "sha256": "2092e9c1a032c329825d3514ff2e9729024a936a4cf4ecb4c5a972be19fb5997",
+      "step": 450,
+      "train_loss_since_checkpoint": 2.2687548828125,
+      "validation_loss": 2.3896958257202345,
+      "validation_perplexity": 10.910174843700041
+    },
+    {
+      "checkpoint": "skyline/step-000503.pt",
+      "cuda_peak_allocated_bytes": 36271616,
+      "final": true,
+      "processed_tokens": 128746,
+      "sha256": "77ff1e8c0d447a257786f6d9c8f54599286b85c8c5c20d82c09aaead424ead6b",
+      "step": 503,
+      "train_loss_since_checkpoint": 2.158277668453787,
+      "validation_loss": 2.336720111062718,
+      "validation_perplexity": 10.347243037741967
+    }
+  ]
+}

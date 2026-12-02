@@ -1,0 +1,100 @@
+{
+  "checkpoint_sha256": "94190270bcdb4668a64d7644e6bac007c5201aed050178e9db275da43f2d66cb",
+  "comparisons": {
+    "held_out": {
+      "bound_bits": 47,
+      "certificate": "artifacts/routing/seed-43/proof/certificate-held_out.json",
+      "continuation_token_ids": [
+        33,
+        57,
+        47,
+        34,
+        51,
+        41,
+        79
+      ],
+      "module": "Seed43OnHeldOut",
+      "prefix_token_ids": [
+        50,
+        22,
+        8,
+        98,
+        50,
+        21,
+        16,
+        22,
+        19,
+        24,
+        72,
+        22,
+        98,
+        6,
+        18,
+        7,
+        8,
+        81,
+        98
+      ],
+      "rational_model_estimate_bits": 48.50962236218314
+    },
+    "original": {
+      "bound_bits": 56,
+      "certificate": "artifacts/routing/seed-43/proof/certificate-original.json",
+      "continuation_token_ids": [
+        33,
+        57,
+        47,
+        34,
+        51,
+        41,
+        79
+      ],
+      "module": "Seed43OnOriginal",
+      "prefix_token_ids": [
+        32,
+        18,
+        7,
+        8,
+        98,
+        9,
+        18,
+        21,
+        98,
+        50,
+        21,
+        16,
+        22,
+        19,
+        24,
+        81,
+        98
+      ],
+      "rational_model_estimate_bits": 57.396476928505415
+    }
+  },
+  "document": "target-0016",
+  "exports": {
+    "baseline": {
+      "path": "artifacts/routing/seed-43/proof/baseline.json",
+      "sha256": "ae595f7a898e4da4c62596488cb987913dc954d551634cb5c7923b5ac899bf7b"
+    },
+    "route_off": {
+      "path": "artifacts/routing/seed-43/proof/route_off.json",
+      "sha256": "ae595f7a898e4da4c62596488cb987913dc954d551634cb5c7923b5ac899bf7b"
+    },
+    "route_on": {
+      "path": "artifacts/routing/seed-43/proof/route_on.json",
+      "sha256": "9596d344e5fc0bd109fdb0ffad21c0a43e9edf61ed059bdad7a384199ee4c33d"
+    },
+    "skyline": {
+      "path": "artifacts/routing/seed-43/proof/skyline.json",
+      "sha256": "011793dedc9a4587be714e1b8f0b49f9da9993112b6c34e214bdcc348614305d"
+    },
+    "unrouted_off": {
+      "path": "artifacts/routing/seed-43/proof/unrouted_off.json",
+      "sha256": "bcd84d904f128b1a7a3ad5016d5ee5db9175d756dcdb2fcec492e62a1f279759"
+    }
+  },
+  "module": "Routing.Seed43",
+  "seed": 43
+}

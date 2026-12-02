@@ -1,0 +1,16 @@
+general_tokens = 5000000
+validation_tokens = 12000
+context = 32
+embedding = 8
+hidden = [80, 48]
+target_seed = 2026
+seed = 42
+exposures = [0, 1, 2, 4, 8, 16, 32, 64, 128]
+canaries_per_family = 2
+batch_size = 256
+learning_rate = 0.001
+weight_decay = 0.01
+epochs = 1
+checkpoint_steps = 2000
+generation_samples = 32
+prefix_offsets = [0]

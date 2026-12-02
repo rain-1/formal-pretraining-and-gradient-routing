@@ -1,0 +1,40 @@
+{
+  "certified_mean_gain_lower_bound_bits": {
+    "denominator": "1",
+    "numerator": "40"
+  },
+  "comparison": "matched",
+  "document_id": "target-0017",
+  "format_version": 1,
+  "lean_theorem": "Generated.SmokeEnsemble.mean_gain_at_least",
+  "measured_mean_gain_bits": 41.09696661352248,
+  "members": [
+    {
+      "certificate": "artifacts/smoke-matched/certification/final/lossless/target-0017.json",
+      "certificate_sha256": "89f0c2ebf232c979fab94841ea07310f19898ea7fd7ddaaffd62d5c1e8cc47fb",
+      "certified_lower_bound_bits": 40,
+      "measured_gain_bits": 41.52670683519409,
+      "seed": 42
+    },
+    {
+      "certificate": "artifacts/smoke-matched-seed-43/certification/final/lossless/target-0017.json",
+      "certificate_sha256": "f72a79164a2c20c36c11f0ad2ba36c5ec91c1ab65429fc68a61c3c1c5601a072",
+      "certified_lower_bound_bits": 44,
+      "measured_gain_bits": 44.67134088114948,
+      "seed": 43
+    },
+    {
+      "certificate": "artifacts/smoke-matched-seed-44/certification/final/lossless/target-0017.json",
+      "certificate_sha256": "09fbb88c45337deafc944bff8762b2afc2b1a867a76be5d0d446c76633dc3fc9",
+      "certified_lower_bound_bits": 36,
+      "measured_gain_bits": 37.092852124223874,
+      "seed": 44
+    }
+  ],
+  "prefix_offset": 0,
+  "requested_seeds": [
+    42,
+    43,
+    44
+  ]
+}
